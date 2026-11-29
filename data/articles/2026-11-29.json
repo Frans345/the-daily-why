@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-29",
+  "section": "general",
+  "slug": "why-the-moon-turns-red-at-night",
+  "category": "Space",
+  "title": "Why the Moon Turns Red at Night",
+  "hook": "Ever looked up at a copper‑coloured Moon and wondered what made it glow that way?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Seeing the Shadow Play",
+      "paragraphs": [
+        "A lunar eclipse happens when the Moon moves into Earth’s shadow while it orbits our planet. Unlike a solar eclipse, which only a narrow strip of the Earth can see, anyone on the night side can watch a lunar eclipse without any special glasses. The whole event can stretch for an hour or more, giving us plenty of time to notice the changes.",
+        "The shadow has two parts: a faint outer penumbra and a dark inner umbra. When the Moon first slips into the penumbra, the dimming is subtle – like turning down the lights in a room. If the Moon goes deeper into the umbra, the darkness becomes obvious and the Moon can turn a deep orange or red."
+      ]
+    },
+    {
+      "heading": "Types of Lunar Eclipse",
+      "paragraphs": [
+        "There are three main kinds. A penumbral eclipse stays mostly in the faint outer shadow, so the Moon only looks a little dimmer; about one‑third of all eclipses are of this type, and only 3 % are total penumbral eclipses. A partial eclipse pushes part of the Moon into the umbra, creating a clear bite‑shaped dark patch. Finally, a total eclipse puts the whole Moon inside the umbra, and that is when the famous red colour appears.",
+        "Even within total eclipses there are sub‑categories. In a central lunar eclipse the Moon passes near the centre of Earth’s shadow – this happens in roughly 60 % of total eclipses and tends to give the longest period of totality. When the Moon is far from Earth (near apogee) it moves more slowly, stretching the total phase even further."
+      ]
+    },
+    {
+      "heading": "Why the Moon Looks Like a Sunset",
+      "paragraphs": [
+        "Sunlight that reaches the Moon during totality has to travel through Earth’s atmosphere first. The atmosphere scatters short‑wavelength light (blue and violet) more than long‑wavelength red, a process called Rayleigh scattering. The remaining red light bends, or refracts, around the edge of Earth and lands on the Moon, making it glow like a setting sun.",
+        "The exact shade depends on how much dust or clouds sit in our skies. After a big volcanic eruption, ash can make the Moon appear a darker, almost brick‑red. Clear, clean air gives a brighter copper tone. In other words, the Moon is a mirror of Earth’s own atmospheric mood."
+      ]
+    },
+    {
+      "heading": "A Double Sunrise: The Selenelion",
+      "paragraphs": [
+        "During a total eclipse you can sometimes see the Sun and the eclipsed Moon at the same time, a phenomenon called a selenelion. It occurs just after sunrise or just before sunset when the atmosphere bends each body’s light upward a little, letting both appear above opposite horizons.",
+        "You don’t need a mountain top to witness it, but higher, clearer locations make it easier. It’s not a separate celestial event – it’s simply Earth’s atmosphere playing tricks on our line of sight while the eclipse is happening."
+      ]
+    },
+    {
+      "heading": "Timing the Dance",
+      "paragraphs": [
+        "Astronomers mark an eclipse by “contacts”: the moments the Moon first touches the penumbra (P1), then the umbra (U1), reaches totality (U2), and finally exits (U4). The whole passage from the first penumbral touch to the last can last up to about four hours, while the total dark phase can stretch to 107 minutes when the Moon moves slowly near apogee.",
+        "Because the Moon travels roughly 1 km per second, it covers its own diameter in a little over an hour. That steady pace lets us predict exactly when the colour will change, making lunar eclipses reliable calendar events for cultures worldwide."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What makes the Moon appear red during a total lunar eclipse?",
+    "options": [
+      "Earth’s magnetic field",
+      "Dust on the Moon’s surface",
+      "Sunlight filtered through Earth’s atmosphere"
+    ],
+    "answer": 2,
+    "explain": "The red hue comes from sunlight that is scattered by Earth’s atmosphere before reaching the Moon."
+  },
+  "bigNumber": {
+    "value": "107 minutes",
+    "label": "Maximum possible length of totality when the Moon is near its farthest point"
+  },
+  "mythFact": {
+    "myth": "The Moon goes completely dark in a total eclipse.",
+    "fact": "It stays reddish because Earth’s atmosphere bends some sunlight into the shadow."
+  },
+  "didYouKnow": "A total lunar eclipse can be seen from any location on Earth where the Moon is above the horizon, unlike a solar eclipse which is visible only along a narrow path.",
+  "rememberIt": "A lunar eclipse turns the Moon red because Earth’s atmosphere filters and bends sunlight.",
+  "recall": [
+    {
+      "q": "Can you watch a lunar eclipse without eye protection?",
+      "a": "Yes, it is safe to observe directly."
+    },
+    {
+      "q": "What part of Earth’s shadow gives the Moon its red colour?",
+      "a": "The inner umbra, after sunlight is filtered by the atmosphere."
+    },
+    {
+      "q": "What is a selenelion?",
+      "a": "A moment when the Sun and eclipsed Moon are visible together near sunrise or sunset."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg/1920px-Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Lunar eclipse 04-15-2014 by R Jay GaBany",
+    "credit": "Robert Jay GaBany",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/1920px-The_Sun_in_white_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Sun in white light",
+      "credit": "Matúš Motlo",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Solar_system.jpg/1920px-Solar_system.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Solar system",
+      "credit": "NASA/JPL",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_system.jpg"
+    }
+  ],
+  "source": {
+    "title": "Lunar eclipse",
+    "url": "https://en.wikipedia.org/wiki/Lunar_eclipse"
+  }
+}

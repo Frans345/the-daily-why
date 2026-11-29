@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "section": "sport",
+  "slug": "the-quest-for-the-perfect-147",
+  "category": "Olympics and more",
+  "title": "The Quest for the Perfect 147",
+  "hook": "Imagine lining up fifteen reds, each followed by a black, and then clearing the colours without a single miss – that’s the snooker equivalent of a perfect sprint.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "Why a 147 is a Snooker Holy Grail",
+      "paragraphs": [
+        "In snooker, a \"break\" is the total points a player scores in one visit to the table. The highest possible under normal rules is 147, known as a maximum break. It requires potting every red ball (15 of them) with a black (the highest‑scoring colour) after each, then clearing the six colours in order. The math works out to 15×8 = 120 points for the reds‑and‑blacks, plus 27 for the colours, totalling 147.",
+        "The difficulty lies not just in skill but in endurance. A player must keep the cue ball in a favourable position after each shot, avoid any accidental fouls, and maintain concentration for up to ten minutes. Miss one black or mis‑cue a colour and the maximum evaporates. Because of this, a 147 is celebrated like a nine‑dart finish in darts or a hole‑in‑one in golf – a moment that makes even casual fans sit up and stare."
+      ]
+    },
+    {
+      "heading": "The First Official 147 and Early Skepticism",
+      "paragraphs": [
+        "The story begins on 22 January 1955, when Joe Davis faced Willie Smith in an exhibition at London’s Leicester Square Hall. Davis compiled the first recognised maximum, but the governing body at the time, the Billiards Association and Control Council, initially refused to accept it because the match did not follow their exact rules. It took a meeting two years later, on 20 March 1957, for the break to be officially recorded and for Davis to receive a certificate commemorating the feat.",
+        "That early controversy shows how new the concept of a perfect break was. At the time, snooker tables were not always standardised, and the sport was still formalising many of its regulations. The venue itself, known as Thurston’s Hall until 1947, had hosted twelve World Championship finals, yet even such a historic site could not instantly validate a new record. The episode is a reminder that groundbreaking moments often need a little bureaucratic nudging before they become part of the official story."
+      ]
+    },
+    {
+      "heading": "Television, Cars and the Rise of the 147",
+      "paragraphs": [
+        "Fast forward to the early 1980s, when snooker entered living rooms across the UK thanks to television coverage. In 1982, Steve Davis compiled the first professional and televised maximum at the Classic in Oldham, beating John Spencer. The broadcast turned the 147 into a household term, and the sponsors even rewarded Davis with a Lada car – a tangible reminder that sport can intersect with everyday life, much like winning a braai grill in a local competition.",
+        "The following year, Canadian Cliff Thorburn made history by potting the first maximum in a World Championship match, doing so in the fourth frame of his second‑round clash with Terry Griffiths. That moment cemented the 147 as a decisive, high‑stakes achievement on snooker's biggest stage. From then on, each new maximum was eagerly anticipated, and players began to chase not just victory but the prestige – and sometimes the prize money – that came with a perfect break."
+      ]
+    },
+    {
+      "heading": "From Rarity to Record‑Breaking Frequency",
+      "paragraphs": [
+        "For decades the 147 remained a rarity. Only eight official maximums were recorded in the 1980s, rising to 26 in the 1990s, 35 in the 2000s, and a striking 86 in the 2010s. By the 2020s, the tally had reached 93, bringing the cumulative total to 248 official maximums by November 2026. The 2025–26 season set a new benchmark with 24 maximums, surpassing the previous record of 15 set in 2024–25.",
+        "Several factors explain this surge. Modern cue technology, tighter table tolerances, and more analytical coaching have all raised the baseline skill level. Moreover, the sport’s global expansion means more tournaments and more opportunities for players to attempt a 147. Yet even as they become more common, each maximum still feels special – a reminder that perfection, however often achieved, never loses its sparkle."
+      ]
+    },
+    {
+      "heading": "Ronnie O’Sullivan: The King of Maximums",
+      "paragraphs": [
+        "If any player embodies the 147, it is Ronnie O’Sullivan. He has compiled 17 official maximum breaks – the most in professional snooker history. His record includes the fastest competitive maximum, completed in just 5 minutes and 8 seconds at the 1997 World Championship, a speed that would make a taxi driver in Johannesburg jealous of his quickness.",
+        "O’Sullivan’s dominance extends beyond sheer numbers. In April 2023, Mark Selby became the first to make a maximum in a World Championship final, but O’Sullivan’s 153 break at the 2026 World Open showed that even higher scores are possible when a free ball is in play. Though only two breaks above 147 have ever been recorded in competition, O’Sullivan’s 153 demonstrated that the sport still has room for surprise, much like a sudden power outage that forces you to finish a braai with a portable stove."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which player made the first televised maximum break?",
+    "options": [
+      "Joe Davis",
+      "Steve Davis",
+      "Cliff Thorburn"
+    ],
+    "answer": 1,
+    "explain": "Steve Davis achieved the first televised 147 at the 1982 Classic, turning the feat into a TV spectacle."
+  },
+  "bigNumber": {
+    "value": "248",
+    "label": "Official maximum breaks recorded in professional snooker by November 2026"
+  },
+  "mythFact": {
+    "myth": "A maximum break is always 147 points.",
+    "fact": "A break of up to 155 is possible when a free ball is awarded before any reds are potted."
+  },
+  "didYouKnow": "The first known maximum break in practice was made in 1934 by Murt O'Donoghue in Australia, long before it was officially recognised.",
+  "rememberIt": "A 147 is the perfect snooker break – fifteen reds, fifteen blacks, then all colours.",
+  "recall": [
+    {
+      "q": "How many points does a standard maximum break score?",
+      "a": "147 points."
+    },
+    {
+      "q": "Who holds the record for the most official maximum breaks?",
+      "a": "Ronnie O’Sullivan, with 17."
+    },
+    {
+      "q": "What is the highest possible break if a free ball is used?",
+      "a": "155 points."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ronnie_O%27Sullivan_PHC_2011-1.png/1920px-Ronnie_O%27Sullivan_PHC_2011-1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Ronnie O'Sullivan PHC 2011-1",
+    "credit": "Benutzer:Bill da Flute",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ronnie_O%27Sullivan_PHC_2011-1.png"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Eight_Ball_Rack_2005_SeanMcClean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Eight Ball Rack 2005 SeanMcClean",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eight_Ball_Rack_2005_SeanMcClean.jpg"
+    }
+  ],
+  "source": {
+    "title": "Maximum break",
+    "url": "https://en.wikipedia.org/wiki/Maximum_break"
+  }
+}
