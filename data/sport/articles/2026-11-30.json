@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-30",
+  "section": "sport",
+  "slug": "why-the-comrades-marathon-is-south-africa-s-ultimate-test-of-grit",
+  "category": "Athletics",
+  "title": "Why the Comrades Marathon Is South Africa’s Ultimate Test of Grit",
+  "hook": "Imagine running the distance between two cities while the hills keep changing your rhythm like a braai fire that never quite settles.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Race Born from Remembrance",
+      "paragraphs": [
+        "On 24 May 1921, a World War I veteran named Vic Clapham set out a challenge to honour his fallen comrades. He plotted a route from the coastal city of Durban to the inland capital of Pietermaritzburg, a distance that would soon become legendary. The idea was simple yet profound: if soldiers could endure the horrors of war, they could also endure an 88‑kilometre run.",
+        "The first race saw Bill Rowan cross the finish line, and the event quickly grew from a modest tribute to a national institution. Even during World War II and the recent COVID‑19 pandemic, the marathon was only paused for a few years, showing how deeply it is woven into South Africa’s sporting fabric."
+      ]
+    },
+    {
+      "heading": "Up or Down – The Course Changes Every Year",
+      "paragraphs": [
+        "Every other year the direction flips. In an “up” year the runners start at sea‑level Durban and climb over 1,800 metres to reach Pietermaritzburg. The early kilometres are a steady ascent, but the real drama begins around the halfway point at Drummond, where the hills known as the “Big Five” – Cowies, Fields, Botha’s, Inchanga and Polly Shortts – start to test every ounce of stamina.",
+        "During a “down” run the story reverses. Runners leave Pietermaritzburg at about 660 metres above sea level and race toward the ocean. The start feels easier, but the steep descents, especially at Fields Hill, put brutal strain on the quadriceps. By the time they reach the final kilometres, the body is as tired as a car that’s been down a long, winding mountain road."
+      ]
+    },
+    {
+      "heading": "Polly Shortts – The Decisive Hill",
+      "paragraphs": [
+        "If you ever wondered why a single hill can decide a marathon, look at Polly Shortts. Whether you’re climbing it in the “up” run or descending it in the “down” run, it arrives when fatigue is at its peak. The hill is short but brutally steep, and many winners have said that the race is either won or lost on its slopes.",
+        "Think of it like the final stretch of a taxi ride through a traffic jam: you’re already late, the engine is hot, and the driver has to push through a narrow alley. That extra push can make the difference between arriving on time or missing the appointment entirely."
+      ]
+    },
+    {
+      "heading": "Why the Comrades Still Matters",
+      "paragraphs": [
+        "More than 10,000 runners finish each year within the 11‑ or 12‑hour limit, a testament to the race’s growing popularity. Yet, as participation rose in the 1980s, average finish times and the age of finishers also increased – the marathon has become a challenge for both the young and the seasoned, much like a family braai where grandparents and teenagers share the same grill.",
+        "Beyond the personal triumphs, the race carries a social legacy. In 1975 it opened its doors to black runners and women, paving the way for legends like Vincent Rakabele and Elizabeth Cavanaugh. The rooster’s crow at the start, a tradition begun by Max Trimborn in the 1940s, still replaces the starter’s gun, reminding everyone that the spirit of remembrance endures."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which hill is most often called the race‑deciding point on the Comrades Marathon?",
+    "options": [
+      "Cowies Hill",
+      "Polly Shortts",
+      "Fields Hill"
+    ],
+    "answer": 1,
+    "explain": "Polly Shortts appears at the end of the race when runners are most exhausted, making it the critical hill."
+  },
+  "bigNumber": {
+    "value": "≈88 km",
+    "label": "The Comrades Marathon stretches roughly 88 kilometres between Durban and Pietermaritzburg."
+  },
+  "mythFact": {
+    "myth": "The ‘down’ run is an easy, downhill sprint.",
+    "fact": "Despite the overall descent, the down run includes steep climbs and brutal leg strain, especially on the later hills."
+  },
+  "didYouKnow": "More than 300,000 people have completed the Comrades Marathon since its inception, making it the world’s largest ultramarathon by total finishers.",
+  "rememberIt": "Polly Shortts decides the Comrades – the hill that meets you when you’re already tired.",
+  "recall": [
+    {
+      "q": "What was the original purpose of the Comrades Marathon?",
+      "a": "It was created to honour fallen World War I soldiers."
+    },
+    {
+      "q": "How often does the race direction change?",
+      "a": "The direction alternates each year between an ‘up’ and a ‘down’ run."
+    },
+    {
+      "q": "What tradition replaces the starter’s gun at the beginning of the race?",
+      "a": "A rooster’s crow signals the start of the marathon."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Wally_Hayward_Bust.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Wally Hayward Bust",
+    "credit": "Upjav",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wally_Hayward_Bust.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Vic_Clapham_medal_from_the_2023_Comrades_Marathon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Vic Clapham medal from the 2023 Comrades Marathon",
+      "credit": "Upjav",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vic_Clapham_medal_from_the_2023_Comrades_Marathon.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Robert_Mtshali-gedenkplaket.jpg/1920px-Robert_Mtshali-gedenkplaket.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Robert Mtshali-gedenkplaket",
+      "credit": "I created this image. JMK (talk) 20:37, 22 June 2011 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Mtshali-gedenkplaket.jpg"
+    }
+  ],
+  "source": {
+    "title": "Comrades Marathon",
+    "url": "https://en.wikipedia.org/wiki/Comrades_Marathon"
+  }
+}

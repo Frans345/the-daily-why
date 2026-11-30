@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "section": "general",
+  "slug": "how-wind-turbines-turn-breeze-into-power",
+  "category": "How things work",
+  "title": "How Wind Turbines Turn Breeze into Power",
+  "hook": "Next time you hear the low hum of a turbine on a hill, you’ll know exactly what’s happening inside those giant blades.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "Catching the Wind",
+      "paragraphs": [
+        "A wind turbine is essentially a big, clever windmill that changes moving air into electricity. The wind’s kinetic energy pushes against the blades, making them spin around a hub, much like a bicycle wheel turning when you pedal. Most modern turbines have three long blades that are positioned upwind of the tower, so the wind hits them first and the whole assembly rotates smoothly.",
+        "The blades are usually made from glass‑fiber composites, a material that is light yet strong enough to withstand gusts that can be as forceful as a storm‑driven truck. Some high‑performance models use carbon fibre, which is even stiffer and lighter, allowing the blades to be longer without adding much weight. Longer blades sweep a larger area, and because the power captured grows with the square of the blade length, a turbine with twice the blade span can generate up to four times more electricity."
+      ]
+    },
+    {
+      "heading": "From Spin to Spark",
+      "paragraphs": [
+        "Inside the hub sits a gearbox that steps up the slow rotation of the blades to a much faster speed suitable for a generator. Think of it like the gears on a bike that let you pedal slowly uphill but still go fast on a flat road. The generator then converts this mechanical energy into electrical energy, which is sent down a cable to a transformer and finally onto the grid.",
+        "Because the wind doesn’t blow at a constant rate, turbines are equipped with control systems that adjust blade pitch and even turn the whole rotor out of the wind if speeds get too high. This protects the machine, much like a car’s brakes prevent a wheel from locking up on a slippery road. When the wind is calm, the turbine simply stops turning, which is why wind power is called “intermittent” and often needs storage or backup sources."
+      ]
+    },
+    {
+      "heading": "A Quick History of Turning Air",
+      "paragraphs": [
+        "The idea of using wind to do work is ancient. The earliest recorded wind‑driven machine is the windwheel of Hero of Alexandria, described around the 1st century CE. Practical windmills appeared in Persia during the 7th century, where vertical‑axis “panemone” mills with reed‑covered sails ground grain and pumped water.",
+        "Fast forward to the late 19th century, and inventors began attaching generators to windmills. In 1883, Austrian engineer Josef Friedländer built a 3.7 kW Halladay turbine in Vienna that charged batteries for lamps and tools. A few years later, Scottish academic James Blyth used a wind‑driven generator to light his holiday cottage, and American Charles Brush created the first automatically operated turbine. These early experiments laid the groundwork for the massive, grid‑connected machines we see today."
+      ]
+    },
+    {
+      "heading": "Why Turbines Matter Today",
+      "paragraphs": [
+        "By 2024, wind farms around the world generate over 1,136 gigawatts of power – enough to light up millions of homes. Each year, about 117 GW of new capacity is added, making wind one of the fastest‑growing sources of renewable energy. Compared with coal or gas, wind has the lowest greenhouse‑gas emissions and uses almost no water, a big plus for a country like South Africa that often faces drought.",
+        "The technology also brings economic benefits. Large turbines can feed excess electricity back into the grid, letting households earn money by selling surplus power. Small turbines, on the other hand, can charge batteries for remote sites such as traffic warning signs or farm equipment, keeping them running without diesel generators."
+      ]
+    },
+    {
+      "heading": "Challenges and Surprises",
+      "paragraphs": [
+        "Wind turbines are clean, but they do have environmental impacts, especially on birds and bats. Careful siting and modern blade designs help reduce these risks, much like traffic lights protect pedestrians at busy intersections. Another challenge is the need for storage; because the wind doesn’t follow our electricity demand, batteries or pumped‑hydro systems are often paired with turbines to smooth out supply.",
+        "A surprising twist in the story is the materials debate. Some claim that expanding wind power will spark a race for rare‑earth magnets, yet most turbines use simple induction generators that don’t need those scarce elements. Instead, the real bottleneck is often the steel and concrete needed for towers and foundations, which are abundant and recyclable."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which material is most commonly used for modern turbine blades?",
+    "options": [
+      "Aluminium",
+      "Glass‑fiber composites",
+      "Solid wood"
+    ],
+    "answer": 1,
+    "explain": "Glass‑fiber composites combine light weight with strength, making them ideal for long blades."
+  },
+  "bigNumber": {
+    "value": "1,136 GW",
+    "label": "Global wind power capacity in 2024, enough for millions of homes"
+  },
+  "mythFact": {
+    "myth": "All wind turbines need rare‑earth magnets to work.",
+    "fact": "Most large turbines use induction generators that rely on simple steel, not rare‑earth magnets."
+  },
+  "didYouKnow": "The first megawatt‑class turbine was connected to the U.S. grid in Vermont in 1941, but it stopped after a blade broke during World War II.",
+  "rememberIt": "Wind turbines turn fast‑moving air into clean electricity with three long blades.",
+  "recall": [
+    {
+      "q": "What shape are the most common modern turbine blades?",
+      "a": "They are long, narrow, and made of glass‑fiber composites."
+    },
+    {
+      "q": "Why is wind power considered intermittent?",
+      "a": "Because the wind doesn’t blow at a constant speed, so generation varies."
+    },
+    {
+      "q": "What early civilization first used windmills for practical work?",
+      "a": "Persia (modern Iran) in the 7th century."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Windmills_D1-D4_%28Thornton_Bank%29.jpg/1920px-Windmills_D1-D4_%28Thornton_Bank%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Windmills D1-D4 (Thornton Bank)",
+    "credit": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E8%A5%BF%E7%94%B8%E5%AD%90%E6%A2%81%E9%A3%8E%E8%BD%A6.jpg/1920px-%E8%A5%BF%E7%94%B8%E5%AD%90%E6%A2%81%E9%A3%8E%E8%BD%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "西甸子梁风车",
+      "credit": "shizhao",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E7%94%B8%E5%AD%90%E6%A2%81%E9%A3%8E%E8%BD%A6.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/%D8%A2%D8%B3%D8%A8%D8%A7%D8%AF_%D9%86%D8%B4%D8%AA%DB%8C%D9%81%D8%A7%D9%86.jpg/1920px-%D8%A2%D8%B3%D8%A8%D8%A7%D8%AF_%D9%86%D8%B4%D8%AA%DB%8C%D9%81%D8%A7%D9%86.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "آسباد نشتیفان",
+      "credit": "MorvaridiMeraj",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A2%D8%B3%D8%A8%D8%A7%D8%AF_%D9%86%D8%B4%D8%AA%DB%8C%D9%81%D8%A7%D9%86.jpg"
+    }
+  ],
+  "source": {
+    "title": "Wind turbine",
+    "url": "https://en.wikipedia.org/wiki/Wind_turbine"
+  }
+}
