@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "section": "general",
+  "slug": "from-imperial-rolls-to-bathroom-rolls",
+  "category": "History behind everyday things",
+  "title": "From Imperial Rolls to Bathroom Rolls",
+  "hook": "Ever wondered why a simple roll of paper has a royal past and a modern‑day controversy?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Strip of History",
+      "paragraphs": [
+        "When you pull a sheet from the roll, you’re holding a piece of a story that stretches back over a thousand years. The earliest recorded use of paper for hygiene comes from China in the 6th century AD, where scholars like Yan Zhitui warned that paper bearing sacred texts was unfit for toilet purposes. By the Tang dynasty (618–907 AD), an Arab traveler noted that the Chinese simply wiped with paper instead of washing with water.",
+        "Paper manufacturing in China had already been a craft for centuries, but it wasn’t until the early 14th century that toilet paper became a mass‑produced commodity. Records from Zhejiang province speak of ten million packages of 1,000‑to‑10,000 sheets being made each year. A few decades later, the imperial court in Nanjing ordered 720 000 sheets—each about 60 by 90 cm—for everyday use, while the emperor’s family received 15 000 sheets of perfumed, soft‑fabric paper."
+      ]
+    },
+    {
+      "heading": "Guess Before You Read",
+      "paragraphs": [
+        "Before we get to the modern era, try this:",
+        "Which invention helped turn loose sheets into the familiar roll we know today?"
+      ]
+    },
+    {
+      "heading": "From Sheets to Rolls",
+      "paragraphs": [
+        "In the West, the leap from flat sheets to rolls happened in the 19th century. Joseph Gayetty introduced the first commercially sold toilet paper in the United States in 1857, selling flat, medicated sheets in individual packets. The real game‑changer arrived in 1883 when Seth Wheeler patented a roll‑based dispenser, and the Scott Paper Company began marketing rolled paper in 1890. The roll made it easy to keep the product within arm’s reach of a toilet, turning a luxury into a household staple.",
+        "The roll also solved a practical problem: the flush toilet. Heavier, thicker paper could clog the trap that prevents sewer gases from escaping. As indoor plumbing spread, manufacturers refined the product to be softer, thinner, and less likely to cause blockages. By the 1930s, companies even bragged about “splinter‑free” paper, showing how far the industry had come from rough hemp or stone shavings."
+      ]
+    },
+    {
+      "heading": "Layers, Patterns, and the Great Debate",
+      "paragraphs": [
+        "Today most rolls are white, embossed with a pattern, and come in one‑ to six‑ply. The embossing isn’t just for looks; it adds surface area, making each sheet more effective at picking up waste. The number of plies determines strength and absorbency—think of a two‑ply roll as the difference between a single‑layer T‑shirt and a double‑layer one you’d wear on a chilly evening.",
+        "Even the direction the roll hangs—over or under—sparks lively debate in households. While the choice is personal, the over‑hang makes it easier to grab the leading edge, much like a braai skewer that’s positioned for the first turn."
+      ]
+    },
+    {
+      "heading": "Beyond the Bathroom",
+      "paragraphs": [
+        "Toilet paper isn’t limited to wiping after a bathroom visit. Its softness and absorbency make it a handy substitute for facial tissue, a quick way to wipe sweat after a jog, or even a teenage prank known as “toilet‑papering” a neighbour’s house. In the 1990s, the UK introduced moist wipes marketed as a cleaner alternative, especially for women during menstruation. However, these “flushable” wipes have caused massive blockages—so‑called fatbergs—in sewer systems, prompting many municipalities to warn against flushing them.",
+        "In parts of the world where paper or plumbing is scarce, people still rely on water, bidets, or natural materials like leaves and corn cobs. The preference for water over paper is rooted in the belief that it’s more sanitary, a practice that persists in many cultures despite the global dominance of the roll."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What invention turned loose sheets of paper into the familiar bathroom roll?",
+    "options": [
+      "The invention of the perforated paper strip",
+      "The patent for a roll‑based dispenser in 1883",
+      "The introduction of embossed patterns on paper"
+    ],
+    "answer": 1,
+    "explain": "Seth Wheeler’s 1883 patent for a roll‑based dispenser made it practical to store and dispense paper in a continuous roll."
+  },
+  "bigNumber": {
+    "value": "10 million packages",
+    "label": "Annual toilet‑paper packages produced in 14th‑century Zhejiang, showing early mass production."
+  },
+  "mythFact": {
+    "myth": "Toilet paper was invented in the United States in the 1800s.",
+    "fact": "Paper for hygiene was used in China as early as the 6th century AD, long before modern US patents."
+  },
+  "didYouKnow": "In 1747, Lord Chesterfield wrote about a man who tore pages from a cheap edition of Horace to use as toilet paper, highlighting how newspapers once served as a disposable cleaning aid.",
+  "rememberIt": "Toilet paper went from imperial Chinese sheets to roll‑based dispensers in the 1880s.",
+  "recall": [
+    {
+      "q": "Which Chinese emperor’s family received perfumed toilet paper?",
+      "a": "The Hongwu Emperor’s imperial family."
+    },
+    {
+      "q": "What product did the Scott Paper Company popularize in 1890?",
+      "a": "Rolled toilet paper."
+    },
+    {
+      "q": "Why are modern toilet rolls embossed?",
+      "a": "Embossing increases surface area, improving cleaning effectiveness."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Toiletpapier_%28Gobran111%29.jpg/1920px-Toiletpapier_%28Gobran111%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Toiletpapier (Gobran111)",
+    "credit": "Brandon Blinkenberg",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/William_Hogarth_-_A_Just_View_of_the_British_Stage.png/1920px-William_Hogarth_-_A_Just_View_of_the_British_Stage.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "William Hogarth - A Just View of the British Stage",
+      "credit": "William Hogarth",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_A_Just_View_of_the_British_Stage.png"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Toiletpaper18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Toiletpaper18",
+      "credit": "Mia from Potsdam, Germany",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toiletpaper18.jpg"
+    }
+  ],
+  "source": {
+    "title": "Toilet paper",
+    "url": "https://en.wikipedia.org/wiki/Toilet_paper"
+  }
+}

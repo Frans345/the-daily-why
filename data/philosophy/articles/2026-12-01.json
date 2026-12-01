@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-01",
+  "section": "philosophy",
+  "slug": "al-farabi-the-first-systematic-philosopher-of-islam",
+  "category": "Medieval",
+  "title": "Al‑Farabi: The First Systematic Philosopher of Islam",
+  "hook": "Imagine trying to stitch together music, logic and politics into one grand picture. That was exactly what al‑Farabi set out to do over a thousand years ago.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who He Was and When He Lived",
+      "paragraphs": [
+        "Abu Nasr Muhammad al‑Farabi was born around 870 in the broad region of Khurasan – a stretch of Central Asia that now includes parts of Kazakhstan, Turkmenistan and Afghanistan. He died in Damascus in late 950 or early 951, a time when the Islamic world was buzzing with scholars travelling between Baghdad, Damascus and Cairo.",
+        "The details of his early life are sketchy; biographers from the 12th and 13th centuries admit they had to rely on hearsay.  What we do know is that he spent most of his adult years in Baghdad, studying with Syriac Christian scholars such as Yuhanna ibn Haylan and Yahya ibn Adi.  Later he moved to Damascus, with a short stop in Egypt, before returning to Damascus where he passed away."
+      ]
+    },
+    {
+      "heading": "Key Moments in His Life",
+      "paragraphs": [
+        "One pivotal episode was al‑Farabi’s long stay in Baghdad, the intellectual capital of the Abbasid Caliphate.  There he absorbed Greek philosophy – especially the works of Aristotle and Plato – through Arabic translations, and began to weave those ideas into a new system that spoke the language of Islam.  This period also saw him develop his expertise in music theory, writing treatises that linked the harmony of scales to the harmony of the cosmos.",
+        "Another turning point came when he left Baghdad for Damascus.  The move exposed him to different scholarly circles and gave him the freedom to write his major political works, such as the \"Virtuous City\" (al‑Madinah al‑Fadila).  In these texts he imagined an ideal society ruled by a philosopher‑king, echoing Plato but also grounding the idea in Islamic concepts of justice and the divine order."
+      ]
+    },
+    {
+      "heading": "What He Believed – Made Simple",
+      "paragraphs": [
+        "Al‑Farabi argued that all knowledge fits into a single, coherent system.  Think of it like a South African braai: you have the fire, the meat, the spices, and the people gathering around.  Each element has its own role, but together they create the whole experience.  In al‑Farabi’s view, logic is the fire that lights the mind, language is the meat that carries ideas, and metaphysics – the study of ultimate reality – is the spice that gives life its flavor.  By mastering each part, a person can understand the universe and live a good life.",
+        "He also believed that the best ruler should be a philosopher, someone who understands this integrated system.  Just as a taxi driver who knows every shortcut can get passengers to their destination quickly and safely, a philosopher‑king knows the true nature of reality and can guide the community toward harmony.  Al‑Farabi distinguished between the \"practical\" world we experience daily and the \"intellectual\" realm of perfect forms; the latter, he claimed, is where true knowledge resides and where the soul finds its ultimate fulfillment.",
+        "Finally, al‑Farabi saw music as more than entertainment.  He taught that the mathematical ratios governing musical intervals reflect the same order that structures the heavens.  In other words, when you hear a well‑tuned choir, you are hearing a miniature echo of the cosmic harmony that governs planets and stars."
+      ]
+    },
+    {
+      "heading": "His Legacy Today",
+      "paragraphs": [
+        "Al‑Farabi’s ideas rippled through centuries of thought.  Medieval scholars such as Avicenna and Averroes built on his synthesis of Greek philosophy and Islamic theology, while later thinkers in the Latin West, including Albertus Magnus, encountered his works through Latin translations.  In modern times, his concept of a \"virtuous city\" informs contemporary discussions about the relationship between knowledge, ethics and governance.  Politicians and educators still cite his model when debating how expertise should shape public policy.",
+        "His music theory also left a mark.  The medieval Islamic world used his scale systems to develop new musical modes that are still heard in traditional Persian and Central Asian music today.  Even contemporary philosophers of mind reference al‑Farabi when they talk about how language structures thought, showing that his attempt to bind logic, language and reality remains relevant."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What kind of city did al‑Farabi imagine as the ideal society?",
+    "options": [
+      "A bustling market town",
+      "A virtuous city ruled by philosophers",
+      "A fortified desert oasis"
+    ],
+    "answer": 1,
+    "explain": "Al‑Farabi’s \"Virtuous City\" describes an ideal community guided by philosophical wisdom, not merely economic or defensive concerns."
+  },
+  "bigNumber": {
+    "value": "c. 870–951",
+    "label": "Al‑Farabi lived roughly 80 years across the 9th and 10th centuries, a period of intense intellectual activity in the Islamic world."
+  },
+  "mythFact": {
+    "myth": "Al‑Farabi was purely a Persian scholar.",
+    "fact": "Sources disagree on his ethnicity; some medieval biographers call him Turkic, others Persian, and modern scholars consider the evidence inconclusive."
+  },
+  "didYouKnow": "Al‑Farabi was known in the Latin West as \"Alpharabius,\" and his works were read by European scholars well into the Renaissance.",
+  "rememberIt": "Al‑Farabi tried to unite logic, language, music and politics into one harmonious system.",
+  "recall": [
+    {
+      "q": "Where did al‑Farabi spend most of his scholarly life?",
+      "a": "In Baghdad, studying with Syriac Christian scholars."
+    },
+    {
+      "q": "What was the title of his political work that described an ideal society?",
+      "a": "The \"Virtuous City\" (al‑Madinah al‑Fadila)."
+    },
+    {
+      "q": "Which field besides philosophy did al‑Farabi contribute to?",
+      "a": "Music theory, linking musical harmony to cosmic order."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alpharabius_in_Liber_Chronicarum_1493_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Alpharabius in Liber Chronicarum 1493 AD",
+    "credit": "Mr.Nostalgic",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpharabius_in_Liber_Chronicarum_1493_AD.png"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/KazakhstanP20-200Tenge-1999-donatedoy_f.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "KazakhstanP20-200Tenge-1999-donatedoy f",
+      "credit": "Национальный Банк Республики Казахстан (National Bank of the Republic of Kazakhstan) (banknote), Omer Yalcinkaya (photo)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KazakhstanP20-200Tenge-1999-donatedoy_f.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Bodlein_Library_MS._Arab.d.84_roll332_frame1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Bodlein Library MS. Arab.d.84 roll332 frame1",
+      "credit": "Farabi",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodlein_Library_MS._Arab.d.84_roll332_frame1.jpg"
+    }
+  ],
+  "source": {
+    "title": "Al-Farabi",
+    "url": "https://en.wikipedia.org/wiki/Al-Farabi"
+  }
+}

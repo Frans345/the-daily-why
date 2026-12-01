@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "section": "sport",
+  "slug": "how-a-flap-changed-the-race",
+  "category": "Motorsport",
+  "title": "How a Flap Changed the Race",
+  "hook": "Imagine you could pull a lever and make your car sprint a few extra metres past a rival – that’s exactly what DRS does in Formula 1.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Why Overtaking Was a Problem",
+      "paragraphs": [
+        "In the high‑speed world of Formula 1, the very wings that keep the cars glued to the tarmac also create a wall of turbulent air behind them. The following car’s front wing runs through this mess, losing grip and making it hard to pull alongside the leader. It’s a bit like trying to walk behind someone who’s fanning a large paper fan – the breeze pushes you off balance.",
+        "Because of that turbulence, passes were rare and races could become a procession of cars stuck in a single line. Fans wanted more drama, and teams needed a way to give the trailing driver a chance without turning the sport into a pure guessing game."
+      ]
+    },
+    {
+      "heading": "The Birth of DRS",
+      "paragraphs": [
+        "The drag reduction system, or DRS, arrived in 2011 as a clever piece of adjustable rear‑wing geometry. A small flap, up to 85 mm (about 3.3 in) high, could be lifted by the driver at the press of a button. When open, the wing creates far less drag, letting the car accelerate faster on the straight. Think of it as a cyclist popping a small air‑deflector to cut wind resistance when sprinting to the finish.",
+        "The FIA set strict conditions: the chasing car had to be within one second of the car ahead at a designated detection point, and the driver could only open the flap inside a pre‑marked activation zone. This kept the advantage a tactical one, not a permanent speed boost. The first driver to use it in a race was Jenson Button, and the last before the system’s removal in 2025 was Andrea Kimi Antonelli."
+      ]
+    },
+    {
+      "heading": "How Much Faster Is It?",
+      "paragraphs": [
+        "The speed gain from DRS is surprisingly modest. The governing body estimates an extra 10–12 km/h (6–7.5 mph) by the end of the activation zone, while independent engineers suggest a more conservative 4–5 km/h (2.5–3 mph). That’s roughly the difference between a brisk walk and a light jog – enough to close a tiny gap but not enough to make skill irrelevant.",
+        "Because the flap also reduces downforce, drivers must be careful: the advantage only lasts on the straight. As soon as they brake for the next corner, the flap closes and the wing regains its grip‑giving shape. In qualifying, where there are no other cars to block you, the half‑second per lap advantage that Sam Michael once quoted can be decisive, especially on circuits like Monza where every kilometre per hour matters."
+      ]
+    },
+    {
+      "heading": "Rules That Keep the Drama Alive",
+      "paragraphs": [
+        "DRS is not a free‑for‑all. Besides the one‑second proximity rule, the system cannot be used until the end of the first racing lap after the start, a safety‑car restart, or a red‑flag period. In 2024 the FIA relaxed the start rule, allowing use after just one lap instead of two, hoping to spark more early‑stage action.",
+        "The race director can also disable DRS in dangerous conditions – for example, heavy rain at the 2011 Canadian Grand Prix saw the flap locked shut for safety. A dashboard light tells the driver when the system is legal, and a line on the track marks the detection point. The defending driver, unless within a second of another car ahead, cannot activate DRS, preventing a leader from simply pulling away with a permanent speed boost."
+      ]
+    },
+    {
+      "heading": "The End of an Era and What Comes Next",
+      "paragraphs": [
+        "After fifteen seasons, DRS was finally dropped for the 2026 season, replaced by a more sophisticated “active aerodynamics” package that can adjust wing angles continuously, not just in a binary open/closed state. The idea is to keep overtaking possibilities while giving engineers more freedom to fine‑tune the car’s balance.",
+        "DRS lives on in the junior formulas – Formula 2 and Formula 3 still use it – so the next generation of drivers will grow up knowing how to exploit a temporary speed boost. The legacy of DRS is a sport that learned to balance pure engineering with the spectacle fans crave, turning a tiny flap into a catalyst for countless memorable passes."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What is the primary aerodynamic benefit of opening the DRS flap?",
+    "options": [
+      "It increases downforce for better cornering",
+      "It reduces drag to raise top speed on straights",
+      "It cools the engine by improving airflow"
+    ],
+    "answer": 1,
+    "explain": "Opening the flap reduces aerodynamic drag, allowing the car to accelerate faster on the straight."
+  },
+  "bigNumber": {
+    "value": "85 mm",
+    "label": "Maximum lift of the DRS flap, about the height of a standard soda can."
+  },
+  "mythFact": {
+    "myth": "DRS gives a car a huge speed boost, making overtaking effortless.",
+    "fact": "The actual gain is only 4–12 km/h, enough to help a pass but still requiring driver skill."
+  },
+  "didYouKnow": "The Nissan DeltaWing used a free‑use adjustable wing at the 2012 Le Mans, showing that DRS concepts can appear outside Formula 1.",
+  "rememberIt": "DRS is a driver‑controlled flap that trims drag for a short burst of speed, not a permanent power upgrade.",
+  "recall": [
+    {
+      "q": "When can a driver first use DRS after a race start under the 2024 rules?",
+      "a": "After the first racing lap is completed."
+    },
+    {
+      "q": "What is the maximum distance the DRS flap can lift from the wing?",
+      "a": "85 millimetres."
+    },
+    {
+      "q": "Which two drivers made the first and last successful DRS overtakes in F1?",
+      "a": "Fernando Alonso was first, Lance Stroll was last."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/RB7_adjustable_rear_wing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "RB7 adjustable rear wing",
+    "credit": "Gil Abrantes from Portugal derivative work (crop and merge): Sasha Krotov",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RB7_adjustable_rear_wing.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sepang_drs.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Sepang drs",
+      "credit": "Artyom Gavrichenkov",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepang_drs.png"
+    }
+  ],
+  "source": {
+    "title": "Drag reduction system",
+    "url": "https://en.wikipedia.org/wiki/Drag_reduction_system"
+  }
+}
