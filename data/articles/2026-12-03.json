@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "section": "general",
+  "slug": "why-honey-bees-buzz-around-our-lives",
+  "category": "Nature and animals",
+  "title": "Why Honey Bees Buzz Around Our Lives",
+  "hook": "Next time you see a bee hovering over a flower, you’re watching a tiny, centuries‑old farmer at work.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Buzzing Builders",
+      "paragraphs": [
+        "Honey bees belong to the genus Apis, a Latin word that simply means “bee”. Unlike most insects, they live in permanent nests called beehives, which are made up of thousands of hexagonal wax cells. The hexagon is not a design choice; it uses the least amount of wax while giving each cell the most space – a bit like packing a suitcase efficiently for a long road trip.",
+        "These wax cells are secreted by worker bees from special glands on their abdomen. As the workers chew the wax, they shape it into perfect little honeycombs. The result is a sturdy, reusable storage system that can hold honey, pollen, and the bee larvae themselves. Think of it as a natural version of a pantry that never runs out of shelves."
+      ]
+    },
+    {
+      "heading": "From Nectar to Gold",
+      "paragraphs": [
+        "When a bee lands on a flower, it sucks up nectar – a sugary liquid – and stores it in its honey‑stomach. Back at the hive, the bee regurgitates the nectar, passing it from mouth to mouth until enzymes turn it into honey. The honey is then thickened by fanning wings to evaporate water, creating a long‑lasting food reserve.",
+        "Honey isn’t just a sweet treat for us; it’s the colony’s emergency fuel. In winter, when flowers are scarce, bees survive on the honey they stored months earlier. This surplus is why humans have prized honey since the time of Egyptian pyramids – it’s a natural, shelf‑stable energy source that never spoils."
+      ]
+    },
+    {
+      "heading": "A World‑Wide Family",
+      "paragraphs": [
+        "There are about eight living honey‑bee species and 43 subspecies, but only two have ever been truly domesticated: the western honey bee (Apis mellifera) and the eastern honey bee (Apis cerana). The western species is the one you’ll find on most commercial farms, while the eastern one is common in South, Southeast and East Asia.",
+        "Honey bees originally evolved in mainland Afro‑Eurasia. Humans carried them across the globe after the Age of Discovery – to South America in the early 1500s, to North America in the early 1600s, and even to Australia in the early 1800s. Today they are on every continent except Antarctica, living in gardens, farms, and city rooftops."
+      ]
+    },
+    {
+      "heading": "Little Giants and Dwarfs",
+      "paragraphs": [
+        "Not all honey bees are the same size. The dwarf honey bees (Micrapis) such as Apis florea are tiny, yellow insects that build exposed combs on low branches. Their stings often can’t pierce human skin, so beekeepers can handle them with little protection. In contrast, the giant honey bees (Megapis) like Apis dorsata build massive single combs on high tree limbs or cliffs and can defend their hives fiercely.",
+        "These size differences matter for humans too. Dwarf species are easier to manage for small‑scale honey harvesting, while giant species produce huge honey stores that attract honey hunters – sometimes even bears or honey badgers. The diversity shows how evolution shaped bees for different habitats, and why we see such varied beekeeping practices across the world."
+      ]
+    },
+    {
+      "heading": "Beyond Honey – The Bee’s Other Gifts",
+      "paragraphs": [
+        "Bees don’t just make honey; they also produce wax, royal jelly, and venom. Beeswax is harvested for candles, soaps, lip balms, and even the lost‑wax casting process used in sculpture. Royal jelly, a protein‑rich secretion fed to queen larvae, is marketed in some health products, while bee venom finds a place in alternative medicine.",
+        "All these products stem from the same colony that pollinates our crops. In fact, honey bees are the most valuable beneficial insects to agriculture, moving pollen between flowers and boosting yields of everything from almonds to avocados. Without their daily trips, many of the foods on our tables would be far more expensive or disappear altogether."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these statements about honey‑bee colonies is true?",
+    "options": [
+      "A single hive can contain up to 20,000 bees at its peak.",
+      "Honey bees store their honey in round, ball‑shaped cells.",
+      "Only male bees can sting when they feel threatened."
+    ],
+    "answer": 0,
+    "explain": "A healthy hive often reaches about 20,000 workers, while honeycomb cells are hexagonal and only females (workers and queens) can sting."
+  },
+  "bigNumber": {
+    "value": "≈20,000",
+    "label": "Typical number of adult bees in a thriving summer colony."
+  },
+  "mythFact": {
+    "myth": "All bees die after they sting.",
+    "fact": "Only honey‑bee workers lose their stingers; male drones and many other insects can sting repeatedly."
+  },
+  "didYouKnow": "The oldest fossil honey‑bee, Apis nearctica, was found in Nevada and is about 14 million years old, showing that bees once roamed North America long before humans arrived.",
+  "rememberIt": "Honey bees are tiny architects, farmers, and chemists rolled into one buzzing colony.",
+  "recall": [
+    {
+      "q": "What shape are the wax cells that honey bees build?",
+      "a": "They are hexagonal."
+    },
+    {
+      "q": "Which two honey‑bee species have been truly domesticated?",
+      "a": "Apis mellifera and Apis cerana."
+    },
+    {
+      "q": "Why do honey bees fan their wings over stored honey?",
+      "a": "To evaporate water and thicken the honey."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Pfurtscheller_Table_13.png/1920px-Pfurtscheller_Table_13.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Pfurtscheller Table 13",
+    "credit": "Paul Pfurtscheller",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pfurtscheller_Table_13.png"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Honeybee_thermal_defence01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Honeybee thermal defence01",
+      "credit": "Takahashi",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honeybee_thermal_defence01.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Honeybee_pollen_turnips.jpg/1920px-Honeybee_pollen_turnips.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Honeybee pollen turnips",
+      "credit": "Geo Lightspeed7",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honeybee_pollen_turnips.jpg"
+    }
+  ],
+  "source": {
+    "title": "Honey bee",
+    "url": "https://en.wikipedia.org/wiki/Honey_bee"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "section": "sport",
+  "slug": "the-endless-wimbledon-duel",
+  "category": "Tennis",
+  "title": "The Endless Wimbledon Duel",
+  "hook": "Imagine a tennis match that stretched longer than a typical work week, pausing for darkness and resuming like a marathon that refuses to end.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "Setting the Stage",
+      "paragraphs": [
+        "It was a warm June evening in 2010 at Wimbledon, the world’s most storied grass‑court tournament. On Court 18, a modest outer court that usually hosts early‑round battles, 23‑seeded American John Isner was drawn against French qualifier Nicolas Mahut, a player who had fought his way through three grueling qualifying rounds just to earn a spot.",
+        "Both men were known for one thing: big serves. Isner, standing over two metres tall, could launch a ball at speeds that made the ball boys wince, while Mahut’s left‑handed swing was equally lethal. The match was scheduled as a best‑of‑five‑sets affair, the standard for men’s Grand Slam tennis, with the first four sets decided by tiebreaks if needed, but the fifth set played until one player led by two games."
+      ]
+    },
+    {
+      "heading": "The First Four Sets – A Tale of Two Serves",
+      "paragraphs": [
+        "Isner took the opening set 6‑4, breaking Mahut’s serve after a double‑fault mishap. Mahut answered in the second set, 6‑3, breaking Isner to love early on. The third and fourth sets turned into serve‑holding showcases, each ending in a tiebreak. Mahut edged the third set tiebreak 9‑7, while Isner claimed the fourth 7‑3, leaving the match dead‑locked at two sets apiece.",
+        "At 9:07 pm on Tuesday, daylight faded and the match was suspended. The crowd, already buzzing from the back‑and‑forth drama, was left with a cliffhanger: a tied fifth set and a question of how long the two giants could keep serving without a break."
+      ]
+    },
+    {
+      "heading": "Day Two – The Marathon Begins",
+      "paragraphs": [
+        "Play resumed on Wednesday at 2:05 pm. The fifth set quickly turned into a test of endurance rather than skill. Isner fanned out four match points, but Mahut saved each one – first at 9‑10, then twice at 32‑33, and finally at 58‑59, when Mahut even led 40‑15 on his serve. The scoreboard, designed for ordinary matches, froze at 47‑47 and later went dark, forcing IBM programmers to scramble a hot‑fix to keep the numbers moving.",
+        "Spectators chanted “We want more, we want more,” echoing the fervour of a South African braai where guests keep adding meat to the grill. Yet the sun set again, and at 9:09 pm darkness forced a second suspension with the score dead‑locked at 59‑59. Both men had barely slept, survived on recovery shakes, pizza boxes, and coconut water, and even took ice baths to stave off cramping."
+      ]
+    },
+    {
+      "heading": "Day Three – The Final Sprint",
+      "paragraphs": [
+        "Thursday’s afternoon brought the decisive climax. Isner, serving at 68‑68, held his nerve, winning four straight points after Mahut fell behind 0‑30. At 68‑69, Mahut served at 15‑15 and produced a beautiful drop shot that seemed destined to win the point, but Isner, stationed far back, simply could not chase it down. The rally that followed saw Isner unleash a daring inside‑out forehand and then a down‑the‑line backhand passing shot to seal his 14th break point of the match.",
+        "When the final game ended 70‑68, the scoreboard finally displayed a result no one had imagined. The match had lasted 11 hours and 5 minutes, spread over three days, and featured 183 games – the most ever in a single professional tennis match. Isner’s victory was a 6‑4, 3‑6, 6‑7, 7‑6, 70‑68 triumph that rewrote the record books."
+      ]
+    },
+    {
+      "heading": "Why It Still Matters",
+      "paragraphs": [
+        "Beyond the sheer numbers, the Isner–Mahut epic forced tennis’s governing bodies to confront a glaring flaw: a final set that could, in theory, go on forever. In 2019, Wimbledon introduced a 12‑12 tie‑break in the fifth set, and by 2022 a 10‑point tie‑break at 6‑6 became standard across all Grand Slams. Those changes protect players from the physical toll of marathon matches and keep tournaments on schedule, something organizers learned the hard way from a match that needed a hot‑fix for its own scoreboard.",
+        "The match also highlighted the human side of elite sport. While the world watched the numbers, the players were dealing with sleep deprivation, hunger, and the simple need to stay hydrated. Their story reminds us that even the strongest athletes are just people who, like us, need a good meal and a few hours of rest before they can keep going."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "How many games were played in the longest professional tennis match ever?",
+    "options": [
+      "147",
+      "183",
+      "210"
+    ],
+    "answer": 1,
+    "explain": "The Isner–Mahut match featured 183 games, far exceeding a typical five‑set match."
+  },
+  "bigNumber": {
+    "value": "70–68",
+    "label": "Final set score, the longest set ever recorded in a Grand Slam."
+  },
+  "mythFact": {
+    "myth": "A tennis match must end with a tiebreak at 6‑6 in every set.",
+    "fact": "Before 2019 Wimbledon used no tiebreak in the final set, allowing games to continue until a two‑game lead."
+  },
+  "didYouKnow": "The court’s electronic scoreboard was only programmed to display scores up to 47‑47, so it froze and went dark during the marathon.",
+  "rememberIt": "The Isner–Mahut match turned a simple serve‑off into a historic marathon that changed tennis rules.",
+  "recall": [
+    {
+      "q": "What caused the match to be paused twice?",
+      "a": "Darkness, because the grass courts have no floodlights."
+    },
+    {
+      "q": "Which rule change was prompted by this match?",
+      "a": "The introduction of a final‑set tie‑break in Grand Slam tournaments."
+    },
+    {
+      "q": "How long did the entire match last?",
+      "a": "Eleven hours and five minutes."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/John_Isner_at_the_2009_US_Open_01.jpg/1920px-John_Isner_at_the_2009_US_Open_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "John Isner at the 2009 US Open 01",
+    "credit": "Charlie Cowins",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Isner_at_the_2009_US_Open_01.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Plaque_on_Wimbledon_Court_No._18_to_commemorate_the_longest_match_in_tennis_history_between_John_Isner_and_Nicolas_Mahut_on_22-24_June_2010.jpg/1920px-Plaque_on_Wimbledon_Court_No._18_to_commemorate_the_longest_match_in_tennis_history_between_John_Isner_and_Nicolas_Mahut_on_22-24_June_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Plaque on Wimbledon Court No. 18 to commemorate the longest match in tennis history between John Isner and Nicolas Mahut on 22-24 June 2010",
+      "credit": "Jonotennis",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_on_Wimbledon_Court_No._18_to_commemorate_the_longest_match_in_tennis_history_between_John_Isner_and_Nicolas_Mahut_on_22-24_June_2010.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nicolas_Mahut_at_the_2009_Wimbledon_Championships_01.jpg/1920px-Nicolas_Mahut_at_the_2009_Wimbledon_Championships_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Nicolas Mahut at the 2009 Wimbledon Championships 01",
+      "credit": "Bruno Girin",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Mahut_at_the_2009_Wimbledon_Championships_01.jpg"
+    }
+  ],
+  "source": {
+    "title": "Isner–Mahut match at the 2010 Wimbledon Championships",
+    "url": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+  }
+}

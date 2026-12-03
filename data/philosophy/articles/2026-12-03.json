@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "section": "philosophy",
+  "slug": "why-sartre-said-we-re-all-free-to-choose",
+  "category": "20th century",
+  "title": "Why Sartre Said We’re All Free to Choose",
+  "hook": "Imagine walking into a braai where everyone argues about who should bring the meat. Jean‑Paul Sartre would say that argument itself shows how we each create our own values.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Parisian Mind in Turbulent Times",
+      "paragraphs": [
+        "Jean‑Paul Sartre was born on 21 June 1905 in Paris, the only child of a naval officer and Anne‑Marie Schweitzer. His father died when he was two, and his grandfather, a German‑teacher, introduced him to literature and mathematics, laying the groundwork for a lifelong love of ideas. He later studied at the elite École Normale Supérieure, where he met future collaborators like Raymond Aron and Paul Nizan and began the prank‑filled reputation that would follow him for decades.",
+        "Sartre’s early adult years were marked by both academic work and political unrest. He taught in lycées across France, from Le Havre to Paris, while also publishing satirical cartoons that once fooled newspapers into announcing an honorary degree for Charles Lindbergh. The outbreak of World War II pulled him into the French army; he was captured, released, and then helped found the resistance group Socialisme et Liberté, using his pen to fight occupation as much as his rifle."
+      ]
+    },
+    {
+      "heading": "Existentialism in Plain Language",
+      "paragraphs": [
+        "At the heart of Sartre’s philosophy is the idea of \"bad faith\" (mauvaise foi) versus authentic living. He argued that we are condemned to be free – we cannot escape the responsibility of choosing who we are, even when society tries to label us. Think of a taxi driver in Johannesburg who tells passengers, \"I have no choice, the traffic is terrible,\" yet still decides whether to take a shortcut or stay on the main road. Sartre would say that the driver is exercising freedom, even if he pretends otherwise.",
+        "His most famous work, *Being and Nothingness* (1943), explores how consciousness separates us from the world, allowing us to reflect and act. In a more accessible form, *Existentialism Is a Humanism* (1946) presents the claim that \"existence precedes essence\": we first exist, then define ourselves through actions. No pre‑written script dictates our moral compass; we write it as we go, much like deciding the braai menu on the spot rather than following a strict recipe."
+      ]
+    },
+    {
+      "heading": "From Theory to Activism",
+      "paragraphs": [
+        "Sartre didn’t keep his ideas confined to the ivory tower. After the war he co‑founded the influential journal *Les Temps modernes*, using it as a platform to champion anti‑colonial movements, condemn French policies in Algeria, and oppose U.S. involvement in Vietnam. His political stance shifted over time, aligning at moments with Marxism, Libertarian Marxism, and even Maoism, yet he always emphasized personal responsibility within collective struggle.",
+        "A striking episode is his 1964 Nobel Prize in Literature. Though the Academy awarded him the prize, Sartre publicly refused it, insisting that a writer should not become an institution. He believed that accepting official honors would compromise the very freedom he championed, turning a creator into a state‑approved figure."
+      ]
+    },
+    {
+      "heading": "Sartre’s Legacy in Everyday Life",
+      "paragraphs": [
+        "Today, Sartre’s insistence on freedom and responsibility shows up in everything from modern self‑help books to debates about social media authenticity. When a South African influencer claims \"I’m just being me\" while carefully curating every post, Sartre would ask whether that is genuine choice or a performance to avoid criticism – a contemporary version of bad faith.",
+        "His ideas also shape academic fields: sociology, critical theory, post‑colonial studies, and literary criticism all trace roots back to his existential analysis. Even popular culture references his famous line from the play *No Exit*: \"Hell is other people,\" reminding us that our relationships constantly test our authenticity."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What major award did Sartre famously decline?",
+    "options": [
+      "Nobel Prize in Literature",
+      "Pulitzer Prize",
+      "Man Booker Prize"
+    ],
+    "answer": 0,
+    "explain": "Sartre was awarded the 1964 Nobel Prize in Literature but tried to refuse it, believing a writer should not become an institution."
+  },
+  "bigNumber": {
+    "value": "50,000",
+    "label": "Mourners attended Sartre’s funeral, showing his lasting impact on French society."
+  },
+  "mythFact": {
+    "myth": "Sartre accepted the Nobel Prize and used the money for his projects.",
+    "fact": "He was awarded the prize but attempted to refuse it, saying a writer should not become an institution."
+  },
+  "didYouKnow": "Sartre was a cousin of the famous humanitarian Albert Schweitzer, linking him to a family known for both intellectual and moral activism.",
+  "rememberIt": "We are free to choose, and that freedom makes us responsible for who we become.",
+  "recall": [
+    {
+      "q": "What does \"existence precedes essence\" mean in Sartre’s view?",
+      "a": "We exist first and then define ourselves through our actions."
+    },
+    {
+      "q": "Which wartime group did Sartre help found?",
+      "a": "The resistance group Socialisme et Liberté."
+    },
+    {
+      "q": "What major literary award did Sartre refuse?",
+      "a": "The 1964 Nobel Prize in Literature."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jean_Paul_Sartre_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Jean Paul Sartre 1965",
+    "credit": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0 nl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Sartre_1965.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Simone_de_Beauvoir_%26_Jean-Paul_Sartre_in_Beijing_1955.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Simone de Beauvoir & Jean-Paul Sartre in Beijing 1955",
+      "credit": "刘东鳌(Liu Dong'ao)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_%26_Jean-Paul_Sartre_in_Beijing_1955.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sartre_and_de_Beauvoir_at_Balzac_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Sartre and de Beauvoir at Balzac Memorial",
+      "credit": "Unknown. Copyright holder is Archives Gallimard at Paris, Archives Gallimard no longer exists",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sartre_and_de_Beauvoir_at_Balzac_Memorial.jpg"
+    }
+  ],
+  "source": {
+    "title": "Jean-Paul Sartre",
+    "url": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+  }
+}
