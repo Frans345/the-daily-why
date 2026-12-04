@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "section": "philosophy",
+  "slug": "mencius-the-sage-who-believed-we-re-born-good",
+  "category": "Ancient China",
+  "title": "Mencius: The Sage Who Believed We’re Born Good",
+  "hook": "Imagine a teacher who argued that every child already carries a seed of kindness, waiting for the right soil.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Was Mencius?",
+      "paragraphs": [
+        "Mencius, whose family name was Meng and personal name Ke, lived in ancient China roughly between 371 and 289 BC. He was born in the small state of Zou, in what is today Zoucheng, Shandong province. As a fourth‑generation disciple of Confucius, he spent most of his adult life traveling from one warring state to another, offering advice to kings and officials.",
+        "He worked for a time at the famous Jixia Academy in the state of Qi (about 319‑312 BC) and even took three years off to mourn his mother—a sign of deep filial piety. Later, disappointed that his counsel failed to change the political climate, he withdrew from public service and spent his final years teaching and writing."
+      ]
+    },
+    {
+      "heading": "A Mother Who Moved Three Times",
+      "paragraphs": [
+        "Mencius’s mother, Meng Mu, is a celebrated figure in Chinese folklore. The story goes that she moved three times to find the best environment for her son’s upbringing. First they lived near a cemetery, where young Mencius played at burying the dead; the mother moved to a market, where he mimicked traders; finally she settled near a school, and he became a scholar.",
+        "The idiom “Mencius’s mother moves three times” (孟母三遷) is still used in South Africa to remind parents that the right neighbourhood or school can shape a child’s future, just as a braai spot can determine how quickly the meat cooks."
+      ]
+    },
+    {
+      "heading": "The Core Belief: Human Nature Is Good",
+      "paragraphs": [
+        "Mencius argued that people are born with a natural tendency toward righteousness, humanity, propriety and wisdom—what he called the “four beginnings.” He illustrated this with a simple picture: if a child falls into a well, anyone who hears the splash feels alarm, shame, respect and a sense of right and wrong. Those feelings, he said, are the sprouts of virtue already present in every human mind.",
+        "Because these sprouts are innate, Mencius believed that a ruler’s benevolent policies would naturally bring out the best in citizens. Conversely, harsh or selfish laws could suppress those sprouts, leading to moral decline. He contrasted his view with that of his near‑contemporary Xunzi, who claimed human nature is fundamentally evil."
+      ]
+    },
+    {
+      "heading": "Education as Cultivation",
+      "paragraphs": [
+        "For Mencius, education is not about memorizing texts but about awakening the inner sprouts. He warned against rote learning, insisting that true learning helps a person recognize and develop the innate sense of compassion and fairness.",
+        "Think of a load‑shedding schedule: if the power is cut at the right times, you learn to manage resources wisely. Likewise, a nurturing environment—good teachers, supportive families, fair laws—allows the natural goodness inside us to grow, while a chaotic environment can choke it."
+      ]
+    },
+    {
+      "heading": "Mencius Today",
+      "paragraphs": [
+        "Mencius’s ideas still echo in modern education and public policy. Many curricula stress social‑emotional learning, assuming children have an inherent capacity for empathy that can be nurtured. In South Africa, community programmes that provide safe spaces for children after school are often justified by the same belief that a good environment brings out the best in young people.",
+        "Politically, the notion that good governance encourages citizens to act virtuously underlies many democratic ideals. While no one claims Mencius’s view is the final answer, his emphasis on innate goodness offers a hopeful counterpoint to more cynical theories of human nature."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What everyday situation did Mencius use to illustrate the innate feeling of compassion?",
+    "options": [
+      "A child dropping a toy",
+      "A child falling into a well",
+      "A neighbor’s dog barking"
+    ],
+    "answer": 1,
+    "explain": "Mencius described the alarm people feel when a child falls into a well as evidence of natural humanity."
+  },
+  "bigNumber": {
+    "value": "12 km",
+    "label": "Distance from Zoucheng’s centre to Mencius’s burial site"
+  },
+  "mythFact": {
+    "myth": "Mencius thought people are born evil and need strict laws.",
+    "fact": "He argued the opposite: human nature is inherently good, needing cultivation, not punishment."
+  },
+  "didYouKnow": "Mencius once served as a high official for King Hui of Liang after the Wei capital moved to Daliang, showing his influence reached multiple states.",
+  "rememberIt": "We’re born with moral sprouts; education and environment decide how they grow.",
+  "recall": [
+    {
+      "q": "Where was Mencius born?",
+      "a": "In the state of Zou, now Zoucheng in Shandong province."
+    },
+    {
+      "q": "What are the ‘four beginnings’?",
+      "a": "Humanity, righteousness, propriety and wisdom."
+    },
+    {
+      "q": "How did Mencius’s mother demonstrate the importance of education?",
+      "a": "She moved homes three times to find a setting that encouraged his learning."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Half Portraits of the Great Sage and Virtuous Men of Old 至聖先賢半身像",
+    "credit": "anonymous",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Temple_of_Mencius_-_possibly_Yuan_bixi_near_Qisheng_Hall_-_P1050933.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Temple of Mencius - possibly Yuan bixi near Qisheng Hall - P1050933",
+      "credit": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Mencius_-_possibly_Yuan_bixi_near_Qisheng_Hall_-_P1050933.JPG"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Great_Confucian_Figures_-_Painting_of_Mengzi_by_Kan%C5%8D_Sansetsu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Great Confucian Figures - Painting of Mengzi by Kanō Sansetsu",
+      "credit": "Kanō Sansetsu (狩野 山雪 1589–1651)",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Confucian_Figures_-_Painting_of_Mengzi_by_Kan%C5%8D_Sansetsu.jpg"
+    }
+  ],
+  "source": {
+    "title": "Mencius",
+    "url": "https://en.wikipedia.org/wiki/Mencius"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-04",
+  "section": "general",
+  "slug": "the-quiet-mystery-of-fog",
+  "category": "Nature and animals",
+  "title": "The Quiet Mystery of Fog",
+  "hook": "You step out of the house and the world turns soft, white, and a little harder to see. That blanket of tiny droplets is doing more than hiding the road—it’s a tiny ecosystem floating at our feet.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What Fog Really Is",
+      "paragraphs": [
+        "Fog is simply a low‑lying cloud, a mass of water droplets or ice crystals suspended just above the ground. When the air is almost saturated with water vapor, those invisible molecules clump together on tiny particles—dust, salt, even pollen—and become visible droplets that hang in the air. Because the droplets are so small, they scatter light, making everything look milky and reducing visibility to less than a kilometre.",
+        "You might think fog is just “wet air”, but it’s distinct from mist. Mist also consists of tiny droplets, yet it doesn’t cut visibility as sharply; you can still see a road sign at a few hundred metres. Fog, by definition, drops visibility below that threshold, turning a clear highway into a slow‑moving line of headlights."
+      ]
+    },
+    {
+      "heading": "How Fog Forms",
+      "paragraphs": [
+        "The key to fog is the relationship between temperature and dew point. When the two are within about 2.5 °C (4.5 °F) of each other, the air can no longer hold all its moisture, and condensation begins. This can happen in several ways: the ground cools rapidly after sunset, warm moist air slides over a cold ocean, or wind pushes humid air up a mountain slope.",
+        "Radiation fog, the most common type, forms on clear, calm nights. The earth’s surface radiates heat back into space, cooling the air just above it. If the soil is moist and the sky is clear, the cooled air reaches its dew point and fog appears, often thickening just after sunrise when the sun stirs the air a little. By contrast, advection fog needs moving air—moist air travelling over a cooler surface, like warm Cape Town air sweeping over the cold Benguela upwelling, creates a sea‑fog that can linger for hours."
+      ]
+    },
+    {
+      "heading": "Fog’s Hidden Life",
+      "paragraphs": [
+        "For a long time scientists treated fog as an inert mist, but recent research shows it’s an active aquatic habitat. The droplets carry bacteria in concentrations similar to those in lakes or rivers. Some of these microbes, especially pink‑pigmented Methylobacterium, actually grow and divide while suspended in the fog, using the water and sunlight that filter through the cloud.",
+        "When the fog lifts, the local air can contain up to 45 % more of these bacteria than before, temporarily enriching the aerobiome. This means fog isn’t just a visual nuisance for drivers; it’s a moving micro‑ecosystem that can influence soil health, plant disease spread, and even human allergies in the surrounding area."
+      ]
+    },
+    {
+      "heading": "Why Fog Matters to Us",
+      "paragraphs": [
+        "Fog can be a silent partner in everyday life. In coastal towns, a thick fog bank can halt shipping, delay flights, and turn a routine commute into a slow, cautious crawl. Historically, fog even shaped military tactics, because armies could hide movements or be trapped by sudden loss of sight.",
+        "On a more personal level, fog changes how we experience a landscape. A familiar mountain range looks like a ghostly silhouette, and a city’s skyline softens into silhouettes. That same softness can be a safety hazard—drivers need to slow down, and pilots rely on instruments rather than visual cues. Understanding the science helps us respect fog’s power while appreciating its quiet beauty."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What condition must the air meet for fog to start forming?",
+    "options": [
+      "Air temperature must be exactly 0 °C",
+      "The difference between air temperature and dew point must be less than about 2.5 °C",
+      "Relative humidity must drop below 50 %"
+    ],
+    "answer": 1,
+    "explain": "Fog appears when temperature and dew point are within roughly 2.5 °C, allowing water vapor to condense into droplets."
+  },
+  "bigNumber": {
+    "value": "45 %",
+    "label": "Fog can boost local airborne bacterial counts by about 45 % after it dissipates."
+  },
+  "mythFact": {
+    "myth": "Fog is just mist that’s thicker.",
+    "fact": "Fog and mist differ in visibility impact; fog reduces sight to under 1 km, while mist does not."
+  },
+  "didYouKnow": "Fog droplets can contain ice crystals as well as liquid water, so in very cold conditions fog may turn into a light snow or freezing drizzle.",
+  "rememberIt": "Fog is a low cloud that forms when air temperature and dew point get very close, creating a breathable cloud at ground level.",
+  "recall": [
+    {
+      "q": "What is the main difference between fog and mist?",
+      "a": "Fog reduces visibility to less than 1 km, while mist does not impair visibility as much."
+    },
+    {
+      "q": "Which type of fog forms when warm moist air moves over a cooler sea surface?",
+      "a": "Advection fog."
+    },
+    {
+      "q": "What kind of bacteria are especially common in fog droplets?",
+      "a": "Pink‑pigmented, photoheterotrophic Methylobacterium species."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/A_foggy_winter_morning.jpg/1920px-A_foggy_winter_morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "A foggy winter morning",
+    "credit": "Abdul Momin",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_foggy_winter_morning.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%B0%D1%83%D1%82%D0%BE%D0%BF%D1%83%D1%82%D0%B0_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8%2C_%D0%BC%D0%B0%D0%B3%D0%BB%D0%B5_%D0%B8_%D0%A1%D1%83%D0%BD%D1%86%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Свјетлопис аутопута у Србији, магле и Сунца",
+      "credit": "Andrija12345678",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%B0%D1%83%D1%82%D0%BE%D0%BF%D1%83%D1%82%D0%B0_%D1%83_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8,_%D0%BC%D0%B0%D0%B3%D0%BB%D0%B5_%D0%B8_%D0%A1%D1%83%D0%BD%D1%86%D0%B0.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tree_in_field_during_extreme_cold_with_frozen_fog.png/1920px-Tree_in_field_during_extreme_cold_with_frozen_fog.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tree in field during extreme cold with frozen fog",
+      "credit": "Ian Furst",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_field_during_extreme_cold_with_frozen_fog.png"
+    }
+  ],
+  "source": {
+    "title": "Fog",
+    "url": "https://en.wikipedia.org/wiki/Fog"
+  }
+}
