@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-05",
+  "section": "sport",
+  "slug": "why-the-six-nations-bonus-point-twist-matters",
+  "category": "Rugby",
+  "title": "Why the Six Nations Bonus Point Twist Matters",
+  "hook": "Ever wonder why a team that sweeps every game still needs extra points to lock the title? The answer reshapes the drama of February‑March rugby.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Grand Slam Needs a Safety Net",
+      "paragraphs": [
+        "In 2017 the Six Nations introduced a bonus‑point system similar to other rugby leagues: four points for a win, plus one for scoring four or more tries, and a losing bonus for a margin of seven or fewer. At first glance it looked like a simple tweak, but the organizers added a special rule – a team that wins all five matches (a Grand Slam) automatically receives three extra points.",
+        "Why three? Without it, a team could lose the championship on bonus points even after a perfect win‑record, because a rival could rack up try‑scoring bonuses in a high‑scoring loss. The extra three points guarantee the Grand Slam winner stays on top, preserving the prestige of winning every match."
+      ]
+    },
+    {
+      "heading": "How the System Plays Out on the Field",
+      "paragraphs": [
+        "Picture a weekend match between England and Italy. England scores three tries and wins 28‑10. They earn four points for the win and one bonus point for the tries, totalling five. Italy, despite the loss, picks up a losing bonus point because they stayed within seven points of the opposition. Those tiny point differences add up over the tournament.",
+        "Now imagine France on a Grand Slam run, winning each game by a single try and never reaching the four‑try threshold. They collect four points per win, totalling twenty, then receive the three Grand Slam points to finish with twenty‑three. No other team can catch them, even if they collect every possible bonus point in their own matches."
+      ]
+    },
+    {
+      "heading": "The History Behind the Change",
+      "paragraphs": [
+        "Before 2017 the Six Nations used a plain two‑point win system, with no bonuses at all. The championship could be decided purely on match points, making a clean sweep less dramatic in the standings. Other competitions, like the Rugby World Cup, had already embraced bonuses, and fans began to expect more attacking play.",
+        "The bonus‑point idea was first trialled in the southern hemisphere’s Super Rugby, then spread to Europe. When the Six Nations finally adopted it, they added the Grand Slam safeguard to respect the tournament’s long‑standing tradition of rewarding a perfect campaign."
+      ]
+    },
+    {
+      "heading": "Why It Still Matters Today",
+      "paragraphs": [
+        "The 2026 tournament saw France claim the title with a Grand Slam, but the three extra points were the decisive factor when Ireland chased them with a flurry of try‑scoring bonuses. Without the safeguard, the final table would have been a nail‑biting tie, and the conversation would have shifted from celebrating a Grand Slam to debating bonus‑point fairness.",
+        "For fans, the rule adds a layer of strategy: teams must balance the desire to score four tries with the need to keep the opponent’s margin tight. Coaches now plan set‑pieces and substitutions with bonus points in mind, making every minute feel like a mini‑tournament."
+      ]
+    },
+    {
+      "heading": "Every Match Becomes a Mini‑Battle",
+      "paragraphs": [
+        "Think of the Six Nations now as a series of five‑minute sprint races rather than a single marathon. Just as a taxi driver in Johannesburg might take a shortcut to avoid traffic, a rugby side may push for that fourth try in the final minutes to snag the extra point, even when the win is already sealed.",
+        "The rule also keeps the Wooden Spoon race – the unwanted title for the last‑place team – lively. Italy, who have finished bottom eighteen times since 2000, can still earn a losing bonus point in a heavy defeat, turning a bleak weekend into a small victory."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Before the 2017 change, what would happen if a team won all five matches but another team collected many bonus points?",
+    "options": [
+      "The perfect team could still lose the championship on points",
+      "The perfect team would automatically win regardless of bonuses",
+      "Bonus points were not counted at all"
+    ],
+    "answer": 0,
+    "explain": "Without the three Grand Slam points, a team with five wins could be overtaken by a rival who amassed try‑scoring and losing bonuses."
+  },
+  "bigNumber": {
+    "value": "3 extra points",
+    "label": "The Grand Slam safety net added in 2017 to guarantee a perfect run stays on top"
+  },
+  "mythFact": {
+    "myth": "A Grand Slam automatically gives a team the most points, no extra rules needed",
+    "fact": "Since 2017 the Grand Slam winner receives three bonus points to prevent being overtaken by other teams' bonuses"
+  },
+  "didYouKnow": "The Six Nations trophy was damaged by fire after the third round of the 2026 tournament and had to be retired.",
+  "rememberIt": "Grand Slam teams get three extra points to lock the title, no matter the bonuses.",
+  "recall": [
+    {
+      "q": "When did the Six Nations start using bonus points?",
+      "a": "2017"
+    },
+    {
+      "q": "How many teams compete in the Six Nations?",
+      "a": "Six"
+    },
+    {
+      "q": "What extra points does a Grand Slam winner receive?",
+      "a": "Three"
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_RBS_Six_Nations_Trophy._Wales_Grand_Slam_Celebration%2C_Senedd_19_March_2012_Tlws_Chwe_Gwlad_yr_RBS._Dathliadau_Camp_Lawn_Cymru%2C_Senedd_19_Mawrth_2012_%286862385236%29.jpg/1920px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "The RBS Six Nations Trophy. Wales Grand Slam Celebration, Senedd 19 March 2012 Tlws Chwe Gwlad yr RBS. Dathliadau Camp Lawn Cymru, Senedd 19 Mawrth 2012 (6862385236)",
+    "credit": "Senedd Cymru / Welsh Parliament from Wales",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_RBS_Six_Nations_Trophy._Wales_Grand_Slam_Celebration,_Senedd_19_March_2012_Tlws_Chwe_Gwlad_yr_RBS._Dathliadau_Camp_Lawn_Cymru,_Senedd_19_Mawrth_2012_(6862385236).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Murrayfield_Autumn_2017.jpg/1920px-Murrayfield_Autumn_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Murrayfield Autumn 2017",
+      "credit": "Calum404",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murrayfield_Autumn_2017.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Millennium_Stadium_RWC2015.jpg/1920px-Millennium_Stadium_RWC2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Millennium Stadium RWC2015",
+      "credit": "David Roberts",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millennium_Stadium_RWC2015.jpg"
+    }
+  ],
+  "source": {
+    "title": "Six Nations Championship",
+    "url": "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  }
+}

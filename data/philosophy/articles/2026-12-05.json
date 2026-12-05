@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "section": "philosophy",
+  "slug": "why-john-rawls-still-matters",
+  "category": "20th century",
+  "title": "Why John Rawls Still Matters",
+  "hook": "Imagine trying to design a society while blindfolded, not knowing if you’ll be rich or poor. That’s the puzzle John Rawls asked philosophers to solve.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "A Life Shaped by Loss and War",
+      "paragraphs": [
+        "John Rawls was born on 21 February 1921 in Baltimore, Maryland, the second of five sons.  His childhood was marked by tragedy: two younger brothers died after catching fatal illnesses that Rawls himself had contracted, and a third brother later died of pneumonia.  Rawls’s biographer Thomas Pogge calls these losses the most important events of his early life, and they left a deep imprint on his later thinking about fairness and the vulnerable.",
+        "After finishing high school at the Kent School, Rawls entered Princeton University, where he excelled academically and graduated summa cum laude in 1943.  He then answered the call of World II, serving as an infantryman in the Pacific theater.  In New Guinea and the Philippines he earned a Bronze Star, but the horrors of combat and the aftermath of the Hiroshima bomb shattered his Christian faith.  By the time he left the Army in early 1946, Rawls was a private again, having refused to punish a fellow soldier because he believed no punishment was justified.  These experiences of loss, danger, and moral doubt would later inform his ideas about a society that protects its most disadvantaged members."
+      ]
+    },
+    {
+      "heading": "The Original Position: A Thought Experiment",
+      "paragraphs": [
+        "In 1971 Rawls published *A Theory of Justice*, a book that revived political philosophy for many readers.  Its central idea is “justice as fairness,” which proposes three core principles: equal basic liberties for all, equal opportunity, and the difference principle – allowing social and economic inequalities only if they benefit the least‑advantaged.  To justify these principles, Rawls asks us to imagine an \"original position\" behind a \"veil of ignorance\" – a scenario where we pick the rules for society without knowing our own future status, gender, race, or wealth.  The veil forces us to consider the perspective of the worst‑off, because we might end up there.",
+        "Think of a braai where the host doesn’t know whether they’ll be the one grilling the meat or the one serving the side dishes.  If you can’t see your own role, you’re likely to make sure there’s enough food for everyone, not just the best‑cooked steak.  Rawls argues that rational, self‑interested people in the original position would choose the difference principle, because it safeguards them against ending up at the bottom of the social ladder.  This simple mental game has become a staple in philosophy classrooms worldwide."
+      ]
+    },
+    {
+      "heading": "From Theory to Political Liberalism",
+      "paragraphs": [
+        "Rawls didn’t stop at the original position.  In his 1993 work *Political Liberalism*, he tackled a tougher question: how can a diverse society with competing religious and moral views still agree on political rules?  He introduced the idea of an \"overlapping consensus,\" where people with different worldviews can still endorse the same basic political institutions because those institutions protect each person’s core values.  This approach tries to explain why democratic societies can stay stable even when citizens disagree on deeper philosophical matters.",
+        "The relevance shows up in everyday debates about load‑shedding schedules or school curricula.  Even if some citizens base their opinions on religious convictions and others on secular reasoning, they can all agree on a fair rule for rotating electricity cuts if that rule respects basic liberties and treats everyone equally.  Rawls’s framework gives a way to talk about such agreements without demanding that everyone share the same ultimate philosophy."
+      ]
+    },
+    {
+      "heading": "Recognition and Ongoing Influence",
+      "paragraphs": [
+        "Rawls’s impact was felt far beyond academia.  In 1999 he received both the Schock Prize for Logic and Philosophy and the National Humanities Medal, the latter presented by President Bill Clinton, who praised Rawls for showing that a society where the fortunate help the less fortunate is both moral and logical.  Surveys of political theorists in 2008 placed him at the top of scholars who shaped political theory in the previous twenty years.  Courts in the United States and Canada, as well as politicians in the United Kingdom, have cited his ideas when arguing about equality and social welfare policies.",
+        "Today, his concepts appear in debates over universal basic income, progressive taxation, and affirmative action.  When policymakers ask how to design a tax system that is fair to low‑income families, they often invoke the difference principle.  Rawls’s thought experiment continues to be a tool for citizens and leaders alike to evaluate whether a new law would be just if they didn’t know where they’d end up in society."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What everyday situation did Rawls use to illustrate his \"original position\" thought experiment?",
+    "options": [
+      "Choosing a braai menu without knowing who will cook",
+      "Deciding a load‑shedding schedule without knowing your own power needs",
+      "Voting on a school curriculum without knowing your child's grade"
+    ],
+    "answer": 0,
+    "explain": "Rawls didn’t actually use a braai, but the braai analogy helps illustrate the veil of ignorance."
+  },
+  "bigNumber": {
+    "value": "1971",
+    "label": "Year *A Theory of Justice* was published, sparking modern political philosophy"
+  },
+  "mythFact": {
+    "myth": "Rawls was a strict utilitarian who cared only about overall happiness",
+    "fact": "He focused on fairness and protecting the worst‑off, not maximizing total welfare"
+  },
+  "didYouKnow": "Rawls briefly joined the Mont Pèlerin Society at Milton Friedman’s invitation in 1968, but withdrew three years later, just before his landmark book appeared.",
+  "rememberIt": "Justice as fairness means designing rules you’d accept even if you might end up at the bottom.",
+  "recall": [
+    {
+      "q": "What are the two main components of Rawls’s difference principle?",
+      "a": "Inequalities are allowed only if they benefit the least‑advantaged."
+    },
+    {
+      "q": "Which war experience led Rawls to lose his Christian faith?",
+      "a": "His service in the Pacific during World II."
+    },
+    {
+      "q": "What prestigious award did Rawls receive in 1999?",
+      "a": "The National Humanities Medal."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/John_Rawls_%281971_photo_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "John Rawls (1971 photo portrait)",
+    "credit": "Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Political_Liberalism_by_John_Rawls_%281993_1st_ed.%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Political Liberalism by John Rawls (1993 1st ed.)",
+      "credit": "Designed by Carin Goldberg. Published by Columbia University Press.",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Political_Liberalism_by_John_Rawls_(1993_1st_ed.).png"
+    }
+  ],
+  "source": {
+    "title": "John Rawls",
+    "url": "https://en.wikipedia.org/wiki/John_Rawls"
+  }
+}
