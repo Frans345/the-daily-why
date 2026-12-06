@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-06",
+  "section": "sport",
+  "slug": "how-twenty20-turned-cricket-into-a-three-hour-spectacle",
+  "category": "Cricket",
+  "title": "How Twenty20 Turned Cricket into a Three‑Hour Spectacle",
+  "hook": "Imagine a cricket match that fits into a weekend brunch slot – that’s the promise Twenty20 made when it first appeared.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Why the Game Needed a Fast‑Forward Button",
+      "paragraphs": [
+        "By the early 2000s, county cricket in England was seeing dwindling crowds. Long‑form matches could stretch over four days, and even one‑day games often lasted more than six hours. The England and Wales Cricket Board (ECB) wanted something that would grab younger fans who found the traditional formats too slow, much like a braai that never seems to finish because everyone keeps adding more meat.",
+        "The solution was a 20‑over‑per‑side contest – each over being six legal deliveries, so each team faced just 120 balls. That meant a single innings could be wrapped up in about ninety minutes, and the whole match in just over three hours, comparable to the length of a typical football match or a movie night."
+      ]
+    },
+    {
+      "heading": "The First T20 Matches – A New Kind of Crowd",
+      "paragraphs": [
+        "The inaugural official Twenty20 games were played on 13 June 2003 in England’s domestic Twenty20 Cup. The Surrey Lions beat the Warwickshire Bears by nine wickets in the final, clinching the first title. The format immediately proved its draw power: when Lord’s hosted its first T20 on 15 July 2004, 27,509 spectators turned up – the highest attendance for any county game at the ground since 1953.",
+        "Across the globe, the excitement spread fast. Australia’s first T20 at the WACA on 12 January 2005 sold out 20,000 tickets, a crowd size not seen in the country for a quarter of a century. In the West Indies, the Stanford 20/20 in 2006 attracted 27,653 fans at the Gabba, with gates thrown open when 16,000 people arrived early."
+      ]
+    },
+    {
+      "heading": "A Simple Rule That Changes Everything",
+      "paragraphs": [
+        "The core rule is straightforward: each side bats for a maximum of twenty overs. Think of it like a sprint versus a marathon – you have to be aggressive from the first ball because there’s no time to pace yourself. This forces batsmen to take risks, bowlers to vary their deliveries, and fielders to stay alert, creating constant tension.",
+        "One rule that survived from an earlier experiment called Cricket Max is the “free‑hit” after a no‑ball. If the bowler oversteps, the next delivery cannot result in a dismissal (except run‑out). It’s similar to a traffic light that turns green for the batter after a foul, giving them a free chance to score."
+      ]
+    },
+    {
+      "heading": "From a Local Experiment to Global Leagues",
+      "paragraphs": [
+        "After the 2007 ICC World Twenty20, leagues exploded worldwide. India’s Indian Premier League (IPL) launched in 2008, using a franchise model like the NBA, and quickly became the richest cricket league – a five‑year broadcast deal in 2017 fetched US$2.55 billion. Other nations followed: Australia’s Big Bash League, Bangladesh Premier League, Pakistan Super League, Caribbean Premier League, and South Africa’s Mzansi Super League in 2018.",
+        "These leagues adopt a group stage and a Page playoff system, where the top two teams play for a direct final berth while the third and fourth battle for a second chance. The format keeps more teams alive longer, much like a school’s “best‑of‑three” finals that give a second‑place team a shot at redemption."
+      ]
+    },
+    {
+      "heading": "Why Twenty20 Still Matters Today",
+      "paragraphs": [
+        "Twenty20 has reshaped how cricket is marketed, watched, and played. It brought stadiums back to life, turned cricket into a prime‑time TV product, and gave rise to a new generation of power hitters who treat each ball like a chance to hit a six. The format also opened doors for women’s cricket, with the first women’s T20 International played on 5 August 2004 between England and New Zealand.",
+        "Even traditional cricket purists now accept T20 as part of the sport’s ecosystem, recognizing that its fast pace feeds interest into the longer formats. In short, T20 is the cricket equivalent of a quick, satisfying snack that leaves you wanting more of the main meal."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which country hosted the very first official Twenty20 match?",
+    "options": [
+      "Australia",
+      "England",
+      "India"
+    ],
+    "answer": 1,
+    "explain": "The inaugural Twenty20 games were played in England’s domestic Twenty20 Cup on 13 June 2003."
+  },
+  "bigNumber": {
+    "value": "27,509",
+    "label": "Attendance at Lord’s T20 debut, the highest county crowd since 1953"
+  },
+  "mythFact": {
+    "myth": "Twenty20 was invented in India.",
+    "fact": "The format was created by the ECB in England in 2003, based on ideas from New Zealand cricketer Martin Crowe."
+  },
+  "didYouKnow": "Before modern T20, New Zealand ran a similar 20‑over‑per‑side competition called Cricket Max from 1996 to 2003, which introduced the free‑hit rule still used today.",
+  "rememberIt": "Twenty20 squeezes a full cricket match into a three‑hour sprint.",
+  "recall": [
+    {
+      "q": "How many legal deliveries does each team face in a T20 innings?",
+      "a": "120 deliveries."
+    },
+    {
+      "q": "What rule gives a batter a free chance after a bowler oversteps?",
+      "a": "The free‑hit for a no‑ball."
+    },
+    {
+      "q": "Which league became the world’s most valuable cricket competition after its 2017 broadcast deal?",
+      "a": "The Indian Premier League."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Eden_Gardens_Kolkata.jpg/1920px-Eden_Gardens_Kolkata.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Eden Gardens Kolkata",
+    "credit": "Partha Bhaumik",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eden_Gardens_Kolkata.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Andrew_Strauss_twenty20.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Andrew Strauss twenty20",
+      "credit": "Peter Meade",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Strauss_twenty20.jpg"
+    }
+  ],
+  "source": {
+    "title": "Twenty20",
+    "url": "https://en.wikipedia.org/wiki/Twenty20"
+  }
+}

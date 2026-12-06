@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-06",
+  "section": "general",
+  "slug": "why-dolphins-are-the-ocean-s-social-butterflies",
+  "category": "Nature and animals",
+  "title": "Why Dolphins Are the Ocean’s Social Butterflies",
+  "hook": "Next time you see a dolphin leap, you’re watching a creature that’s part athlete, part family‑man, and part ancient land‑dweller.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Land to Sea: An Unexpected Journey",
+      "paragraphs": [
+        "Dolphins didn’t start life swimming. About 48 million years ago their ancestors were tiny, deer‑like mammals that roamed the forest floor. One of those early relatives, called Indohyus, already had a thick layer of fat for staying warm in water – a hint that a watery future was coming.",
+        "Over the next few million years, those land mammals took a bold step: they began to paddle around rivers and shallow seas. By the time the first true whales appeared, around 49 million years ago, their bodies had reshaped dramatically – forelimbs turned into flippers, hind legs shrank to tiny bones, and a horizontal tail fluke gave them powerful thrust. The changes didn’t happen overnight; each stage added a new adaptation that made life in the ocean easier."
+      ]
+    },
+    {
+      "heading": "Built for Speed and Play",
+      "paragraphs": [
+        "Modern dolphins are sleek, fish‑like machines. The smallest, Maui’s dolphin, is about 1.7 metres long – roughly the height of a tall teenager – while the biggest, the orca, can stretch to 9.5 metres, the length of a school bus. Their streamlined bodies, powerful flukes, and conical teeth let them chase fast prey like sardines and squid with ease.",
+        "A dolphin can burst through the water at up to 29 km/h (18 mph), comparable to a cyclist sprinting down a flat road. They also love to leap, sometimes soaring 9 metres (about three storeys) out of the water – a stunt that looks like a playful jump but also helps them spot predators and communicate with distant pod members."
+      ]
+    },
+    {
+      "heading": "The Language of Clicks and Whistles",
+      "paragraphs": [
+        "If you ever hear a high‑pitched click while on a boat, you’re listening to dolphin echolocation. These clicks bounce off objects, letting the animal “see” with sound even in murky water. Their hearing is so refined that some blind dolphins rely entirely on echoes to hunt and navigate.",
+        "Beyond clicks, dolphins chatter with whistles that carry identity, mood, and even simple names. In a pod, the social structure is fluid – groups split and merge like friends meeting at a braai and then drifting off to different tables. This “fission‑fusion” society means every dolphin must stay in touch, and sound is the perfect medium."
+      ]
+    },
+    {
+      "heading": "Family Life and Survival",
+      "paragraphs": [
+        "Female dolphins do most of the parenting. After a gestation of about a year, calves are born in the warm spring or summer months. Mothers often fast for days while nursing, showing a level of dedication that rivals any human parent on a long night shift.",
+        "Males, on the other hand, tend to mate with several females each year, but females only come into heat every two to three years. This slower reproductive cycle means dolphin populations grow slowly, making them vulnerable to threats like bycatch, ghost nets, and illegal drive hunts in parts of Japan and Peru."
+      ]
+    },
+    {
+      "heading": "Dolphins in Culture and Captivity",
+      "paragraphs": [
+        "Because of their intelligence and graceful moves, dolphins have swum into myths, art, and even theme parks. In many coastal cultures they symbolize protection and good luck, while in modern times they star in dolphinariums where bottlenose dolphins are the most common residents.",
+        "However, captivity is controversial. While some argue it aids research and conservation, critics point out that the cramped tanks can’t replicate the open ocean’s freedom, and the stress can affect the animals’ health. The debate reminds us that admiration must be balanced with responsibility."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these abilities makes dolphins especially good at hunting in dark or murky water?",
+    "options": [
+      "Super‑sharp eyesight",
+      "Echolocation clicks",
+      "Scent detection"
+    ],
+    "answer": 1,
+    "explain": "Dolphins use high‑frequency clicks that bounce off objects, creating a sound map of their surroundings."
+  },
+  "bigNumber": {
+    "value": "9 metres",
+    "label": "Maximum height a dolphin can leap, about the length of a small bus."
+  },
+  "mythFact": {
+    "myth": "All dolphins are the same size and live only in the ocean.",
+    "fact": "There are about 40 species, ranging from the tiny 1.7‑metre Maui’s dolphin to the 9.5‑metre orca, and some live in rivers and brackish water."
+  },
+  "didYouKnow": "The word ‘dolphin’ comes from the Greek for ‘womb’, reflecting an ancient belief that the animal was a kind of fish with a belly like a mammal.",
+  "rememberIt": "Dolphins are fast, social, and echo‑savvy mammals that once walked on land.",
+  "recall": [
+    {
+      "q": "What is the main purpose of a dolphin’s high‑pitched clicks?",
+      "a": "They use them for echolocation to locate prey and obstacles."
+    },
+    {
+      "q": "How many species of dolphin are currently recognized?",
+      "a": "Around forty extant species."
+    },
+    {
+      "q": "What social pattern do dolphin pods follow?",
+      "a": "A fluid ‘fission‑fusion’ system where groups constantly change size and composition."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tursiops_truncatus_01.jpg/1920px-Tursiops_truncatus_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Tursiops truncatus 01",
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vessel_in_form_of_killer_whale_-_Nazca_pottery_in_the_American_Museum_of_Natural_History_-_DSC06105.JPG/1920px-Vessel_in_form_of_killer_whale_-_Nazca_pottery_in_the_American_Museum_of_Natural_History_-_DSC06105.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Vessel in form of killer whale - Nazca pottery in the American Museum of Natural History - DSC06105",
+      "credit": "Daderot",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vessel_in_form_of_killer_whale_-_Nazca_pottery_in_the_American_Museum_of_Natural_History_-_DSC06105.JPG"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Silver_stater_from_Tarentum_from_290-280_BC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Silver stater from Tarentum from 290-280 BC",
+      "credit": "Classical Numismatic Group (CNG), Inc., www.cngcoins.com",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_stater_from_Tarentum_from_290-280_BC.jpg"
+    }
+  ],
+  "source": {
+    "title": "Dolphin",
+    "url": "https://en.wikipedia.org/wiki/Dolphin"
+  }
+}
