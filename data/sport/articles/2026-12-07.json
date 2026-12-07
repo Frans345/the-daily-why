@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-07",
+  "section": "sport",
+  "slug": "the-king-who-turned-a-grapefruit-into-a-goal",
+  "category": "Football",
+  "title": "The King Who Turned a Grapefruit into a Goal",
+  "hook": "Imagine scoring your first professional goal with a ball you once kicked as a kid made of newspaper. That’s how Pelé began a journey that still echoes in every backyard game across the globe.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Grapefruits to the Global Stage",
+      "paragraphs": [
+        "Pelé’s childhood in Bauru was a lesson in improvisation. With no money for a proper football, he learned to dribble a grapefruit or a sock stuffed with newspaper on the dusty streets. It sounds like a scene from a South African braai where you improvise a grill with a car battery, but for young Edson it was daily practice. Those makeshift balls taught him control, balance and the ability to predict a ball’s wobble—skills that later baffled opponents on the world’s biggest pitches.",
+        "The turning point came when he was just 14, playing futsal, a fast‑paced indoor version of football. The cramped court forced him to think and react quicker than on a full‑size field. He became the tournament’s top scorer, netting 14 or 15 goals, and walked away with a confidence boost that would carry him to his first professional contract at 15."
+      ]
+    },
+    {
+      "heading": "A 15‑Year‑Old Prodigy at Santos",
+      "paragraphs": [
+        "In 1956, scout Waldemar de Brito took the teenage Pelé to Santos FC, declaring he would be “the greatest football player in the world.” The club’s coach, Lula, saw the spark and signed him in June. Pelé’s debut on 7 September 1956 was a 7–1 win over Corinthians de Santo André, and he opened the scoring. It was as if a rookie chef walked into a kitchen and immediately plated a perfect dish—everyone knew something special had arrived.",
+        "The following season, at just 16, Pelé became the top scorer in the Campeonato Paulista, Brazil’s state league. He repeated the feat in 1958 with 58 goals, a record that still stands. While European giants like Real Madrid and Juventus tried to lure him away, Santos’s fans rose in protest, and the club kept their prodigy. This loyalty turned Santos into a footballing powerhouse, with Pelé leading them to multiple state titles, the Copa Libertadores in 1962 and 1963, and the Intercontinental Cup twice."
+      ]
+    },
+    {
+      "heading": "World Cup Triumphs and the Birth of a Legend",
+      "paragraphs": [
+        "At 17, Pelé stepped onto the world stage in Sweden for the 1958 FIFA World Cup. Brazil faced a formidable Swedish side, but the young forward scored twice in the final, sealing a 5–2 victory. He became the youngest ever World Cup winner, a record that still shines like a lighthouse for aspiring players. The tournament also gave him the nickname “O Rei” – the King – a title that stuck for the rest of his life.",
+        "Four years later, in Chile, Pelé helped Brazil retain the trophy, scoring in the final against Czechoslovakia. Then, in 1970 in Mexico, he orchestrated what many call the greatest World Cup performance ever, scoring in the final against Italy and assisting the iconic “goal of the century.” Winning three World Cups made him the only player to achieve that feat, cementing his status not just as a great Brazilian, but as a global football icon."
+      ]
+    },
+    {
+      "heading": "Beyond the Pitch: Influence and Legacy",
+      "paragraphs": [
+        "Pelé’s impact stretched far beyond goals. He popularised the phrase “The Beautiful Game,” turning football into a cultural movement. His charisma attracted massive crowds on world tours, and he became the highest‑paid athlete of his era, a status that paved the way for modern sports endorsements. After retiring in 1977, he served as an ambassador, promoting the sport in schools, acting in movies, and even becoming honorary president of the New York Cosmos in 2010.",
+        "His record of 1,279 goals in 1,363 games – including friendlies – earned a Guinness World Record and still sparks debate about official statistics. Yet his influence is measured more in moments: a child in a township kicking a makeshift ball, dreaming of the day they might wear the famous yellow jersey. Pelé’s story shows that talent, when combined with opportunity and a supportive community, can turn a humble grapefruit‑ball into a global phenomenon."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which tournament first gave Pelé the nickname “O Rei” (the King)?",
+    "options": [
+      "The 1958 World Cup",
+      "The 1962 Copa Libertadores",
+      "The 1961 Campeonato Paulista"
+    ],
+    "answer": 0,
+    "explain": "Pelé was dubbed “O Rei” after his dazzling performance and World Cup victory in 1958."
+  },
+  "bigNumber": {
+    "value": "1,279",
+    "label": "Goals Pelé scored in all matches, a Guinness World Record."
+  },
+  "mythFact": {
+    "myth": "Pelé’s 1,279 goals were all scored in official competitive matches.",
+    "fact": "The total includes exhibition and friendly games, not just official competitions."
+  },
+  "didYouKnow": "Pelé was named after Thomas Edison, but a birth‑certificate error turned his name into ‘Edison’ on many documents.",
+  "rememberIt": "A kid with a grapefruit can become the King of football.",
+  "recall": [
+    {
+      "q": "How many World Cups did Pelé win?",
+      "a": "Three – 1958, 1962 and 1970."
+    },
+    {
+      "q": "At what age did Pelé debut for Santos?",
+      "a": "He was 15 years old."
+    },
+    {
+      "q": "What phrase did Pelé help popularise for football?",
+      "a": "‘The Beautiful Game.’"
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Carlos_Alberto_comforts_Pel%C3%A9_at_his_final_game_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Carlos Alberto comforts Pelé at his final game 1977",
+    "credit": "Richard Drew",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_comforts_Pel%C3%A9_at_his_final_game_1977.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Brazil_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Brazil 1970",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_1970.JPG"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1958_VM-final_Sverige-Brasilien.jpg/1920px-1958_VM-final_Sverige-Brasilien.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "1958 VM-final Sverige-Brasilien",
+      "credit": "Aftonbladet",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1958_VM-final_Sverige-Brasilien.jpg"
+    }
+  ],
+  "source": {
+    "title": "Pelé",
+    "url": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+  }
+}

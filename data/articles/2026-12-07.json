@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "section": "general",
+  "slug": "how-a-jet-engine-turns-air-into-speed",
+  "category": "How things work",
+  "title": "How a Jet Engine Turns Air into Speed",
+  "hook": "Next time you watch a plane roar overhead, think of the hidden turbine that turns a simple breeze into a powerful push.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Core Idea: Air, Heat, and a Fast‑Moving Jet",
+      "paragraphs": [
+        "A jet engine is essentially a reaction engine: it throws out a fast‑moving stream of hot gas, and the push of that stream moves the aircraft forward. The gas is mostly air that has been compressed, mixed with fuel, ignited, and then expelled through a nozzle. This basic cycle, called the Brayton cycle, is the same whether the engine sits under a passenger jet wing or powers a small hobby drone.",
+        "Inside the engine, a rotating compressor—think of a kitchen blender but for air—pressurises the incoming air. A turbine downstream extracts some of the energy from the hot gases to keep the compressor turning. The remaining high‑speed exhaust gases exit the nozzle, creating thrust. It’s like squeezing a garden hose: the tighter you pinch the end, the faster the water shoots out, and the harder it pushes back."
+      ]
+    },
+    {
+      "heading": "From Turbojets to Turbofans: Why Bigger Fans Matter",
+      "paragraphs": [
+        "Early jet aircraft used turbojets, which are simple and work well at high speeds but waste a lot of energy at the slower, subsonic speeds most commercial flights use. Modern airliners instead use high‑bypass turbofans. Picture a large fan in front of the engine that moves a lot of air around the core—this “bypass” air provides most of the thrust while using far less fuel.",
+        "The result is a quieter, more fuel‑efficient ride. A typical turbofan can produce up to 115,000 pounds of thrust (about 510 kN), compared with just 5,000 lbf (22 kN) in the 1950s. That jump in power, combined with reliability improvements, made it possible for twin‑engine jets to cross the Atlantic nonstop, something that once required three‑engine planes and multiple fuel stops."
+      ]
+    },
+    {
+      "heading": "The Race to the Sky: Early Pioneers and Their Engines",
+      "paragraphs": [
+        "Before World War II, engineers realized propellers were hitting a speed limit as their tips neared the sound barrier. The solution was a gas turbine that could drive its own compressor. The idea wasn’t new—John Barber patented a stationary turbine in 1791—but it took decades to make it light and reliable enough for flight.",
+        "Frank Whittle in Britain and Hans von Ohain in Germany independently built the first practical jet engines in the 1930s. Whittle’s design used a centrifugal compressor, while von Ohain preferred an axial‑flow layout. Both approaches proved viable, and by 1939 the German He 178 became the world’s first jet‑powered aircraft, soaring for a few minutes before the war halted further development."
+      ]
+    },
+    {
+      "heading": "Why Some Jet Engines Don’t Need Compressors",
+      "paragraphs": [
+        "Not all air‑breathing engines rely on a mechanical compressor. Ramjets and scramjets use the aircraft’s own speed to compress incoming air—like sticking your hand out of a moving car window and feeling the wind press it. These engines are simple and work best at very high speeds, making them ideal for missiles or experimental hypersonic aircraft.",
+        "Because they lack moving parts, ramjets are lighter, but they can’t start from a standstill. A conventional turbojet or turbofan must first get the aircraft moving before the engine can take over, much like you need to push a stalled car before the engine can keep it rolling."
+      ]
+    },
+    {
+      "heading": "Everyday Comparisons: Engines as Kitchen Appliances",
+      "paragraphs": [
+        "Think of a jet engine like a high‑speed blender. The compressor is the blades that chop up air, the fuel‑air mixture is the ingredients, the turbine is the motor that keeps the blades turning, and the nozzle is the outlet where the blended mixture is forced out, pushing the whole system backward.",
+        "Just as a modern blender can crush ice in seconds, a turbofan can move enough air to lift a fully loaded Boeing 777—about 350 tonnes—into the sky. The sheer volume of air moved by the bypass fan alone is comparable to the flow from several garden hoses running at full pressure."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which early jet engine design used the aircraft’s forward speed to compress air instead of a mechanical compressor?",
+    "options": [
+      "Turbojet",
+      "Ramjet",
+      "Turbofan"
+    ],
+    "answer": 1,
+    "explain": "Ramjets rely on the vehicle’s speed to compress incoming air, unlike turbojets and turbofans that have built‑in compressors."
+  },
+  "bigNumber": {
+    "value": "115,000 lbf",
+    "label": "Maximum thrust of a modern GE90 turbofan, over twenty times the thrust of 1950s turbojets."
+  },
+  "mythFact": {
+    "myth": "All jet engines look the same as the ones on fighter jets.",
+    "fact": "Commercial turbofans have a large front fan that produces most of the thrust, while fighter turbojets have a smaller exhaust and rely more on the core engine."
+  },
+  "didYouKnow": "The first successful self‑sustaining gas turbine was built in 1903 by Norwegian engineer Ægidius Elling, long before any aircraft used the technology.",
+  "rememberIt": "A jet engine squeezes air, burns fuel, and blasts hot gas out to push the plane forward.",
+  "recall": [
+    {
+      "q": "What cycle describes how a jet engine produces thrust?",
+      "a": "The Brayton thermodynamic cycle."
+    },
+    {
+      "q": "Why are turbofan engines more fuel‑efficient for commercial flights?",
+      "a": "Because most thrust comes from the large bypass fan, which moves more air with less fuel."
+    },
+    {
+      "q": "Which engine powered the world’s first jet‑powered aircraft in 1939?",
+      "a": "The German HeS 1 centrifugal engine used on the He 178."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/F100_F-15_engine.JPG/1920px-F100_F-15_engine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "F100 F-15 engine",
+    "credit": "Shelley Gill",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F100_F-15_engine.JPG"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Whittle_Jet_Engine_W2-700.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Whittle Jet Engine W2-700",
+      "credit": "No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims).",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whittle_Jet_Engine_W2-700.JPG"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Specific-impulse-kk-20090105.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Specific-impulse-kk-20090105",
+      "credit": "Kashkhan at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Specific-impulse-kk-20090105.png"
+    }
+  ],
+  "source": {
+    "title": "Jet engine",
+    "url": "https://en.wikipedia.org/wiki/Jet_engine"
+  }
+}
