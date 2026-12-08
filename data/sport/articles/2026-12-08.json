@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "section": "sport",
+  "slug": "how-a-flanker-united-a-nation",
+  "category": "Rugby",
+  "title": "How a Flanker United a Nation",
+  "hook": "When the Springboks lifted the Webb Ellis Cup in 1995, it was more than a rugby win – it was a moment that helped stitch together a divided South Africa.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Young Leader from Vereeniging",
+      "paragraphs": [
+        "Francois Pienaar grew up in a working‑class Afrikaner family in Vereeniging, the eldest of four boys. After finishing high school at Hoërskool Patriot Witbank, he earned an athletic scholarship to Rand Afrikaans University, where he studied law while playing rugby. His talent earned him a provincial debut for Transvaal in 1989, and three years later he was selected for the Springboks.",
+        "What set Pienaar apart was that he was handed the captain’s armband for his very first test match in 1993. He kept the role for every one of his 29 caps, a rare feat that made him one of South Africa’s most successful captains. By the time the 1995 World Cup rolled around, he had already led Transvaal to a Super 10, Currie Cup and Lion Cup double in 1993, and another Currie Cup in 1994, earning the Rugby World magazine’s International Player of the Year award."
+      ]
+    },
+    {
+      "heading": "The Underdog Road to Ellis Park",
+      "paragraphs": [
+        "Going into the 1995 Rugby World Cup, the Springboks were seeded ninth and were not expected to dethrone the defending champions Australia, who had been unbeaten for a year. South Africa’s path was anything but easy: they had to beat Australia, Romania, Canada, Western Samoa and France before facing New Zealand in the final.",
+        "The final at Ellis Park was a tense, low‑scoring affair. With the scores level at 12‑12, Joel Stransky slipped a drop goal over the crossbar in the dying minutes, giving the Springboks a three‑point victory. Pienaar lifted the Webb Ellis Cup while Nelson Mandela, wearing a Springbok jersey with Pienaar’s number, presented it to him. In his acceptance speech, Pienaar reminded the 60,000 fans in the stadium and the 43 million South Africans watching at home that the win belonged to the whole nation."
+      ]
+    },
+    {
+      "heading": "Why the Cup mattered more than a Trophy",
+      "paragraphs": [
+        "The 1995 triumph arrived just a year after the first democratic elections. Rugby had long been seen as a white‑dominated sport, while the black majority had their own favourites, like soccer. Mandela’s decision to wear the Springbok jersey and to hand the cup to Pienaar was a powerful visual of reconciliation – a bit like sharing a braai where everyone, regardless of background, gets a turn at the grill.",
+        "The victory also sparked a shift in the sport itself. Within weeks of the final, Pienaar led a group of Springbok players in talks with the World Rugby Corporation to turn rugby professional. Though the move was controversial – some older administrators called him a traitor – it paved the way for the modern, fully professional game we see today."
+      ]
+    },
+    {
+      "heading": "From Captain to CEO",
+      "paragraphs": [
+        "After the World Cup, Pienaar’s relationship with the South African Rugby Union soured. In 1996 he was dropped from the Springbok side after coach Andre Markgraaff accused him of feigning injury. He moved to England, becoming player‑coach of Saracens, where he helped the club win the Pilkington Cup and secure top‑four finishes in the Zurich Premiership.",
+        "Pienaar retired from playing in 2000 and stayed with Saracens as CEO, later becoming one of the club’s directors. He returned to Cape Town in 2002, where he lives with his wife and two sons – both of whom have Nelson Mandela as a godfather. His post‑rugby life includes writing an autobiography, serving as a commentator for multiple World Cups, and being inducted into both the International Rugby Hall of Fame (2005) and the IRB Hall of Fame (2011)."
+      ]
+    },
+    {
+      "heading": "The Legacy in Film and Memory",
+      "paragraphs": [
+        "Pienaar’s story reached a global audience when Matt Damon portrayed him in the 2009 film Invictus, directed by Clint Eastwood. The movie, based on John Carlin’s book Playing the Enemy, highlighted how a single sporting moment helped a nation begin to heal.",
+        "Even years later, South Africans still recall the image of Mandela in a Springbok jersey and Pienaar holding the cup. It’s a reminder that sport can be a bridge, just as a shared taxi ride can bring strangers together on a busy Johannesburg street."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What was the exact point difference by which South Africa won the 1995 Rugby World Cup final?",
+    "options": [
+      "Three points",
+      "Five points",
+      "Seven points"
+    ],
+    "answer": 0,
+    "explain": "The final was decided by a drop goal that gave South Africa a three‑point lead, 15‑12 over New Zealand."
+  },
+  "bigNumber": {
+    "value": "43 million",
+    "label": "Number of South Africans Pienaar said the victory was for"
+  },
+  "mythFact": {
+    "myth": "Mandela only supported the Springboks after the World Cup win.",
+    "fact": "Mandela wore a Springbok jersey and presented the cup to Pienaar during the final ceremony."
+  },
+  "didYouKnow": "Pienaar was voted Rugby Personality of the Year by Britain's Rugby Union Writers' Club in 1995, the same year he lifted the World Cup.",
+  "rememberIt": "A captain’s leadership can turn a sport into a nation‑building moment.",
+  "recall": [
+    {
+      "q": "How many international caps did Pienaar earn, and in what role?",
+      "a": "He earned 29 caps, all as captain of the Springboks."
+    },
+    {
+      "q": "Which English club did Pienaar lead to a Pilkington Cup victory?",
+      "a": "He led Saracens to win the Pilkington Cup."
+    },
+    {
+      "q": "What number did Mandela’s jersey bear when he presented the cup?",
+      "a": "It bore Pienaar’s number."
+    }
+  ],
+  "image": null,
+  "gallery": [],
+  "source": {
+    "title": "Francois Pienaar",
+    "url": "https://en.wikipedia.org/wiki/Francois_Pienaar"
+  }
+}

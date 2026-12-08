@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-08",
+  "section": "general",
+  "slug": "the-secret-life-of-soap",
+  "category": "Science in everyday life",
+  "title": "The Secret Life of Soap",
+  "hook": "Next time you lather up, think about the tiny spheres that turn grime into water‑friendly droplets.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What Soap Really Is",
+      "paragraphs": [
+        "Soap might look like a simple bar, but chemically it’s a salt of fatty acids. In everyday language we call it “toilet soap” when it’s used for washing our bodies or dishes. The molecules have a dual personality: one end loves water (hydrophilic) and the other loves oil (lipophilic). This split nature lets soap bridge the gap between water and grease, pulling the dirt into the water so it can be rinsed away."
+      ]
+    },
+    {
+      "heading": "Micelles: Soap’s Tiny Cleaning Teams",
+      "paragraphs": [
+        "When you work up a lather, soap molecules arrange themselves into spherical structures called micelles. Imagine a bunch of tiny soap soldiers forming a bubble with their oily heads tucked inside and their water‑loving tails pointing out. The oily pocket captures grease, while the outer surface stays soluble in water, turning stubborn grime into something the rinse can carry off. This is why a little bit of soap can clean a whole pot of beans – the micelles do the heavy lifting for you.",
+        "\"When the water is hard, meaning it contains calcium or magnesium, those minerals can bind to the soap’s fatty acids and form a scummy film called soap scum. The scum is essentially a “metallic soap” that doesn’t dissolve well, which is why you sometimes see a white ring on your bathtub after a long shower."
+      ]
+    },
+    {
+      "heading": "Making Soap: From Fat to Foam",
+      "paragraphs": [
+        "The heart of soapmaking is a reaction called saponification. You start with triglycerides – the fats and oils from plants or animals – and mix them with an alkaline solution, traditionally called lye. The alkali breaks the triglyceride into glycerol and fatty‑acid salts, the latter being the soap itself. Glycerol often stays in the bar, giving it a softer feel, or it can be removed and sold separately as a moisturizing ingredient.",
+        "\"Different alkalis give different textures. Sodium hydroxide (soda lye) makes a firm bar, while potassium hydroxide (potash lye) yields a softer or liquid soap. In ancient times people extracted potassium hydroxide from plant ashes, which is why early soaps were sometimes called “ash soap.”"
+      ]
+    },
+    {
+      "heading": "Beyond the Bathroom: Metal and Resin Soaps",
+      "paragraphs": [
+        "Not all soaps are for bathing. Metallic soaps, like lithium stearate, are key ingredients in greases that keep car bearings turning smoothly. These metal‑fat salts thicken oil, turning it into a semi‑solid that stays in place under pressure. Artists also rely on metal soaps to control the flow of oil paints, giving them the right consistency for a brushstroke.",
+        "\"Resin soaps, made from tree rosin and alkaline reagents, are used in the paper industry to separate cellulose fibers from wood. The sodium salt of abietic acid, a major component, acts as an emulsifier, helping water and wood fibers mix in a controlled way."
+      ]
+    },
+    {
+      "heading": "A Quick History of Soap",
+      "paragraphs": [
+        "Humans have been cleaning with soap‑like substances for millennia. The earliest evidence dates to about 2800 BC in Babylon, where a mixture of oil and wood ash was heated to create a cleaning agent. A Sumerian tablet from around 2500 BC records a similar recipe, which is essentially the first documented chemical reaction. The ancient Egyptians, around 1550 BC, mixed animal fats with soda ash (trona) to make a medicinal soap used in wool preparation.",
+        "\"By the time of the Babylonian king Nabonidus (556–539 BC), recipes included specific ingredients like cypress oil and sesame seed oil, showing an early understanding of how different fats affect the final product. True soaps that foamed and could be hardened emerged later, once people mastered reliable sources of lye and refined the saponification process."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What tiny structure does soap form to trap oil droplets?",
+    "options": [
+      "Micelles",
+      "Molecules",
+      "Bubbles"
+    ],
+    "answer": 0,
+    "explain": "Soap molecules arrange into micelles, spherical clusters that encase oil inside a water‑soluble shell."
+  },
+  "bigNumber": {
+    "value": "2800 BC",
+    "label": "Earliest known soap‑like material discovered in ancient Babylon"
+  },
+  "mythFact": {
+    "myth": "Soap always lathers well, even in hard water.",
+    "fact": "In hard water soap forms scum and lathers poorly because calcium and magnesium bind to the fatty acids."
+  },
+  "didYouKnow": "The word “soap” comes from the Latin ‘sapo’, which originally referred to a soft, fatty substance used for cleaning garments.",
+  "rememberIt": "Soap’s split‑personality lets it pull oil into water, turning grime into rinse‑away bubbles.",
+  "recall": [
+    {
+      "q": "What chemical reaction turns fats into soap?",
+      "a": "Saponification, where an alkali breaks triglycerides into fatty‑acid salts and glycerol."
+    },
+    {
+      "q": "Which metal soap is commonly used in lubricating greases?",
+      "a": "Lithium stearate."
+    },
+    {
+      "q": "What additive makes a soap bar softer and more moisturizing?",
+      "a": "Glycerol, left in the bar during the saponification process."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Handmade_soap_cropped_and_simplified.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Handmade soap cropped and simplified",
+    "credit": "Malene Thyssen, simplified by HLHJ",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wheel_Bearing_Grease.jpg/1920px-Wheel_Bearing_Grease.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Wheel Bearing Grease",
+      "credit": "Surv1v4l1st",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wheel_Bearing_Grease.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Soap_Shop%2C_T%C3%BCbingen_%282019%29.jpg/1920px-Soap_Shop%2C_T%C3%BCbingen_%282019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Soap Shop, Tübingen (2019)",
+      "credit": "Olga Ernst",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soap_Shop,_T%C3%BCbingen_(2019).jpg"
+    }
+  ],
+  "source": {
+    "title": "Soap",
+    "url": "https://en.wikipedia.org/wiki/Soap"
+  }
+}
