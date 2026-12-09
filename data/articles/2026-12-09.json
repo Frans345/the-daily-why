@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-09",
+  "section": "general",
+  "slug": "why-coral-reefs-are-the-ocean-s-rainforests",
+  "category": "Nature and animals",
+  "title": "Why Coral Reefs Are the Ocean's Rainforests",
+  "hook": "You might think a reef is just a pile of rocks, but beneath the surface lies a bustling city of living creatures.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What a Reef Really Is",
+      "paragraphs": [
+        "A coral reef starts as tiny animals called polyps. Each polyp builds a hard shell of calcium carbonate, and thousands of them stitch together into a massive limestone structure. Think of it like a Lego wall that keeps growing as more bricks are added, except the bricks are living organisms.",
+        "These polyps belong to the same family as sea anemones and jellyfish, but unlike their soft‑bodied cousins they secrete a hard exoskeleton. The skeleton not only protects the polyps but also creates the solid surface that later generations can settle on. Over time the reef becomes a solid platform that can stretch for kilometres."
+      ]
+    },
+    {
+      "heading": "How Reefs Form Over Time",
+      "paragraphs": [
+        "Most reefs are younger than 10,000 years because they grew as sea level rose after the last ice age. As the water deepened, the polyps kept building upward, staying within the sunlight they need. If they can't grow fast enough, they become \"drowned\" – just like a skyscraper that can't keep up with a rising flood.",
+        "Charles Darwin noticed this pattern on his voyage on the Beagle. He described three stages: a fringing reef hugging a volcanic island, a barrier reef forming when the island slowly sinks, and finally an atoll – a ring of coral surrounding a lagoon where the island has vanished. The Great Barrier Reef is a modern example of a barrier reef that never completed the final atoll stage because Australia isn’t sinking."
+      ]
+    },
+    {
+      "heading": "Why Reefs Matter More Than You Think",
+      "paragraphs": [
+        "Even though reefs cover less than 0.1% of the ocean floor – about half the size of France – they host at least a quarter of all marine species. Imagine a single square kilometre of reef supporting as many fish, crustaceans and molluscs as a whole ocean region the size of the Sahara.",
+        "Beyond biodiversity, reefs protect coastlines from waves, support tourism, and fuel fisheries. Economists have put the global value of reefs anywhere from $30 billion to a staggering $9.9 trillion, depending on which services are counted. In other words, reefs are not just pretty underwater gardens; they are vital economic engines."
+      ]
+    },
+    {
+      "heading": "The Threats Lurking Beneath the Surface",
+      "paragraphs": [
+        "Since 1950, shallow tropical reefs have lost about half their cover. Warmer water, excess nutrients from runoff, and ocean acidification all stress the delicate balance that polyps need to calcify. Even something as innocent as sunscreen can contribute chemicals that harm the symbiotic algae living inside the polyps.",
+        "When the water gets too warm, corals expel these algae – a phenomenon called bleaching – and the skeleton is left exposed. Without the algae’s photosynthesis, growth slows, and the reef may not keep pace with sea‑level rise, leading again to drowning."
+      ]
+    },
+    {
+      "heading": "A Glimpse Into the Deep Past",
+      "paragraphs": [
+        "Coral reefs are not a modern invention. The first reefs appeared about 485 million years ago in the Early Ordovician, long before dinosaurs roamed the land. Over the ages, different groups of organisms built reefs – early ones were made by algae and tiny creatures called archaeocyathids, while today most are built by stony corals of the order Scleractinia.",
+        "The most prolific reef‑building periods were the Middle Cambrian, the Devonian and the Late Cretaceous. Each time, the reefs left behind limestone cliffs that geologists can still read today, reminding us that the ocean’s architects have been at work for half a billion years."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "How fast can a healthy tropical coral reef grow horizontally each year?",
+    "options": [
+      "About 1 mm",
+      "About 1–3 cm",
+      "About 10 cm"
+    ],
+    "answer": 1,
+    "explain": "Healthy reefs add roughly 1 to 3 centimetres of new skeleton horizontally each year."
+  },
+  "bigNumber": {
+    "value": "2,000 km",
+    "label": "Length of the Great Barrier Reef, the world’s largest barrier reef"
+  },
+  "mythFact": {
+    "myth": "Coral reefs are just piles of dead rock.",
+    "fact": "Living coral polyps continuously secrete calcium carbonate, keeping reefs alive and growing."
+  },
+  "didYouKnow": "The first reefs were not made by corals at all but by calcareous algae and tiny archaeocyathid animals in the Early Cambrian.",
+  "rememberIt": "A reef is a living limestone city that supports a quarter of marine life on less than a tenth of the ocean floor.",
+  "recall": [
+    {
+      "q": "What class do coral polyps belong to?",
+      "a": "Anthozoa."
+    },
+    {
+      "q": "What three stages did Darwin describe for reef formation?",
+      "a": "Fringing reef, barrier reef, then atoll."
+    },
+    {
+      "q": "Why can reefs not grow above sea level?",
+      "a": "Because the polyps need sunlight and water to survive."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Blue Linckia Starfish",
+    "credit": "Richard Ling &lt;wikipedia@rling.com&gt;",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Elkhorn_Coral_with_a_Yellowtail_Damselfish_in_the_Caribbean_Sea_in_Cura%C3%A7ao.jpg/1920px-Elkhorn_Coral_with_a_Yellowtail_Damselfish_in_the_Caribbean_Sea_in_Cura%C3%A7ao.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Elkhorn Coral with a Yellowtail Damselfish in the Caribbean Sea in Curaçao",
+      "credit": "Matthew T Rader",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elkhorn_Coral_with_a_Yellowtail_Damselfish_in_the_Caribbean_Sea_in_Cura%C3%A7ao.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/EilatFringingReef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "EilatFringingReef",
+      "credit": "Wilson44691 at English Wikipedia",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EilatFringingReef.jpg"
+    }
+  ],
+  "source": {
+    "title": "Coral reef",
+    "url": "https://en.wikipedia.org/wiki/Coral_reef"
+  }
+}

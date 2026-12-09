@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-09",
+  "section": "sport",
+  "slug": "why-the-yellow-jersey-rules-the-tour",
+  "category": "Olympics and more",
+  "title": "Why the Yellow Jersey Rules the Tour",
+  "hook": "Ever wondered why a single bright shirt can make a whole continent stop and stare? The story behind the Tour de France’s yellow jersey is a mix of newspaper ink, wartime mystery, and a bit of rider stubbornness.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Race Without a Colour",
+      "paragraphs": [
+        "When the Tour de France first rolled out in 1903, the leader’s status was marked by a simple green armband. It was practical, not flashy, and the race was decided purely by who rode the fastest overall. By the second edition, the organisers switched to a points system, a brief experiment that lasted until 1912 before they reverted to timing the riders again.",
+        "During those early years, there was no iconic garment to spot the man in front. Spectators could only guess who was leading by listening to the race announcers or checking the newspaper sheets that listed the cumulative times. The idea of a visual cue was still a distant thought."
+      ]
+    },
+    {
+      "heading": "The First Yellow Thread",
+      "paragraphs": [
+        "The mystery of the first yellow jersey begins with Belgian champion Philippe Thys. In a 1970 interview, Thys recalled being offered a yellow shirt in 1913, only to refuse because he feared it would make him a target for rivals. He eventually gave in after his team manager argued that the jersey was essentially free advertising for their sponsor.",
+        "However, historians have found no newspaper evidence of a yellow jersey before World War I, leaving the story unverified. The official Tour history credits French rider Eugène Christophe as the first to wear the colour, on the night‑before stage 9 of the 1919 Tour, a 325 km ride from Grenoble to Geneva that started at 2 am. Christophe later complained that crowds followed him like a flock of canaries, proving the jersey’s instant visual power."
+      ]
+    },
+    {
+      "heading": "Why Yellow?",
+      "paragraphs": [
+        "Two explanations compete for the honour of the colour’s origin. One says the hue matched the yellow newsprint of L'Auto, the newspaper that created the Tour. Henri Desgrange, the race’s founder, wrote that the leader should wear a jersey in the colours of his paper, making the race a moving advertisement. The other theory claims yellow was simply the only dye left in the workshop when the jersey was needed at short notice.",
+        "Desgrange’s own words tip the scale: he announced that the “valiant Christophe” would receive a “superb yellow jersey” because it reflected L'Auto’s pages. The link between a daily newspaper and a daily race makes the newspaper‑colour theory the more plausible one."
+      ]
+    },
+    {
+      "heading": "From Canvas to Sequins",
+      "paragraphs": [
+        "The original yellow jerseys were plain, pull‑over garments that riders had to wrestle onto their heads after a grueling stage—imagine trying to pull a wet t‑shirt over your head after a hot braai. Over the decades the design evolved: a zip at the back, logos for sponsors, and even a special sequined version for Chris Froome in 2013 when the Tour finished at night on the Champs‑Élysées.",
+        "Beyond the fabric, the jersey carries a financial perk. Each day a rider wears it, they receive a cash “rent” and three fresh jerseys for the next stage. The tradition of the previous year’s winner starting in yellow remains, though many champions now decline the honour, preferring a quieter ride into the first stage."
+      ]
+    },
+    {
+      "heading": "The Yellow Effect Today",
+      "paragraphs": [
+        "The yellow jersey has become a global symbol of cycling excellence. Other races have borrowed the idea, but often for different classifications—like the Tour of Benelux, where yellow marks the best young rider. Even the World Surf League uses a yellow shirt to highlight its leaders, proving the colour’s cross‑sport appeal.",
+        "Its cultural impact stretches beyond sport. In 2019, on the centenary of the first yellow jersey, a plaque was placed in Grenoble to commemorate the moment. The jersey’s image appears on merchandise, in museums, and even in slang: “mellow Johnny” is a playful American nickname that started with Lance Armstrong’s bike shop."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which rider is officially recorded as the first to wear the Tour’s yellow jersey?",
+    "options": [
+      "Philippe Thys",
+      "Eugène Christophe",
+      "Henri Desgrange"
+    ],
+    "answer": 1,
+    "explain": "Official Tour history names Eugène Christophe as the first wearer, on the 1919 stage from Grenoble to Geneva."
+  },
+  "bigNumber": {
+    "value": "325 km",
+    "label": "The distance of the first stage where Christophe debuted the yellow jersey, ridden at 2 am."
+  },
+  "mythFact": {
+    "myth": "The yellow jersey was first introduced in 1913 because of Philippe Thys’s request.",
+    "fact": "No contemporary newspaper mentions a yellow jersey before 1919; the first documented wearer is Eugène Christophe."
+  },
+  "didYouKnow": "The yellow jersey’s initials for Henri Desgrange have moved around the garment several times, ending up on the upper right chest after a series of sponsor logo changes.",
+  "rememberIt": "The yellow jersey started in 1919 to match the race’s newspaper, not a rider’s fashion choice.",
+  "recall": [
+    {
+      "q": "What colour newspaper helped inspire the Tour’s leader jersey?",
+      "a": "L'Auto, which printed on yellow paper."
+    },
+    {
+      "q": "How many fresh yellow jerseys does a leader receive each day?",
+      "a": "Three, plus a cash ‘rent’."
+    },
+    {
+      "q": "Which stage distance marked the debut of the first yellow jersey?",
+      "a": "325 kilometres from Grenoble to Geneva."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Gele_Trui_Cancellara_2015_-_voorkant.jpg/1920px-Gele_Trui_Cancellara_2015_-_voorkant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Yellow jersey, Fabian Cancellara, Tour de France, 2015",
+    "credit": "Le Coq Sportif",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gele_Trui_Cancellara_2015_-_voorkant.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tadej_Pogacar_wearing_yellow_jersey_of_Tour_de_France_2025_in_stage_14_1.jpg/1920px-Tadej_Pogacar_wearing_yellow_jersey_of_Tour_de_France_2025_in_stage_14_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tadej Pogacar wearing yellow jersey of Tour de France 2025 in stage 14 1",
+      "credit": "Hugo LUC",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadej_Pogacar_wearing_yellow_jersey_of_Tour_de_France_2025_in_stage_14_1.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Plaque_maillot_jaune_TDF_1919_-_Grenoble_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Plaque maillot jaune TDF 1919 - Grenoble (cropped)",
+      "credit": "Milky",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_maillot_jaune_TDF_1919_-_Grenoble_(cropped).jpg"
+    }
+  ],
+  "source": {
+    "title": "General classification in the Tour de France",
+    "url": "https://en.wikipedia.org/wiki/General_classification_in_the_Tour_de_France"
+  }
+}
