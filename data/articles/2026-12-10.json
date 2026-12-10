@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "section": "general",
+  "slug": "why-your-frying-pan-doesn-t-stick",
+  "category": "How things work",
+  "title": "Why Your Frying Pan Doesn’t Stick",
+  "hook": "Ever wonder why a pancake slides off a Teflon pan while a steak clings to a cast‑iron skillet? The secret lies in chemistry and a bit of happy accident.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What makes a surface “non‑stick”?",
+      "paragraphs": [
+        "A non‑stick surface is engineered to keep other materials from adhering to it. In cookware this means food can brown without leaving a residue. The most common family of coatings is based on polytetrafluoroethylene, better known by the brand name Teflon. PTFE has the lowest coefficient of friction of any manufactured substance, so it feels almost like cooking on a piece of ice.",
+        "But PTFE isn’t the only trick in the trade. Modern pans may use anodised aluminium, silica‑based ceramics, or even a seasoned layer of polymerised fat. All of these create a smooth, hydrophobic (water‑repelling) film that lets food slide away with just a touch of oil."
+      ]
+    },
+    {
+      "heading": "The accidental birth of Teflon",
+      "paragraphs": [
+        "The story starts in 1938 when Roy Plunkett, a DuPont chemist, discovered PTFE while experimenting with gases. He noticed a white, waxy solid forming inside a pressurised container – a material that was incredibly resistant to corrosion and almost frictionless. During World War II the polymer was used for sealing uranium‑hexafluoride gas, a top‑secret military application.",
+        "After the war DuPont saw commercial potential, but they were wary of cookware because overheating PTFE can release toxic fumes. It wasn’t until a French engineer coated his fishing gear with PTFE, and his wife Colette suggested the same for cooking pans, that the idea took off. A French patent was filed in 1954 and the company Tefal was founded two years later to mass‑produce non‑stick pans."
+      ]
+    },
+    {
+      "heading": "How a PTFE pan is built",
+      "paragraphs": [
+        "First the metal base – often aluminium – is roughened by abrasive blasting. The roughness acts like tiny hooks that let the PTFE cling on. One to seven layers of PTFE are then sprayed or rolled onto the surface; more layers usually mean a tougher, longer‑lasting coating. The finished pan can survive everyday use, but once the temperature climbs above about 260 °C (500 °F) the polymer begins to break down.",
+        "Because PTFE is softer than metal, metal utensils can scratch it. That’s why manufacturers recommend wooden or plastic tools. A scratched spot loses its smoothness, allowing food to cling and the coating to peel faster."
+      ]
+    },
+    {
+      "heading": "Beyond Teflon – ceramic and other options",
+      "paragraphs": [
+        "Not everyone wants fluoropolymers. Ceramic non‑stick pans use a silica (silicon dioxide) coating applied by a sol‑gel process, then fired at 2 000 °C (3 630 °F). This creates a hard, PFAS‑free surface that starts to break down only around 370 °C (700 °F), a higher limit than PTFE. Companies are turning to ceramics partly because regulators are tightening limits on PFAS chemicals, which include the older PFOA emulsifier once used in PTFE production.",
+        "Other exotic coatings exist too. Xylan blends PTFE with other fluoropolymers and binder resins for extra wear resistance. Superhydrophobic layers, inspired by the water‑repelling lotus leaf, make droplets bounce off like tiny balls. Even diamond surfaces, when hydrogen‑terminated, can act as ultra‑smooth, heat‑conducting non‑stick layers."
+      ]
+    },
+    {
+      "heading": "Safety tips and common myths",
+      "paragraphs": [
+        "When PTFE is overheated it releases hydrofluoric acid and organofluorine compounds that can cause polymer‑fume fever in people and can be lethal to birds. The rule of thumb is to keep the pan below 260 °C (500 °F) and to use good ventilation – a simple kitchen fan does the job.",
+        "A popular myth is that “Teflon pans are completely safe at any temperature.” The science says otherwise: the coating degrades well before it smokes, and older pans that have peeled should be retired. Seasoned cast‑iron, on the other hand, builds a natural polymerised fat layer that can handle higher heat without releasing gases."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which year saw the first French patent for a Teflon‑coated cooking pan?",
+    "options": [
+      "1950",
+      "1954",
+      "1960"
+    ],
+    "answer": 1,
+    "explain": "The French patent was granted in 1954 after Colette Tefal’s suggestion."
+  },
+  "bigNumber": {
+    "value": "2 000 °C",
+    "label": "Temperature used to fire ceramic non‑stick coatings, far hotter than any stovetop."
+  },
+  "mythFact": {
+    "myth": "All non‑stick pans are made of Teflon.",
+    "fact": "Many use ceramic silica, anodised aluminium or seasoned fat layers instead of PTFE."
+  },
+  "didYouKnow": "The original PTFE coating was first used to seal uranium‑hexafluoride gas for the atomic bomb, making it a wartime secret before it ever reached kitchens.",
+  "rememberIt": "Non‑stick means a smooth, low‑friction coating that fails above about 260 °C.",
+  "recall": [
+    {
+      "q": "What polymer gives Teflon its ultra‑low friction?",
+      "a": "Polytetrafluoroethylene (PTFE)."
+    },
+    {
+      "q": "Why should you avoid metal utensils on a PTFE pan?",
+      "a": "Metal can scratch the soft PTFE coating, reducing its non‑stick ability."
+    },
+    {
+      "q": "Which non‑stick coating can tolerate higher heat, PTFE or ceramic?",
+      "a": "Ceramic, which starts to break down around 370 °C."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Blintzes_in_frying_pan.jpg/1920px-Blintzes_in_frying_pan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Blintzes in frying pan",
+    "credit": "Andrevan",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blintzes_in_frying_pan.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Water_droplets_on_Diamond_surface_frying_pan.jpg/1920px-Water_droplets_on_Diamond_surface_frying_pan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Water droplets on Diamond surface frying pan",
+      "credit": "Diamond diamond diamond",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_droplets_on_Diamond_surface_frying_pan.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Super-hydrophobic_coating.jpg/1920px-Super-hydrophobic_coating.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Super-hydrophobic coating",
+      "credit": "UCL MAPS / O. Usher",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super-hydrophobic_coating.jpg"
+    }
+  ],
+  "source": {
+    "title": "Non-stick surface",
+    "url": "https://en.wikipedia.org/wiki/Non-stick_surface"
+  }
+}
