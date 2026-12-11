@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "section": "sport",
+  "slug": "why-el-cl-sico-is-more-than-a-football-match",
+  "category": "Football",
+  "title": "Why El Clásico Is More Than a Football Match",
+  "hook": "When Barcelona and Real Madrid meet, the stadium feels like a stage where sport, politics and history collide.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Rivalry That Began Off the Pitch",
+      "paragraphs": [
+        "The first El Clásico games were ordinary league fixtures, but they quickly became a proxy for deeper divisions in Spain. Barcelona grew into a symbol of Catalan identity, while Real Madrid came to represent the central Spanish state. That contrast turned a simple match into a national debate about language, culture and power.",
+        "During the 1930s, the Catalan club adopted the motto “Més que un club” – more than a club – because its fans saw the team as a voice for their region. When General Franco seized power in 1936, the rivalry sharpened: Barcelona’s president was executed, and the regime suppressed regional languages. The clash on the field mirrored the clash off it, and every goal felt like a statement."
+      ]
+    },
+    {
+      "heading": "A Game‑Changing Night in 1943",
+      "paragraphs": [
+        "One of the most infamous chapters unfolded on 13 June 1943. After winning the first leg 3‑0 at home, Barcelona travelled to Madrid for the return match. What should have been a tense but fair showdown turned into an 11‑1 demolition by Real Madrid at the Chamartín stadium.",
+        "The result still raises eyebrows. Barcelona fans claim the referee was biased and that intimidation played a role, while Real Madrid supporters point to the sheer firepower of their attack. Regardless of the truth, the night cemented the idea that El Clásico could be a battlefield where politics seeped into the scoreline."
+      ]
+    },
+    {
+      "heading": "From Dictatorship to Global Spectacle",
+      "paragraphs": [
+        "After Franco’s death in 1975, Spain moved toward democracy, but the rivalry kept its intensity. Both clubs became global brands, ranking among the world’s most valuable teams – Real Madrid first, Barcelona third in Forbes’ 2024 list. Their matches now attract hundreds of millions of viewers, turning a local derby into a worldwide event.",
+        "The modern El Clásico is a showcase of talent: think of it as a braai where the best chefs from two kitchens compete, each trying to out‑cook the other while the whole neighbourhood watches. The spectacle is amplified by star players, massive transfer fees and the ever‑present political undertones that still divide fans across Spain."
+      ]
+    },
+    {
+      "heading": "Numbers That Tell the Story",
+      "paragraphs": [
+        "As of the match on 25 October 2026, the head‑to‑head tally is razor‑thin: Real Madrid leads with 107 wins, Barcelona sits at 106, and there have been 52 draws. Those figures show how evenly matched the clubs have been over nearly a century of contests.",
+        "Both sides have also avoided relegation, a rare feat shared only with Athletic Bilbao in La Liga history. Their financial muscle, trophy cabinets and global fanbases make the rivalry a unique blend of sport and economics, where a single match can shift market values as dramatically as a load‑shedding schedule can change a household’s evening plans."
+      ]
+    },
+    {
+      "heading": "Why the Clash Still Matters Today",
+      "paragraphs": [
+        "El Clásico is more than a game; it’s a cultural barometer. When the clubs meet, political analysts, economists and even tourists tune in to gauge the mood of Spain. A Barcelona win can feel like a triumph for Catalan pride, while a Real Madrid victory often fuels narratives of national unity.",
+        "The rivalry also influences youth culture. Young South Africans watching the match may adopt the clubs’ colours for their own street football, just as they might choose a favourite music genre. In that sense, El Clásico continues to shape identities far beyond the borders of Spain."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these statements about the 1943 El Clásico is true?",
+    "options": [
+      "Real Madrid won 11‑1 after losing the first leg 3‑0.",
+      "Barcelona won the second leg 11‑1 after losing the first leg.",
+      "The match ended in a 3‑3 draw after extra time."
+    ],
+    "answer": 0,
+    "explain": "Real Madrid overturned a 3‑0 first‑leg deficit with an 11‑1 victory at the Chamartín."
+  },
+  "bigNumber": {
+    "value": "107–106",
+    "label": "Real Madrid leads Barcelona by just one win in over a hundred official clashes"
+  },
+  "mythFact": {
+    "myth": "Franco always favoured Real Madrid over Barcelona.",
+    "fact": "Historians agree Franco did not have an official favourite, though he later used Real Madrid’s success for Spain’s image."
+  },
+  "didYouKnow": "Both clubs have never been relegated from Spain’s top division, a rarity shared only with Athletic Bilbao.",
+  "rememberIt": "El Clásico is a football match that also mirrors Spain’s political and cultural divides.",
+  "recall": [
+    {
+      "q": "What does Barcelona’s motto “Més que un club” mean?",
+      "a": "It means “More than a club,” reflecting its role in Catalan identity."
+    },
+    {
+      "q": "How many official wins did Real Madrid have over Barcelona as of October 2026?",
+      "a": "Real Madrid had 107 wins."
+    },
+    {
+      "q": "Which two Spanish clubs have never been relegated from La Liga?",
+      "a": "Real Madrid and Barcelona (along with Athletic Bilbao)."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Final_SuperCopa_ESP_2011_%286056383408%29.jpg/1920px-Final_SuperCopa_ESP_2011_%286056383408%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Final SuperCopa ESP 2011 (6056383408)",
+    "credit": "Xavier Rondón Medina",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Final_SuperCopa_ESP_2011_(6056383408).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Lionel_Messi_Player_of_the_Year_3%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Lionel Messi Player of the Year 3, 2011",
+      "credit": "Christopher Johnson",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_Player_of_the_Year_3,_2011.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kubala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Kubala",
+      "credit": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - neg",
+      "license": "CC BY-SA 3.0 nl",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubala.jpg"
+    }
+  ],
+  "source": {
+    "title": "El Clásico",
+    "url": "https://en.wikipedia.org/wiki/El_Cl%C3%A1sico"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-11",
+  "section": "philosophy",
+  "slug": "the-enigmatic-general-behind-the-art-of-war",
+  "category": "Ancient China",
+  "title": "The Enigmatic General Behind The Art of War",
+  "hook": "What if the most famous military strategist never actually fought a battle himself?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Was Sun Tzu?",
+      "paragraphs": [
+        "Sun Tzu, whose honorific means “Master Sun”, is traditionally said to have lived in ancient China during the Eastern Zhou period, roughly between 544 and 496 BC.  The name we know him by is not his birth name – he was born Sun Wu and later received the courtesy name Changqing.  Most of what we think we know comes from the historian Sima Qian, who wrote about him a few centuries later in the Records of the Grand Historian.",
+        "According to that biography, Sun Wu was born in the state of Qi, in what is now Shandong province, near the end of the Spring and Autumn era.  The story also says he served King Helü of Wu as a military adviser and strategist.  Modern scholars, however, treat many of these details as legendary rather than factual."
+      ]
+    },
+    {
+      "heading": "A Famous (and Questionable) Tale",
+      "paragraphs": [
+        "One of the most vivid anecdotes Sima Qian records is that King Helü summoned Sun Wu to prove his teaching ability.  The king gave Sun Wu a harem of 180 concubines and ordered him to turn them into soldiers.  Sun Wu divided them into two companies, appointed the two most favoured women as commanders, and issued orders that were ignored while the women laughed.  When the king protested, Sun Wu had the two commanders executed, after which the remaining “troops” obeyed at once, and the king appointed Sun Wu as a general.",
+        "Whether this episode really happened is uncertain.  The story serves more as a moral illustration of discipline than as a reliable historical report, and later scholars have pointed out that the Zuo Zhuan, an earlier chronicle of the same period, never mentions Sun Tzu at all."
+      ]
+    },
+    {
+      "heading": "What Sun Tzu (Probably) Said",
+      "paragraphs": [
+        "The work attributed to him, The Art of War, is a short manual on strategy, deception, and efficient use of resources.  Its core idea is that the best victory is one achieved without fighting.  Imagine a braai where you convince the neighbours to bring the meat and the firewood – you get a feast without lifting a single coal.  Sun Tzu argued that a commander should know himself, know the enemy, and then choose the path of least resistance.",
+        "Another key principle is the importance of flexibility.  Just as a load‑shedding schedule must adapt to sudden spikes in demand, a commander must adjust tactics to the changing terrain, morale, and weather.  Sun Tzu famously wrote that “all warfare is based on deception,” meaning that misleading the opponent can be more powerful than sheer force."
+      ]
+    },
+    {
+      "heading": "From Ancient Scrolls to Modern Boardrooms",
+      "paragraphs": [
+        "Even though the earliest parts of The Art of War likely date to a century after Sun Wu’s supposed lifetime, the text has survived for over two millennia.  In 1972, construction workers in Shandong uncovered bamboo slips sealed between 134 and 118 BC that contained early chapters of the work, confirming its ancient roots.  Today the book is read not only by military academies but also by CEOs, sports coaches, and even taxi drivers who use its ideas about positioning and timing.",
+        "In South Africa, you’ll hear business leaders quote Sun Tzu when discussing market entry strategies, and some rugby coaches refer to his emphasis on knowing the opponent’s strengths and weaknesses before a match.  The language may be old, but the advice about preparation, surprise, and economy of effort feels as fresh as a new load‑shedding schedule that actually keeps the lights on."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these statements about Sun Tzu is most likely true?",
+    "options": [
+      "He definitely commanded armies in the Battle of Boju.",
+      "He wrote The Art of War during the Spring and Autumn period.",
+      "He may be a legendary figure whose teachings were compiled later."
+    ],
+    "answer": 2,
+    "explain": "Scholars note that many details of his life are unverified and that the text likely post‑dates his supposed lifetime."
+  },
+  "bigNumber": {
+    "value": "180",
+    "label": "Number of concubines King Helü allegedly gave Sun Wu to train as soldiers"
+  },
+  "mythFact": {
+    "myth": "Sun Tzu was a historically documented general who wrote The Art of War himself.",
+    "fact": "Historical evidence for his existence is thin, and the text probably emerged a century after his alleged life."
+  },
+  "didYouKnow": "The bamboo slips found in 1972 contained only about one‑third of the chapters we see in modern editions, showing the work grew over time.",
+  "rememberIt": "Sun Tzu teaches that the smartest victory is the one won without fighting.",
+  "recall": [
+    {
+      "q": "What honorific does the name Sun Tzu translate to?",
+      "a": "It means “Master Sun”."
+    },
+    {
+      "q": "What is the central advice of The Art of War about fighting?",
+      "a": "The best victory is achieved without actual combat."
+    },
+    {
+      "q": "When were the earliest bamboo slips of The Art of War discovered?",
+      "a": "In 1972, during construction work in Shandong."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Inscribed_bamboo-slips_of_Art_of_War.jpg/1920px-Inscribed_bamboo-slips_of_Art_of_War.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Inscribed bamboo-slips of Art of War",
+    "credit": "AlexHe34",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscribed_bamboo-slips_of_Art_of_War.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Enchoen27n3200.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Enchoen27n3200",
+      "credit": "663highland",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enchoen27n3200.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Battle_of_Boju.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Battle of Boju",
+      "credit": "SY",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Boju.png"
+    }
+  ],
+  "source": {
+    "title": "Sun Tzu",
+    "url": "https://en.wikipedia.org/wiki/Sun_Tzu"
+  }
+}
