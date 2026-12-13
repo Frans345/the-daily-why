@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "section": "general",
+  "slug": "why-your-wet-shirt-gets-dry",
+  "category": "Science in everyday life",
+  "title": "Why Your Wet Shirt Gets Dry",
+  "hook": "Ever notice how a puddle vanishes on a sunny day while a glass of water seems to linger? The secret lies in the invisible dance of molecules escaping into the air.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What Evaporation Really Is",
+      "paragraphs": [
+        "Evaporation is simply a type of vaporisation that happens at the surface of a liquid. Imagine the water in a cup as a busy crowd; most of the people stay inside, but a few energetic ones near the edge manage to jump out and join the air. Those lucky jumpers are molecules that have absorbed enough energy to overcome the liquid’s vapor pressure and become gas.",
+        "Only a fraction of the molecules have that extra boost at any moment, so the process is gradual. As the fast‑moving molecules leave, the average energy of the remaining ones drops, making the liquid feel cooler. That cooling effect is why sweat on your skin feels refreshing – the water evaporates, stealing heat from your body."
+      ]
+    },
+    {
+      "heading": "Guess Before You Learn",
+      "paragraphs": [
+        "Think about a windy day on a braai. Which factor speeds up the drying of your clothes the most?"
+      ]
+    },
+    {
+      "heading": "What Makes Evaporation Faster",
+      "paragraphs": [
+        "Three key ingredients control the rate: heat, air movement, and how much of the evaporated substance is already in the air. Warm weather gives molecules more kinetic energy, so more of them can break free. A breeze constantly brings in fresh air, lowering the concentration of water vapour near the surface and thinning the stagnant layer where diffusion occurs.",
+        "Surface area matters too. A shallow pan of water dries quicker than a deep bucket because more molecules are exposed at once. Lower atmospheric pressure also helps – think of how water boils at lower temperatures on a mountain top. Even light can play a role; photons striking the surface can give individual molecules a little extra push, though heat is usually the dominant driver."
+      ]
+    },
+    {
+      "heading": "When Evaporation Stops",
+      "paragraphs": [
+        "If you seal a cup of water in a closed jar, the escaping molecules soon fill the empty space above the liquid. As the air becomes saturated, more molecules return to the liquid than leave, and a balance is reached. This state is called evaporative equilibrium, and the vapour pressure stops rising. In nature, the same principle limits how much water can rise into the sky before clouds form.",
+        "The equilibrium pressure depends on temperature, described by the Clausius–Clapeyron relation. When the vapour pressure equals the surrounding atmospheric pressure, the liquid will boil instead of merely evaporating. That’s why heating water on the stove makes it bubble vigorously, while a cool pond merely loses water slowly to the air."
+      ]
+    },
+    {
+      "heading": "Evaporation in the Real World",
+      "paragraphs": [
+        "Evaporation isn’t just a lab curiosity; it powers the water cycle. The Sun’s energy heats oceans, lakes, and soil, turning water into invisible vapour that climbs, cools, and eventually forms clouds. Plants add their own contribution through transpiration, together called evapotranspiration.",
+        "We see evaporation daily: a wet floor drying after a spill, laundry on a line drying faster on a windy afternoon, and even the cooling effect of a misting fan at a summer braai. All these examples share the same molecular principle – a handful of energetic molecules escaping into the air."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which factor most speeds up the drying of clothes on a windy day?",
+    "options": [
+      "Higher temperature",
+      "Increased air flow",
+      "Larger surface area"
+    ],
+    "answer": 1,
+    "explain": "A breeze constantly replaces saturated air with fresh air, lowering the local humidity and letting more molecules escape."
+  },
+  "bigNumber": {
+    "value": "120 inches",
+    "label": "Maximum annual evaporation recorded in US pan measurements, about 3,000 mm of water per year."
+  },
+  "mythFact": {
+    "myth": "Evaporation only happens when water is boiling.",
+    "fact": "Evaporation occurs at any temperature; boiling is just rapid evaporation when vapour pressure matches atmospheric pressure."
+  },
+  "didYouKnow": "Even in a sealed container, evaporation continues until the air above the liquid becomes saturated, at which point the liquid and vapour reach a steady balance.",
+  "rememberIt": "Evaporation is fast when molecules are hot, the air is moving, and the surrounding air isn’t already full of that vapour.",
+  "recall": [
+    {
+      "q": "What cooling effect does evaporation cause?",
+      "a": "It lowers the temperature of the remaining liquid by removing its most energetic molecules."
+    },
+    {
+      "q": "Why does wind make laundry dry faster?",
+      "a": "Wind removes saturated air near the fabric, letting more water molecules escape."
+    },
+    {
+      "q": "What happens when vapour pressure equals atmospheric pressure?",
+      "a": "The liquid begins to boil instead of just evaporating."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Misty_road_after_rain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Misty road after rain",
+    "credit": "Couch-scratching-cats",
+    "license": "Attribution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misty_road_after_rain.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Condensation_droplets.jpg/1920px-Condensation_droplets.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Condensation droplets",
+      "credit": "Doggo19292",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Condensation_droplets.jpg"
+    }
+  ],
+  "source": {
+    "title": "Evaporation",
+    "url": "https://en.wikipedia.org/wiki/Evaporation"
+  }
+}
