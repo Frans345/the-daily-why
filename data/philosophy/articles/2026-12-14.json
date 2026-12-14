@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "section": "philosophy",
+  "slug": "living-happy-with-epicurus",
+  "category": "Ancient Greece",
+  "title": "Living Happy with Epicurus",
+  "hook": "Imagine a philosophy that treats a simple braai with friends as the key to a good life.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "Who Was Epicurus?",
+      "paragraphs": [
+        "Epicurus was an ancient Greek thinker born in February 341 BC on the island of Samos, a small Aegean outpost that was part of the Athenian world. He grew up during the waning years of the Classical period, just after the death of Plato and while Alexander the Great was still a teenager. After a brief stint of military service, he moved with his family to the coastal town of Colophon in what is now Turkey, where he studied under the atomist Nausiphanes.",
+        "Around the age of thirty, Epicurus left the turmoil of Mytilene and eventually settled back in Athens, the intellectual heart of the Greek world. There he bought a modest plot of land and turned it into a school called The Garden (Greek: κῆπος). The Garden became a place where he and his followers ate simple meals, tended plants, and talked philosophy over cups of watered‑down wine. Though he wrote more than three hundred treatises, only a handful of letters and the so‑called Principal Doctrines survive, the rest having been lost to time."
+      ]
+    },
+    {
+      "heading": "Key Moments in His Life",
+      "paragraphs": [
+        "One pivotal episode was Epicurus’s break with the dominant Platonic tradition. While Plato taught that the world of forms was the true reality, Epicurus argued that the material world – made of tiny, invisible particles called atoms – was all there is. He added a twist called the “swerve,” a tiny random deviation of atoms that, he claimed, opened the door for human free will in an otherwise deterministic universe.",
+        "Another defining moment was the founding of The Garden in Athens around 306 BC. Unlike the lofty Stoa or the lofty Academy, The Garden was a modest, shaded courtyard where the emphasis was on friendship, self‑sufficiency, and the removal of unnecessary fears. Epicurus famously said that the greatest good was a pleasant life achieved through modest desires, good company, and freedom from irrational terror – especially the fear of gods and death."
+      ]
+    },
+    {
+      "heading": "What Did Epicurus Teach?",
+      "paragraphs": [
+        "Epicurus argued that happiness comes from managing desires. He distinguished between natural and necessary desires (like food and shelter), natural but unnecessary desires (like fancy meals), and vain desires (like wealth or fame). By satisfying only the first kind and letting go of the others, a person can avoid pain and enjoy a steady sense of contentment. Think of a load‑shedding night: instead of panicking about the inconvenience, you light a candle, chat with neighbours, and accept the situation – that acceptance is the kind of calm Epicurus prized.",
+        "He also taught that the gods exist but are completely detached from human affairs. Since the deities are perfect and immortal, they have no need or desire to meddle in our messy lives. This removes the ancient fear that a god will punish you for a minor slip‑up. In everyday terms, it’s like realizing that the traffic police officer you see on a busy road isn’t out there to judge you personally; they’re simply doing a job, not plotting your downfall.",
+        "Finally, Epicurus placed friendship at the heart of a good life. He believed that close, honest relationships provide security, pleasure, and moral support. In a South African context, think of the camaraderie on a long taxi ride where strangers become companions, sharing jokes and stories – that sense of belonging is exactly what Epicurus said we should cultivate."
+      ]
+    },
+    {
+      "heading": "Epicurus’s Legacy Today",
+      "paragraphs": [
+        "During the late Roman Republic, Epicureanism became wildly popular, especially among educated elites who appreciated its practical approach to pleasure. Yet by the early Middle Ages the school had faded, and medieval writers mistakenly painted Epicurus as a patron of gluttony and debauchery. The misunderstanding persisted until the 17th century, when the French priest Pierre Gassendi revived a toned‑down version that fit better with Christian thought.",
+        "Modern thinkers still echo Epicurus’s ideas. The emphasis on reducing unnecessary wants underlies contemporary minimalism and many approaches to mental health, such as cognitive‑behavioral therapy, which helps people identify and let go of irrational fears. Even the scientific notion that the universe is made of atoms traces back to his atomist roots, long before modern physics confirmed it."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these statements best matches Epicurus’s view of the gods?",
+    "options": [
+      "The gods control human destiny.",
+      "The gods exist but do not interfere with humans.",
+      "The gods are myths and do not exist."
+    ],
+    "answer": 1,
+    "explain": "Epicurus believed the gods are real yet completely detached from human affairs, removing fear of divine punishment."
+  },
+  "bigNumber": {
+    "value": "341 BC",
+    "label": "The year Epicurus was born, shortly before Alexander the Great’s conquests began."
+  },
+  "mythFact": {
+    "myth": "Epicurus taught people to indulge in excess and hedonistic partying.",
+    "fact": "He actually promoted modest desires, self‑sufficiency, and the removal of unnecessary fears."
+  },
+  "didYouKnow": "Epicurus’s school, The Garden, was located exactly halfway between the Stoic Stoa and Plato’s Academy, symbolising his middle‑way approach to philosophy.",
+  "rememberIt": "Pleasant living comes from simple wants, good friends, and no fear of gods.",
+  "recall": [
+    {
+      "q": "Where did Epicurus establish his school?",
+      "a": "In a garden he owned in Athens."
+    },
+    {
+      "q": "What does Epicurus’s ‘swerve’ allow?",
+      "a": "It allows for human free will despite atomic determinism."
+    },
+    {
+      "q": "Which type of desire should we satisfy, according to Epicurus?",
+      "a": "Natural and necessary desires, like food and shelter."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Epikouros_BM_1843.jpg/1920px-Epikouros_BM_1843.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Epikouros BM 1843",
+    "credit": "Unknown artistUnknown artist",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Villa-of-the-Papyri-restored-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Villa-of-the-Papyri-restored-1",
+      "credit": "Ethel Ross Barker, Buried Herculaneum",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa-of-the-Papyri-restored-1.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Raffael_063.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Stanza della Segnatura im Vatikan für Papst Julius II., Wandfresko: Die Schule von Athen, Detail: Epikur",
+      "credit": "Raphael / Raphael",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raffael_063.jpg"
+    }
+  ],
+  "source": {
+    "title": "Epicurus",
+    "url": "https://en.wikipedia.org/wiki/Epicurus"
+  }
+}

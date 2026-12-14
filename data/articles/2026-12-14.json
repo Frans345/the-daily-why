@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-14",
+  "section": "general",
+  "slug": "what-your-credit-score-really-means",
+  "category": "Money and the economy",
+  "title": "What Your Credit Score Really Means",
+  "hook": "Ever wonder why a three‑digit number can decide whether you get a loan, a phone plan, or even a rental?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Number Behind the Number",
+      "paragraphs": [
+        "A credit score is simply a number that tries to capture how likely you are to pay back money you owe. Lenders look at the data in your credit report – the record of loans, credit cards, and bill payments – and feed it into a statistical model. The output is a score that usually sits somewhere between 300 and 900 in places like Canada, or 0 to 1,000 in Brazil.",
+        "Think of it like a school report card, but instead of grades in maths and science, the subjects are your payment history, the amount of debt you carry, and how long you’ve been borrowing. The higher the score, the more “trustworthy” you appear, and the easier it is to get credit at a lower interest rate. A low score signals risk, so lenders may charge higher rates or refuse credit altogether."
+      ]
+    },
+    {
+      "heading": "Who Looks at Your Score?",
+      "paragraphs": [
+        "Banks and credit‑card companies are the most obvious users, but they’re far from the only ones. Mobile phone providers check scores before handing out a handset on finance, landlords may request it to gauge whether you’ll pay rent on time, and insurance firms use it to set premiums.",
+        "Even newer digital lenders rely on alternative data – things like utility bill payments or rent history – to calculate a score when traditional credit files are thin. In South Africa, a load‑shedding schedule might not affect your score, but a missed electricity bill certainly will."
+      ]
+    },
+    {
+      "heading": "How Scores Are Built",
+      "paragraphs": [
+        "The backbone of any score is a credit report, which is compiled by credit bureaus. In Australia, the biggest bureau is Equifax (formerly Veda), while Canada relies on Equifax and TransUnion. These agencies collect information from banks, retailers, and other creditors, then store it in a file that follows you for years.",
+        "Statistical models – often logistic regression, but sometimes more complex methods like random forests – weigh each piece of data. Paying on time adds points, high balances subtract, and recent applications for new credit can cause a temporary dip. The exact formula is a trade secret, but the general pattern is the same worldwide."
+      ]
+    },
+    {
+      "heading": "A Global Patchwork",
+      "paragraphs": [
+        "Credit scoring looks different across borders. In Austria, the system operates more like a blacklist: if you miss a payment, you end up on a list that can block contracts. Brazil only recently moved from pure blacklists to a full‑score system ranging from 0 to 1,000, mirroring the United States. China, meanwhile, has private scores such as Sesame Credit that factor in social behaviour as well as financial data.",
+        "These variations matter if you travel or work abroad. A solid score in South Africa may not translate directly to a loan in Denmark, where scores are split between personal default risk and business bankruptcy risk, and are heavily regulated."
+      ]
+    },
+    {
+      "heading": "Improving the Score You See",
+      "paragraphs": [
+        "The good news is that scores are not set in stone. Paying bills on time, reducing outstanding balances, and avoiding too many new credit applications are the three biggest levers. In Canada you can request a free printed copy of your report as often as you like, and each “soft inquiry” – like checking your own score on Borrowell – does not hurt the number.",
+        "If you find an error, you have the right to dispute it. In Austria, the data‑protection law even lets you opt‑out of having your data used for scoring, though that may limit your access to credit. Across the board, the key is consistency: a steady record of good behaviour builds a higher score over time, just like regular exercise improves your stamina."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these groups does NOT typically use credit scores?",
+    "options": [
+      "Landlords",
+      "Taxi drivers",
+      "Insurance companies"
+    ],
+    "answer": 1,
+    "explain": "Taxi drivers usually don’t need a credit score; landlords and insurers often do."
+  },
+  "bigNumber": {
+    "value": "0–1,000",
+    "label": "Brazilian credit scores cover this full range, showing the chance of paying on time."
+  },
+  "mythFact": {
+    "myth": "Only banks look at your credit score.",
+    "fact": "Phone companies, landlords, insurers and many online lenders also rely on scores."
+  },
+  "didYouKnow": "In Australia, Equifax became the largest credit agency after acquiring Veda in 2016, consolidating most credit data under one roof.",
+  "rememberIt": "Your credit score is a three‑digit snapshot of how reliably you pay back money.",
+  "recall": [
+    {
+      "q": "What main document feeds the credit‑score model?",
+      "a": "Your credit report."
+    },
+    {
+      "q": "Name one non‑bank that checks credit scores.",
+      "a": "A landlord."
+    },
+    {
+      "q": "Can you request a free printed credit report in Canada multiple times a year?",
+      "a": "Yes, as long as you ask in writing."
+    }
+  ],
+  "image": null,
+  "gallery": [],
+  "source": {
+    "title": "Credit score",
+    "url": "https://en.wikipedia.org/wiki/Credit_score"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-14",
+  "section": "sport",
+  "slug": "the-legend-of-mavericks-where-waves-meet-courage",
+  "category": "Olympics and more",
+  "title": "The Legend of Mavericks: Where Waves Meet Courage",
+  "hook": "Imagine a wall of water taller than a three‑storey house crashing just off a quiet California beach – that’s Mavericks, the surf spot that turned a handful of daredevils into legends.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "How a Dog Gave a Break Its Name",
+      "paragraphs": [
+        "In early March 1967 three surfers – Alex Matienzo, Jim Thompson and Dick Notmeyer – paddled out near Pillar Point, a modest fishing harbor north of Half Moon Bay. Their only companion was Matienzo’s white‑haired German Shepherd, Maverick, who loved to swim alongside his owner. When the trio decided the swell was too risky for the dog, they tied him up on shore, only to watch Maverick splash back out and join them in the water.",
+        "The surfers managed a few short rides on modest peaks about 400 m from shore, but the massive, roiling walls farther out were clearly beyond their skill. Still, the dog’s enthusiasm stuck with them, and they christened the spot “Mavericks” after the fearless pooch. The name endured, becoming synonymous with the world’s most intimidating wave."
+      ]
+    },
+    {
+      "heading": "The Science Behind the Monster Wave",
+      "paragraphs": [
+        "Mavericks isn’t just big because the Pacific throws a lot of energy at the coast; the sea floor shapes every swell. NOAA maps from 2007 show a long, sloping underwater ramp that slows the wave as it climbs, while deeper troughs on either side let the water rush through at full speed. This creates a V‑shaped front that funnels the energy into a narrow, towering crest.",
+        "Think of it like a kitchen sink funnel: water from the whole basin is forced through a small opening, increasing pressure and speed. At Mavericks the ramp concentrates the power of a winter storm into a single, ferocious wall that can break in a matter of seconds. That concentration is why waves regularly top out at over 60 ft (18 m) and why surfers describe the moment the wave breaks as “a blast of hell and spitfire.”"
+      ]
+    },
+    {
+      "heading": "Jeff Clark’s Solo Ride and the Birth of a Myth",
+      "paragraphs": [
+        "For years locals believed the waters off Half Moon Bay were too dangerous to surf, especially in winter. Jeff Clark, a teenage surfer who grew up watching the distant swell from his high school, imagined riding a wave the size of those found in Hawaii. In 1975, at age 17, he paddled out alone on a day when the wave peaked at 20–24 ft (6–7.5 m). He caught several left‑handers and became the first documented surfer to tackle Mavericks head‑on.",
+        "Clark’s solo feat sparked curiosity, but most big‑wave riders dismissed the spot as a myth. It wasn’t until a 1990 photo by Steve Tadin appeared in Surfer magazine that the world finally saw what the “Red Triangle” could produce. The image ignited a flood of interest, leading filmmakers, photographers, and eventually the world’s best big‑wave surfers to brave the break."
+      ]
+    },
+    {
+      "heading": "Tragedy, Safety, and the Leash Debate",
+      "paragraphs": [
+        "Mavericks’ reputation for danger was cemented on December 23 1994, when Hawaiian legend Mark Foo wiped out on an 18‑ft (5.5‑m) wave and later drowned. The only visible injury was a small cut on his forehead, yet many believe the force of the wave knocked the wind out of him and his leash tangled around a rock, pulling him under. Foo’s death sparked a heated debate over surfboard leashes: are they a lifesaver or a lethal tether?",
+        "Opponents argued that a leash can trap a rider against the board or snag on underwater obstacles, while proponents highlighted that a leash keeps the board afloat and provides a visual guide to the surface. The controversy led to the development of quick‑release velcro leashes, now standard equipment for extreme‑wave surfing. The incident also prompted the formation of the Mavericks Water Patrol, a volunteer group that monitors conditions and assists in rescues."
+      ]
+    },
+    {
+      "heading": "From Titans to Records – Mavericks Today",
+      "paragraphs": [
+        "From 1999 to 2016, the invitation‑only Titans of Mavericks contest invited the world’s elite to test themselves on the break, but only when the sea cooperated. The event grew in stature, eventually opening to women in 2018 after a long fight for equality – Sarah Gerhardt had already broken the gender barrier in 1999 by becoming the first woman to surf the spot.",
+        "Mavericks continues to push the limits of what’s possible on a wave. In 2001, Brazilian surfer Carlos Burle rode a 68‑ft (20.7‑m) wall, winning the Billabong XXL Big Wave Award. More recently, on 23 December 2024, Alessandro “Alo” Slebir rode an estimated 108‑ft (32.9‑m) wave, a height that would shatter the previous world record by over 20 ft. These feats keep Mavericks in the global spotlight, reminding us that nature’s power, combined with human bravery, creates stories that last for generations."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What unusual underwater feature makes Mavericks’ waves so massive?",
+    "options": [
+      "A deep canyon that funnels water directly to shore",
+      "A long, sloping ramp that slows part of the wave while neighboring troughs stay fast",
+      "A series of coral reefs that reflect wave energy upward"
+    ],
+    "answer": 1,
+    "explain": "The ramp slows the wave’s center, while the troughs on either side keep full speed, concentrating energy into a tall wall."
+  },
+  "bigNumber": {
+    "value": "108 ft",
+    "label": "A wave ridden by Alessandro Slebir in 2024, over 20 ft taller than the previous world record"
+  },
+  "mythFact": {
+    "myth": "Big waves only happen in Hawaii or Australia.",
+    "fact": "Mavericks proves that California’s winter storms can generate walls over 60 ft tall."
+  },
+  "didYouKnow": "The Mavericks Water Patrol, started after Mark Foo’s death, is run entirely by volunteers who use drones and jet skis to spot surfers in trouble.",
+  "rememberIt": "Mavericks turns a hidden underwater ramp into a world‑class giant wave.",
+  "recall": [
+    {
+      "q": "Why is the wave at Mavericks called a 'wall of water'?",
+      "a": "Because the underwater ramp concentrates the energy of a winter swell into a narrow, towering crest."
+    },
+    {
+      "q": "What safety gear became standard after the Mark Foo tragedy?",
+      "a": "Quick‑release velcro surfboard leashes."
+    },
+    {
+      "q": "Who was the first documented surfer to ride Mavericks?",
+      "a": "Jeff Clark, at age 17 in 1975."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mavericks_wave_breaks.jpg/1920px-Mavericks_wave_breaks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Mavericks wave breaks",
+    "credit": "Brocken Inaglory Original uploader was Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mavericks_wave_breaks.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Usa_edcp_relief_location_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Usa edcp relief location map",
+      "credit": "Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Usa_edcp_relief_location_map.png"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Relief_map_of_California.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Relief map of California",
+      "credit": "Nzeemin",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Relief_map_of_California.png"
+    }
+  ],
+  "source": {
+    "title": "Mavericks Beach",
+    "url": "https://en.wikipedia.org/wiki/Mavericks_Beach"
+  }
+}
