@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "section": "general",
+  "slug": "why-the-symbol-became-your-digital-postcode",
+  "category": "How things work",
+  "title": "Why the @ Symbol Became Your Digital Postcode",
+  "hook": "When you type bob@b.org, you’re not just adding a quirky character – you’re opening a tiny postal network that works even when you’re offline.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Mainframes to Your Phone",
+      "paragraphs": [
+        "The first electronic messages were simple notes between users of the same computer, like a sticky on a shared desk in the 1960s. When MIT’s CTSS project let people leave messages for each other in 1965, it was still a local affair – you had to be logged into the same system. The breakthrough came in 1971 on ARPANET, when the now‑familiar address format with the ‘@’ sign was introduced, separating the user name from the host machine.",
+        "That tiny ‘@’ turned the idea of a mailbox into a global address. It meant you could send a note to someone on a completely different computer, and the network would know where to route it. Over the next decade, big companies like IBM, CompuServe and Xerox built their own in‑house mail systems, but the ARPANET model was the seed that grew into today’s Internet email."
+      ]
+    },
+    {
+      "heading": "How Email Travels – The Store‑and‑Forward Highway",
+      "paragraphs": [
+        "Think of email like a parcel that never needs the sender and receiver to be home at the same time. Your mail program (the Mail User Agent) hands the message to a local submission server, which checks the address and asks the Domain Name System (DNS) where the destination’s mail exchange (MX) server lives. DNS is like a phone book for the Internet, turning b.org into mx.b.org.",
+        "From there, the message hops from server to server – each one a post office on the way – using the Simple Mail Transfer Protocol (SMTP). Servers store the message until the next hop is ready, so the whole journey can happen even if some servers are temporarily offline. Finally, the destination’s Mail Delivery Agent drops the mail into the recipient’s mailbox, where a POP3 or IMAP client fetches it."
+      ]
+    },
+    {
+      "heading": "From Text‑Only to Multimedia",
+      "paragraphs": [
+        "Early email was pure ASCII text, just letters and numbers. In the early 1990s, the MIME standard let messages carry other character sets, pictures, and even videos. That’s why you can now send a photo of a braai or a PDF of a school assignment without leaving your inbox. Internationalized email addresses using UTF‑8 are now standardized, although many providers still stick to plain ASCII for simplicity.",
+        "The shift from plain text to rich media mirrors how we moved from handwritten letters to colour postcards. The underlying transport – SMTP, POP3, IMAP – stayed the same, but the envelope got bigger and more colourful."
+      ]
+    },
+    {
+      "heading": "A Guess Before You Read On",
+      "paragraphs": [
+        "Before we finish, try to guess which year the first ARPANET email was sent. It’s a milestone that set the stage for the whole system we use today."
+      ]
+    },
+    {
+      "heading": "Why ‘Snail Mail’ Exists",
+      "paragraphs": [
+        "Email became so common that the old postal service needed a new nickname – ‘snail mail’. The term is a retronym, created after the digital version took over. It reminds us that even though a physical letter takes days, an email can travel around the world in seconds, all thanks to that humble ‘@’ sign.",
+        "In South Africa, you might still get a physical invitation to a wedding, but the RSVP will likely arrive in your inbox, read on a train during load‑shedding, and replied to with a quick tap."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "In which year was the very first email sent over ARPANET?",
+    "options": [
+      "1971",
+      "1975",
+      "1983"
+    ],
+    "answer": 0,
+    "explain": "The first ARPANET email was sent in 1971, introducing the address format with the @ symbol."
+  },
+  "bigNumber": {
+    "value": "1971",
+    "label": "The year the first network email was sent, kicking off the digital mailbox era."
+  },
+  "mythFact": {
+    "myth": "Email was invented in the 1990s with the rise of the World Wide Web.",
+    "fact": "Email dates back to the early 1970s, with the first ARPANET message sent in 1971."
+  },
+  "didYouKnow": "The term ‘email’ has been in official use since 1975, and the hyphenated ‘e‑mail’ only became common in the late 1970s.",
+  "rememberIt": "Email stores your message, hops between servers, and delivers it even when you’re offline.",
+  "recall": [
+    {
+      "q": "What does the ‘@’ symbol separate in an email address?",
+      "a": "It separates the user name from the domain name."
+    },
+    {
+      "q": "Which protocol is used by mail servers to forward messages?",
+      "a": "SMTP (Simple Mail Transfer Protocol)."
+    },
+    {
+      "q": "What service lets you retrieve email from a server to your device?",
+      "a": "POP3 or IMAP."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Evolution_36_mail.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Evolution 36 mail",
+    "credit": "AlexanderVanLoon",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mozilla_Thunderbird_3.1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Mozilla Thunderbird 3.1",
+      "credit": "Mozilla Foundation",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozilla_Thunderbird_3.1.png"
+    }
+  ],
+  "source": {
+    "title": "Email",
+    "url": "https://en.wikipedia.org/wiki/Email"
+  }
+}

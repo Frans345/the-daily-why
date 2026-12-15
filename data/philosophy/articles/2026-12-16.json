@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "section": "philosophy",
+  "slug": "maimonides-the-medieval-doctor-rabbi",
+  "category": "Medieval",
+  "title": "Maimonides: The Medieval Doctor‑Rabbi",
+  "hook": "Imagine a man who could write a legal code, cure patients, and debate Aristotle—all while fleeing exile across deserts and seas.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "A Wandering Scholar",
+      "paragraphs": [
+        "Moses ben Maimon, better known as Maimonides or Rambam, was born on the eve of Passover in either 1135 or 1138 in Córdoba, a thriving city under Muslim rule in what is now Spain. His father, a respected rabbinic judge, taught him the Torah from an early age, but the young Moses also devoured the scientific and philosophical works that were being translated from Greek into Arabic. This blend of religious study and secular learning would become the hallmark of his career.",
+        "When the Almohad dynasty seized Córdoba in 1148, they revoked the protected status (dhimmi) that non‑Muslims enjoyed. Maimonides’ family, like many other Jews, chose exile over forced conversion. Over the next two decades they trekked from Córdoba to Fez, then to Acre, Jerusalem, Alexandria, and finally settled in Fustat (the old part of Cairo) around 1168. Each move exposed him to new cultures, languages, and intellectual circles, shaping a mind that could speak fluently in the languages of Torah, medicine, and Aristotelian philosophy."
+      ]
+    },
+    {
+      "heading": "From Physician to Community Leader",
+      "paragraphs": [
+        "In Egypt, Maimonides earned a reputation as a brilliant physician. He was even appointed personal doctor to Saladin, the famed Ayyubid sultan who fought the Crusaders. Imagine a modern South African doctor being called to treat the president during a load‑shedding crisis—Maimonides was that kind of trusted healer, bridging religious and political worlds.",
+        "His medical fame opened doors to communal leadership. Around 1171 he was elected nagid, the head of the Egyptian Jewish community. In that role he organized the ransom of Jews captured by Crusaders at Bilbeis, writing letters that urged distant communities to pool money for their release. This episode shows his practical concern for his people, not just abstract scholarship."
+      ]
+    },
+    {
+      "heading": "The Mishneh Torah and the Thirteen Principles",
+      "paragraphs": [
+        "Maimonides’ most enduring legacy is his legal code, the Mishneh Torah, a fourteen‑volume systematic summary of Jewish law (halakha). Before his work, scholars had to sift through centuries of Talmudic commentary to find rulings. Think of it like a modern smartphone’s “settings” menu that gathers all the options in one place, making it easier for anyone to navigate the system. The Mishneh Torah became a cornerstone for later rabbis and is still studied in yeshivas worldwide.",
+        "Equally famous are his Thirteen Principles of Faith, a concise statement of what he considered the essential beliefs of Judaism. These principles include the unity of God, the prophecy of Moses, and the eventual resurrection of the dead. While not universally accepted by every Jewish denomination, they have shaped liturgy, education, and even the way many Jews articulate their identity."
+      ]
+    },
+    {
+      "heading": "A Polymath in the Islamic Golden Age",
+      "paragraphs": [
+        "Beyond Jewish law, Maimonides contributed to astronomy, mathematics, and medicine, writing commentaries that were read by Muslim scholars for centuries. He drew heavily on Aristotle, al‑Farabi, Ibn Sina, and his contemporary Ibn Rushd (Averroes), showing how ideas crossed cultural borders. In the same way a braai brings together different cuts of meat to create a richer flavor, Maimonides blended diverse intellectual traditions into a single, robust body of work.",
+        "His influence stretched far beyond his own community. Medieval European scholars, especially in Spain and Italy, later translated his medical texts into Latin, where they became standard references in universities. Even today, his medical writings are cited in discussions of medieval science, illustrating how a 12th‑century thinker can still inform modern scholarship."
+      ]
+    },
+    {
+      "heading": "Why Maimonides Still Matters",
+      "paragraphs": [
+        "Maimonides’ life story is a reminder that intellectual curiosity can thrive even amid displacement and persecution. His ability to synthesize religious tradition with rational inquiry offers a model for anyone trying to balance faith and modernity. In South Africa, where many juggle multiple identities—Zulu, Afrikaans, Christian, Muslim—Maimonides shows that embracing all parts of oneself can produce something greater than the sum of its parts.",
+        "Today, his works continue to be printed, taught, and debated. Whether you are a rabbi drafting a legal decision, a medical student studying medieval anatomy, or a philosophy enthusiast pondering the nature of God, you will likely encounter Maimonides’ name. His legacy proves that ideas, when clearly expressed, can travel across centuries and continents, just like a good story told around a campfire."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which famous medieval ruler appointed Maimonides as his personal physician?",
+    "options": [
+      "Saladin",
+      "Charlemagne",
+      "Frederick Barbarossa"
+    ],
+    "answer": 0,
+    "explain": "Maimonides served Saladin, the Ayyubid sultan who fought the Crusaders."
+  },
+  "bigNumber": {
+    "value": "14",
+    "label": "The Mishneh Torah contains fourteen volumes, each summarising a different area of Jewish law."
+  },
+  "mythFact": {
+    "myth": "Maimonides was only a religious scholar.",
+    "fact": "He was also a leading physician, astronomer, and philosopher in the Islamic world."
+  },
+  "didYouKnow": "Maimonides wrote a commentary on the Mishnah between 1166 and 1168 while living in Fez, before he ever set foot in Egypt.",
+  "rememberIt": "Maimonides blended faith, law, and science into a single, lasting legacy.",
+  "recall": [
+    {
+      "q": "What is the name of Maimonides' fourteen‑volume code of Jewish law?",
+      "a": "The Mishneh Torah."
+    },
+    {
+      "q": "Which dynasty forced Maimonides' family into exile from Spain?",
+      "a": "The Almohad dynasty."
+    },
+    {
+      "q": "How many principles of faith did Maimonides formulate?",
+      "a": "Thirteen."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/T-S_NS_163.57.jpg/1920px-T-S_NS_163.57.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "T-S NS 163.57",
+    "credit": "Maimonides",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-S_NS_163.57.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manuscript_page_by_Maimonides_Arabic_in_Hebrew_letters_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Manuscript page by Maimonides Arabic in Hebrew letters (cropped)",
+      "credit": "Cambridge University Library",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuscript_page_by_Maimonides_Arabic_in_Hebrew_letters_(cropped).jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Maimonides_bas-relief_in_the_U.S._House_of_Representatives_chamber_cropped.jpg/1920px-Maimonides_bas-relief_in_the_U.S._House_of_Representatives_chamber_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Maimonides bas-relief in the U.S. House of Representatives chamber cropped",
+      "credit": "Sculpture by Brenda Putnam; photo by the Architect of the Capitol",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maimonides_bas-relief_in_the_U.S._House_of_Representatives_chamber_cropped.jpg"
+    }
+  ],
+  "source": {
+    "title": "Maimonides",
+    "url": "https://en.wikipedia.org/wiki/Maimonides"
+  }
+}
