@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "section": "sport",
+  "slug": "why-a-rugby-try-is-more-than-just-a-touchdown",
+  "category": "Rugby",
+  "title": "Why a Rugby Try Is More Than Just a Touchdown",
+  "hook": "Ever watched a player dive and slap the ball on the ground, only to see the crowd erupt? That moment is a try, and it hides a lot of subtle rules that decide games.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Moment That Changes a Match",
+      "paragraphs": [
+        "Picture a tight semi‑final in the Rugby World Cup. The score is tied, the clock ticks down, and the attacking team launches a series of passes that slice through the defence. The ball lands in the in‑goal area, and the winger, already on the ground, stretches his arm and presses the ball onto the turf. The referee blows his whistle – a try is awarded and five points swing the lead.",
+        "That instant is the culmination of many tiny details: the ball must be in the opponent's in‑goal, the player must be in control, and the grounding must be clean. If the defender had touched the ball first, or if the player was out of bounds, the try would be denied and the match could head into extra time."
+      ]
+    },
+    {
+      "heading": "What Exactly Is ‘Grounding’?",
+      "paragraphs": [
+        "In both rugby union and league, grounding means the ball touches the ground while the attacker is either holding it or using a hand, arm or the front of the torso (from waist to neck). Think of it like placing a heavy bag on a kitchen table – you need to press it down, not just hover above it. In union, if the ball is already on the ground, you must apply downward pressure; if you’re holding it, a simple touch is enough.",
+        "A common surprise is that a player does not need to be holding the ball to score. If the ball is loose in the in‑goal, a defender’s hand can press it down and the try counts – provided the attacker had clear control before the ball hit the ground. This nuance often confuses newcomers who assume only the ball‑carrier can score."
+      ]
+    },
+    {
+      "heading": "Union vs. League: The Subtle Differences",
+      "paragraphs": [
+        "Union awards five points for a try, while league gives four. More importantly, union allows a player who is tackled short of the line to immediately place the ball on the line and score, whereas league would call a penalty for “double movement”. In league, the attacker must ground the ball simultaneously with a defender – a simultaneous touch that rarely happens in fast play.",
+        "Another difference lies in scrums. In union, if a scrum pushes the ball over the line, the ball can be grounded immediately for a try. In league, a try cannot be scored directly from a scrum that crosses the line; the ball must emerge first."
+      ]
+    },
+    {
+      "heading": "When Technology Steps In",
+      "paragraphs": [
+        "Modern matches often involve a Television Match Official (TMO). If the on‑field referee is unsure – perhaps the player’s foot was on the touchline or a forward pass preceded the try – they can ask the TMO for a review. The TMO can look back up to two phases of play and either confirm the try or overturn it. This safety net ensures that the crucial five (or four) points are awarded correctly.",
+        "In union, the referee must first state his on‑field decision before the TMO adds any extra information. In league, the video referee has a broader remit and can intervene on a wider range of issues, making the review process slightly quicker."
+      ]
+    },
+    {
+      "heading": "Why the Try Still Matters",
+      "paragraphs": [
+        "Beyond the points, a try can shift momentum, lift a crowd, and define a player’s legacy. The 1995 Rugby World Cup final saw South Africa’s Joel Stransky score a drop‑goal, but it was the earlier try by Mark Andrews that put the Springboks ahead and set the tone for the historic win.",
+        "Even in wheelchair rugby, a try is worth one point and there is no conversion attempt, showing how the core idea of grounding the ball transcends all forms of the game. The try remains the heart‑beat of rugby, a moment where skill, timing and law intertwine."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "How many points is a try worth in rugby union?",
+    "options": [
+      "3 points",
+      "5 points",
+      "7 points"
+    ],
+    "answer": 1,
+    "explain": "Union awards five points for a try, unlike league’s four."
+  },
+  "bigNumber": {
+    "value": "5 points",
+    "label": "The value of a try in rugby union, the biggest single scoring action in the game."
+  },
+  "mythFact": {
+    "myth": "A player must be holding the ball to score a try.",
+    "fact": "A player can ground a loose ball in the in‑goal area as long as they had control before it touched the ground."
+  },
+  "didYouKnow": "The term “try” comes from “try at goal”, because originally grounding the ball only gave a chance to kick at goal.",
+  "rememberIt": "A try is scored when the ball is grounded in the opponent’s in‑goal area under control.",
+  "recall": [
+    {
+      "q": "What part of the body can be used to ground the ball in union?",
+      "a": "A hand, arm or the front torso from waist to neck."
+    },
+    {
+      "q": "Can a player score a try if they are already out of bounds?",
+      "a": "No, the player and the ball must be inside the in‑goal area."
+    },
+    {
+      "q": "What does a TMO do?",
+      "a": "The TMO reviews video footage to confirm or overturn a try decision."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ST_vs_RM92_-_2012-11-01_-_Yoann_Huget-2.jpg/1920px-ST_vs_RM92_-_2012-11-01_-_Yoann_Huget-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "ST vs RM92 - 2012-11-01 - Yoann Huget-2",
+    "credit": "PierreSelim",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ST_vs_RM92_-_2012-11-01_-_Yoann_Huget-2.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Shaun_ainscough_try_for_wigan_vs_barrow_%2805-04-09%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Shaun ainscough try for wigan vs barrow (05-04-09)",
+      "credit": "andrew-rose",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaun_ainscough_try_for_wigan_vs_barrow_(05-04-09).JPG"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Scott_Daruda_Conversion.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Scott Daruda Conversion",
+      "credit": "Hamedog",
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott_Daruda_Conversion.JPG"
+    }
+  ],
+  "source": {
+    "title": "Try (rugby)",
+    "url": "https://en.wikipedia.org/wiki/Try_(rugby)"
+  }
+}

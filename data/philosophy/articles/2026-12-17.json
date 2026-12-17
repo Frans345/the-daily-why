@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "section": "philosophy",
+  "slug": "how-socrates-turned-questions-into-a-tool",
+  "category": "Ancient Greece",
+  "title": "How Socrates Turned Questions Into a Tool",
+  "hook": "Imagine a conversation that never ends in a simple yes or no, but keeps you digging deeper into what you really believe.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Socrates Was",
+      "paragraphs": [
+        "Socrates was an Athenian philosopher who lived in the second half of the 5th century BC, a time when Athens was at the height of its cultural power. He never wrote anything down; we know him mainly from the dialogues of his student Plato and the historian Diogenes Laërtius.",
+        "Unlike the professional teachers called sophists, who taught rhetoric for pay, Socrates claimed he was after something different: the truth about how we ought to live. He spent his days walking the streets of Athens, asking ordinary citizens – from craftsmen to politicians – to explain what they thought virtue meant."
+      ]
+    },
+    {
+      "heading": "A Turning Point: The Oracle and the Paradox",
+      "paragraphs": [
+        "The story that sparked Socrates’ famous method begins with his childhood friend Chaerephon visiting the Oracle of Delphi. The priestess declared that no one in Greece was wiser than Socrates. The claim sounded absurd to him, because he knew he knew very little.",
+        "Instead of accepting the praise, Socrates turned the oracle’s words into a puzzle. He started questioning people about what they claimed to know, hoping the answers would either confirm the oracle or expose a hidden ignorance. This paradox – “I am the wisest because I know that I know nothing” – became the engine of his questioning."
+      ]
+    },
+    {
+      "heading": "What the Socratic Method Looks Like",
+      "paragraphs": [
+        "The core of the method is called elenchus, a Greek word meaning ‘refutation’ or ‘testing.’ In practice, Socrates would let his partner state a belief, such as “Courage is endurance of the soul.” He would then ask a series of follow‑up questions that forced the partner to examine the implications of that belief.",
+        "If the partner agreed that “Courage is a fine thing” but also that “Ignorant endurance is not a fine thing,” Socrates could show that the original definition leads to a contradiction – therefore the claim that courage equals endurance of the soul must be false. The dialogue usually ends in aporia, a polite way of saying both sides are left puzzled but a little wiser."
+      ]
+    },
+    {
+      "heading": "Everyday Examples – From Braais to Load‑Shedding",
+      "paragraphs": [
+        "Think of a braai where friends argue about the perfect temperature for meat. One says, “The fire must be high to cook quickly.” A Socratic‑style question would be, “If the fire is too high, what happens to the meat’s flavor?” The answer may reveal that speed isn’t the only goal, leading the group to reconsider their original claim.",
+        "Or imagine a load‑shedding schedule. Someone might claim, “We should always turn off lights to save electricity.” By asking, “What happens if we turn off lights in a hospital?” the conversation uncovers exceptions and forces a more nuanced view. The point isn’t to win an argument but to expose hidden assumptions."
+      ]
+    },
+    {
+      "heading": "Why the Method Still Matters",
+      "paragraphs": [
+        "Modern classrooms, law schools, and even some Yeshiva programs use a version of the Socratic method to sharpen critical thinking. The goal is the same as Socrates’: to make students aware of the gaps in their own reasoning before they build new ideas.",
+        "Beyond education, the method reminds us that a life without examination is not worth living, a line Socrates famously defended. In today’s world of sound‑bites and quick judgments, asking disciplined questions can keep public debate from collapsing into shouting matches."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What prompted Socrates to start questioning his fellow Athenians?",
+    "options": [
+      "A personal ambition to become a politician",
+      "A prophecy from the Oracle of Delphi",
+      "A request from the Athenian council"
+    ],
+    "answer": 1,
+    "explain": "The oracle’s claim that no one was wiser than Socrates sparked his paradox and his method of questioning."
+  },
+  "bigNumber": {
+    "value": "5th century BC",
+    "label": "Socrates lived during the latter half of the 5th century BC, a period of Athenian golden age."
+  },
+  "mythFact": {
+    "myth": "Socrates invented the method himself.",
+    "fact": "Diogenes Laërtius notes that Protagoras may have invented the technique later called ‘Socratic.’"
+  },
+  "didYouKnow": "Plato’s early dialogues, such as Euthyphro and Ion, are the primary sources where Socrates’ elenctic style is recorded.",
+  "rememberIt": "Good questions expose hidden assumptions, not just prove a point.",
+  "recall": [
+    {
+      "q": "What is the Greek term for the Socratic questioning technique?",
+      "a": "Elenchus."
+    },
+    {
+      "q": "What does Socrates claim makes a person wiser than those who pretend to know everything?",
+      "a": "Awareness of one’s own ignorance."
+    },
+    {
+      "q": "What typical outcome does a Socratic dialogue aim for?",
+      "a": "A state of puzzlement (aporia) that reveals inconsistencies."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates%2C_1776-77_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Marcello Bacciarelli - Alcibiades Being Taught by Socrates, 1776-77 crop",
+    "credit": "Marcello Bacciarelli",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/UWASocrates_gobeirne_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "UWASocrates gobeirne cropped",
+      "credit": "Photograph by Greg O'Beirne. Cropped by User:Tomisti",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UWASocrates_gobeirne_cropped.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Socrates_Pio-Clementino_Inv314.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Socrates Pio-Clementino Inv314",
+      "credit": "Unknown artistUnknown artist",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates_Pio-Clementino_Inv314.jpg"
+    }
+  ],
+  "source": {
+    "title": "Socratic method",
+    "url": "https://en.wikipedia.org/wiki/Socratic_method"
+  }
+}
