@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-18",
+  "section": "general",
+  "slug": "why-einstein-s-compass-sparked-a-revolution",
+  "category": "People and society",
+  "title": "Why Einstein’s Compass Sparked a Revolution",
+  "hook": "A simple compass on a sick child’s bedside set a future physicist on a path that reshaped how we see the universe.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Curious Child in a Changing World",
+      "paragraphs": [
+        "When Albert was five, he was bedridden with a fever. His father, Hermann, slipped a compass into his hand, and the needle’s stubborn pull toward the north ignited a lifelong fascination with invisible forces. For a child who struggled to speak, that tiny magnet offered a concrete mystery: something unseen, yet undeniably real. This moment is why many of us still picture Einstein with a compass in his pocket, wondering what hidden laws govern our everyday lives."
+      ]
+    },
+    {
+      "heading": "From Munich to Zurich: The Road to the Patent Office",
+      "paragraphs": [
+        "Einstein’s school years were a mix of brilliance and rebellion. At the Luitpold Gymnasium he chafed against rote memorisation, preferring to tinker with maths on his own. By twelve he was teaching himself algebra and calculus, and at thirteen he had devised his own proof of the Pythagorean theorem—an achievement that would impress any seasoned teacher. After a family move to Italy, he finished his secondary schooling in Aarau, Switzerland, and at seventeen enrolled at the Zurich Polytechnic to train as a physics teacher. He graduated in 1900, took Swiss citizenship, and soon found a steady job at the Bern patent office, where he spent his days evaluating electrical inventions while his mind raced ahead of the technology of the time."
+      ]
+    },
+    {
+      "heading": "Miracle Year: Four Papers That Changed Everything",
+      "paragraphs": [
+        "In 1905, while still a patent clerk, Einstein submitted four papers that would later be called his annus mirabilis, or miracle year. One explained the photoelectric effect, showing that light can knock electrons off metal surfaces—a discovery that earned him the 1921 Nobel Prize in Physics. Another tackled the jittery dance of pollen grains, confirming the existence of atoms through Brownian motion. The third introduced the special theory of relativity, proposing that the speed of light is constant and that time and space are linked. The final paper married the two ideas, revealing the famous equation E = mc², which tells us that mass and energy are interchangeable. To picture its impact, think of a braai: the charcoal’s heat is a tiny glimpse of the massive energy locked inside ordinary matter, released when the bonds break."
+      ]
+    },
+    {
+      "heading": "From Relativity to Lasers: A Legacy of Unexpected Inventions",
+      "paragraphs": [
+        "Einstein’s work didn’t stop at equations on paper. In 1917 he published a paper on spontaneous and stimulated emission, concepts that later became the heart of lasers and masers—devices that power everything from barcode scanners to eye surgery. While most people associate his name with relativity, the laser’s steady beam traces its lineage back to that quiet 1917 article. Later, together with Indian physicist Satyendra Nath Bose, Einstein helped formulate Bose‑Einstein statistics, a quantum rule that governs particles that like to crowd together, leading to the creation of exotic states of matter like super‑cold gases that behave as a single quantum entity."
+      ]
+    },
+    {
+      "heading": "The Human Side of a Genius",
+      "paragraphs": [
+        "Einstein’s life was as dynamic as his theories. He renounced his German citizenship at seventeen to avoid military service, later reclaimed it when he moved to Berlin, and finally fled to the United States in 1933 as the Nazis rose to power. In America he became a citizen in 1940 and used his fame to warn President Roosevelt about the potential of a German atomic bomb, prompting the start of the Manhattan Project. Yet he remained a humble, often dishevelled figure who famously said, “God does not play dice,” expressing his discomfort with the randomness introduced by quantum mechanics. In his later years he chased a unified field theory, hoping to stitch together gravity and electromagnetism, but never succeeded, showing that even the greatest minds can spend a lifetime chasing a dream that stays just out of reach."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which everyday device can trace its scientific roots directly to a paper Einstein wrote in 1917?",
+    "options": [
+      "Microwave oven",
+      "Laser pointer",
+      "Digital camera"
+    ],
+    "answer": 1,
+    "explain": "Einstein’s 1917 paper on stimulated emission laid the groundwork for lasers, which are now used in pointers, surgery, and many other tools."
+  },
+  "bigNumber": {
+    "value": "E = mc²",
+    "label": "Shows that a kilogram of mass contains about 9 × 10¹⁶ joules of energy, enough to power a city for months."
+  },
+  "mythFact": {
+    "myth": "Einstein failed school and was a poor student.",
+    "fact": "He excelled in mathematics, teaching himself algebra and calculus by age twelve, though he disliked rote learning."
+  },
+  "didYouKnow": "Einstein’s name lives on in the periodic table as element 99, einsteinium, discovered in the debris of the first hydrogen bomb test.",
+  "rememberIt": "A compass on a sick child’s bedside sparked ideas that turned mass into energy and light into lasers.",
+  "recall": [
+    {
+      "q": "What equation did Einstein derive that links mass and energy?",
+      "a": "E = mc²."
+    },
+    {
+      "q": "Which year is known as Einstein’s ‘miracle year’?",
+      "a": "1905."
+    },
+    {
+      "q": "What was Einstein’s stance on quantum randomness?",
+      "a": "He objected, saying ‘God does not play dice.’"
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/1920px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Albert Einstein Head cleaned",
+    "credit": "Oren Jack Turner",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NYT_May_4%2C_1935.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "NYT May 4, 1935",
+      "credit": "New York Times",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYT_May_4,_1935.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/MillikanLemaitreEinstein.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "MillikanLemaitreEinstein",
+      "credit": "unknown photographer, probably a Caltech employee",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MillikanLemaitreEinstein.jpg"
+    }
+  ],
+  "source": {
+    "title": "Albert Einstein",
+    "url": "https://en.wikipedia.org/wiki/Albert_Einstein"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-18",
+  "section": "sport",
+  "slug": "why-the-1976-women-s-rowing-debut-still-matters",
+  "category": "Olympics and more",
+  "title": "Why the 1976 Women’s Rowing Debut Still Matters",
+  "hook": "When women first pulled their oars onto the Olympic water in 1976, the ripple effect reached far beyond a single race.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Setting the Scene",
+      "paragraphs": [
+        "The 1976 Montreal Games were already buzzing with new events, but the rowing lanes held a quiet anticipation. For the first time, eight women’s boats would line up on the 2‑kilometre course, the same calm stretch that had tested men since 1900. Spectators, many of them regulars of the Henley Royal Regatta and the Head of the Charles, knew they were witnessing a historic moment, even if the headlines focused on sprinting and gymnastics.",
+        "The crews had trained in a sport that, until the late 19th century, was the domain of professional watermen on the Thames. By the 1970s, rowing clubs across six continents – from South Africa’s Victoria Lake clubs to Australia’s rowing academies – were already nurturing female talent, but the Olympic stage had remained out of reach. The day the women’s eights took to the water, the world finally saw the sport’s full spectrum."
+      ]
+    },
+    {
+      "heading": "The Decisive Race",
+      "paragraphs": [
+        "The final was a classic showdown between East Germany and the Soviet Union, both powerhouses in the sport. In the last 500 metres, the East German boat surged ahead by a fraction of a second, crossing the finish line in 3:00.19. That split time, barely a heartbeat faster than the Soviet crew, decided the gold medal and cemented the race as one of the tightest finishes in Olympic rowing history.",
+        "What made this moment unforgettable was the way the win hinged on perfect timing – much like timing the perfect braai turn to avoid a flare‑up. The coxswain’s call, the rowers’ synchronized power, and the razor‑thin margin reminded everyone that in rowing, every stroke counts."
+      ]
+    },
+    {
+      "heading": "Why It Still Matters",
+      "paragraphs": [
+        "The 1976 debut opened the floodgates for women’s rowing worldwide. Within a decade, the number of female athletes competing at the World Rowing Championships rose dramatically, and today fourteen boat classes, both sculling and sweeping, feature women at the Olympics.",
+        "Beyond the medals, the inclusion sparked cultural change. University clubs that once barred women now fielded mixed crews, and national federations invested in youth programs that taught girls to handle both sculls (two oars per rower) and sweeps (one oar per rower). The legacy is visible every time a South African school team lines up for the Head of the River, with girls matching the power of their male counterparts."
+      ]
+    },
+    {
+      "heading": "A Simple Way to Understand Sculling vs. Sweeping",
+      "paragraphs": [
+        "Imagine you’re loading groceries into a shopping trolley. In sculling, each person holds a bag in each hand – two loads to balance. In sweeping, each person carries a single heavy sack with both hands, relying on teammates to keep the trolley steady. Both ways move the trolley forward, but the technique and teamwork differ.",
+        "The distinction dates back to the sport’s early days on the Thames, where professional watermen used single‑oar sweeps to ferry passengers quickly, while amateurs at schools experimented with two‑oar sculls for better control. The split survived into modern competition, giving rowers the choice of style depending on boat class."
+      ]
+    },
+    {
+      "heading": "From River Taxis to Olympic Glory",
+      "paragraphs": [
+        "Rowing’s roots are humble: 17th‑century watermen who earned a living ferrying passengers on the River Thames, their oars locked into rowlocks like today’s blades. The oldest surviving race, Doggett’s Coat and Badge, still runs each year from London Bridge to Chelsea, a tradition that began in 1715.",
+        "That same spirit of competition travelled across oceans, inspiring clubs such as Germany’s Der Hamburger und Germania Ruder Club (founded 1836) and South Africa’s rowing societies along the Vaal. The sport’s evolution from river taxis to Olympic lanes shows how a simple act of pulling a boat can become a global showcase of endurance and precision."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which year did women first compete in Olympic rowing?",
+    "options": [
+      "1972",
+      "1976",
+      "1980"
+    ],
+    "answer": 1,
+    "explain": "Women’s rowing was added to the Olympic programme at the Montreal Games in 1976."
+  },
+  "bigNumber": {
+    "value": "3:00.19",
+    "label": "Winning time of the women's eight final in 1976, a razor‑thin margin for gold."
+  },
+  "mythFact": {
+    "myth": "Rowing has always been an Olympic sport since the first modern Games.",
+    "fact": "Rowing was scheduled for 1896 but cancelled due to bad weather; it first raced in 1900."
+  },
+  "didYouKnow": "The oldest public rowing club, Leander Club, was founded in 1818 and still produces Olympic athletes today.",
+  "rememberIt": "The 1976 women’s debut turned rowing from a men’s pastime into a truly inclusive sport.",
+  "recall": [
+    {
+      "q": "What are the two main rowing disciplines?",
+      "a": "Sculling, where each rower uses two oars, and sweeping, where each uses one."
+    },
+    {
+      "q": "How long is the standard Olympic rowing course?",
+      "a": "Two kilometres."
+    },
+    {
+      "q": "Which historic race has been run every year since 1715?",
+      "a": "Doggett's Coat and Badge."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Harvard_Rowing_Crew_at_Henley_2004_-2.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Harvard Rowing Crew at Henley 2004 -2",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Rowing_at_the_2012_Summer_Olympics_9240_Mens_lightweight_coxless_four_-_Heat_2_-_GBR_CZE.jpg/1920px-Rowing_at_the_2012_Summer_Olympics_9240_Mens_lightweight_coxless_four_-_Heat_2_-_GBR_CZE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Rowing at the 2012 Summer Olympics 9240 Mens lightweight coxless four - Heat 2 - GBR CZE",
+      "credit": "Steve Elliott from UK",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowing_at_the_2012_Summer_Olympics_9240_Mens_lightweight_coxless_four_-_Heat_2_-_GBR_CZE.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Plaque_with_Naval_Games_in_Honor_of_Anchises_LACMA_51.13.2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Plaque with Naval Games in Honor of Anchises",
+      "credit": "The Master of the Aeneid (France, Limoges, active circa 1530–1540)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_with_Naval_Games_in_Honor_of_Anchises_LACMA_51.13.2.jpg"
+    }
+  ],
+  "source": {
+    "title": "Rowing (sport)",
+    "url": "https://en.wikipedia.org/wiki/Rowing_(sport)"
+  }
+}
