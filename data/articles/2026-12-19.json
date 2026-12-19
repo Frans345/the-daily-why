@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-19",
+  "section": "general",
+  "slug": "the-story-behind-the-symbol",
+  "category": "Language and words",
+  "title": "The Story Behind the @ Symbol",
+  "hook": "You see the @ every day – in emails, on Instagram, even on your grocery receipt – but its journey started long before the internet.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Weights to Typewriters",
+      "paragraphs": [
+        "The first known @‑like mark appears in a 1345 Bulgarian manuscript, where the initial of the word амин (amen) looks just like the modern sign. It wasn’t a typo; scribes used it as a shorthand for a unit of weight called an \"arroba\", roughly 25 pounds. In medieval Spain and Portugal the @ stood for this \"arroba\", a term that itself came from the Arabic \"ar‑rubʿ\" meaning \"the quarter\" – a quarter of a larger weight measure.",
+        "Merchants loved the symbol because it saved space on cramped ledgers. A 1448 Spanish registry, the Taula de Ariza, used a squiggle that looks like @ to note a wheat shipment. By the 16th century, a Florentine trader named Francesco Lapi wrote an @ in a document dated May 4, 1536, to indicate the price of an \"@ of wine\" in Peru. These early uses show that @ was a practical accounting shortcut long before any computer existed."
+      ]
+    },
+    {
+      "heading": "Guess the First Digital Home",
+      "paragraphs": [
+        "When did the @ first appear on a keyboard? It wasn’t on the earliest typewriters, but an 1889 model did include it, and the hugely popular Underwood No. 5, launched in 1900, made the symbol a regular key. This meant accountants and clerks could type the sign without resorting to a separate punch‑card or handwritten mark."
+      ]
+    },
+    {
+      "heading": "The Email Revolution",
+      "paragraphs": [
+        "Fast forward to 1971: Ray Tomlinson, working at BBN Technologies, needed a way to separate a user name from the host computer in the new ARPANET messaging system. He borrowed the @ from his accounting background, thinking of it as \"user at host\". The first email ever sent – a test message between two machines on the same desk – used jdoe@planet‑computer, and the convention stuck.",
+        "Soon after, the @ became the backbone of the internet’s addressing system. Every time you type jdoe@example.com, you’re echoing a decision made half a century ago. To protect those addresses from spam bots, many websites now hide the @ in a technique called \"address munging\", replacing it with words like \"at\" or a tiny image."
+      ]
+    },
+    {
+      "heading": "Social Media and Everyday Talk",
+      "paragraphs": [
+        "Today, the @ is the universal cue for a \"mention\". On Twitter, Instagram, or X, typing @ followed by a username notifies that person and creates a clickable link. In forums, a reply often begins with @Jane to show who is being addressed. Even in email, starting a line with @Keirsten signals that the following sentence is for Keirsten’s eyes.",
+        "The symbol also shows status. In Internet Relay Chat (IRC), an @ before a nickname means the user is a channel operator. In programming, @ has many unrelated meanings – from C#’s verbatim strings to CSS’s @media queries – proving that the sign is a true chameleon of modern tech."
+      ]
+    },
+    {
+      "heading": "Design Icon and Legal Quirks",
+      "paragraphs": [
+        "The @ is not just functional; it’s also celebrated as design. In 2010 the Museum of Modern Art added the symbol to its permanent collection, and a 2025 MoMA exhibition placed it alongside the I ♥ NY logo and the original Mac GUI icons, highlighting its status as a visual icon of the digital age.",
+        "Legal systems have even taken notice. Germany registered @ as a trademark in 2012, only to have the registration cancelled in 2017 after a court battle. The case shows how a simple punctuation mark can become a contested piece of intellectual property."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which early device first gave the @ sign a dedicated key on its keyboard?",
+    "options": [
+      "The 1889 Remington typewriter",
+      "The Underwood No. 5",
+      "The first IBM electric typewriter"
+    ],
+    "answer": 1,
+    "explain": "The Underwood No. 5, launched in 1900, was the first widely sold machine to include a dedicated @ key."
+  },
+  "bigNumber": {
+    "value": "25 lb",
+    "label": "The weight of an \"arroba\", the original unit the @ symbol represented in medieval Spain."
+  },
+  "mythFact": {
+    "myth": "The @ was invented for email.",
+    "fact": "The sign existed for centuries as a commercial abbreviation before being adopted for email in the 1970s."
+  },
+  "didYouKnow": "In 2012 Germany tried to trademark the @ symbol, but the trademark was revoked by a federal court in 2017.",
+  "rememberIt": "The @ began as a weight abbreviation and now points to people online.",
+  "recall": [
+    {
+      "q": "What medieval unit of weight did the @ originally represent?",
+      "a": "It stood for the arroba, about 25 pounds."
+    },
+    {
+      "q": "Who introduced the @ into email addresses?",
+      "a": "Ray Tomlinson in 1971."
+    },
+    {
+      "q": "Which museum added the @ to its design collection in 2010?",
+      "a": "The Museum of Modern Art (MoMA)."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Madrid_-_Acampada_Sol_-_110521_192211.jpg/1920px-Madrid_-_Acampada_Sol_-_110521_192211.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Madrid - Acampada Sol - 110521 192211",
+    "credit": "Barcex",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Acampada_Sol_-_110521_192211.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Basic_interpreter_on_the_DVK_computer.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Basic interpreter on the DVK computer",
+      "credit": "Sergei Frolov, Soviet Computers Museum, http://www.leningrad.su/museum/",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basic_interpreter_on_the_DVK_computer.JPG"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/19-manasses-chronicle.jpg/1920px-19-manasses-chronicle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "19-manasses-chronicle",
+      "credit": "Original: Constantine Manasses",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19-manasses-chronicle.jpg"
+    }
+  ],
+  "source": {
+    "title": "At sign",
+    "url": "https://en.wikipedia.org/wiki/At_sign"
+  }
+}

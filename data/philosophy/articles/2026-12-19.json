@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-19",
+  "section": "philosophy",
+  "slug": "why-francis-bacon-is-called-the-father-of-empiricism",
+  "category": "Renaissance",
+  "title": "Why Francis Bacon is Called the Father of Empiricism",
+  "hook": "Imagine a world where scientists test ideas like you test a new braai recipe – tasting, then tweaking until it works. That was Francis Bacon’s vision for knowledge.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Young Scholar in Tudor England",
+      "paragraphs": [
+        "Francis Bacon was born on 22 January 1561 in London, the son of Sir Nicholas Bacon, a senior royal official, and Anne Cooke, whose family were noted humanists. His early years were marked by poor health, so much of his schooling happened at home before he entered Trinity College, Cambridge, at the age of twelve. At Cambridge the curriculum was still medieval – Latin, logic, and the works of Aristotle – but Bacon quickly grew skeptical of the old ways, feeling that the prevailing science was more argument than experiment.",
+        "After three years at Cambridge, Bacon travelled abroad with the English ambassador to Paris. He visited Blois, Poitiers, Tours, Italy and Spain, observing how governments ran and how scholars debated. Those trips gave him a taste of practical statecraft and the limits of relying on ancient texts alone. When his father died in 1579, Bacon returned to England with only a fraction of the inheritance he expected, leaving him in debt and forcing him to seek a career in law at Gray's Inn."
+      ]
+    },
+    {
+      "heading": "Guess Before You Read",
+      "paragraphs": [
+        "Bacon’s most famous contribution is often summed up in a single word. Which of these did he champion?"
+      ]
+    },
+    {
+      "heading": "The Baconian Method: From Skepticism to Experiment",
+      "paragraphs": [
+        "Bacon argued that true knowledge comes from careful observation and inductive reasoning – that is, gathering many specific facts and then drawing a general rule, rather than starting with a rule and trying to fit facts to it. He likened the process to tasting a stew: some ingredients you sip, some you swallow, and a few you chew and digest fully. In everyday terms, think of a South African load‑shedding schedule. Rather than assuming the power company’s plan works perfectly, you watch when outages actually happen, note the patterns, and then propose a better timetable.",
+        "He also insisted on a skeptical, methodical approach. Scientists, he said, should avoid letting their wishes or traditions mislead them. This sceptical stance became a cornerstone of the modern scientific method, even if the exact steps Bacon outlined – often called the Baconian method – were later refined by others. His belief that experimentation glorified God and fulfilled scripture gave his ideas a moral weight that resonated in a deeply religious age."
+      ]
+    },
+    {
+      "heading": "Politics, Power and a Fall from Grace",
+      "paragraphs": [
+        "Bacon’s talent for argument helped him rise in the royal court. He served as Attorney General and later as Lord Chancellor under King James I, becoming the first person ever to be named Queen’s Counsel in 1597. He was knighted in 1603, created Baron Verulam in 1618 and Viscount St Alban in 1621. These titles reflected his influence, but his career ended abruptly when he was impeached for corruption in 1621. He was fined, briefly imprisoned, and barred from holding office again. He died in 1626 at the age of 65, leaving no heirs, so his titles died with him.",
+        "Even in his political downfall, Bacon kept his love of learning. He organized libraries, inventing a three‑category system – history, poetry, philosophy – that foreshadowed modern cataloguing. He also wrote memorable advice about books: “Some books are to be tasted; others swallowed; and some few to be chewed and digested.” That line captures his belief that not all knowledge is equal; some ideas need deep scrutiny."
+      ]
+    },
+    {
+      "heading": "Bacon’s Legacy Today",
+      "paragraphs": [
+        "The phrase “Baconian method” still appears in textbooks, even if scientists now follow more detailed protocols. What remains unmistakable is his insistence on evidence over authority. Whenever a new drug is tested, or a climate model is built, researchers begin by gathering data, looking for patterns, and only then forming theories – a direct echo of Bacon’s inductive reasoning.",
+        "His influence also lives in everyday habits. When you check the weather app before a weekend braai, you are using a Baconian mindset: you collect observations (temperature, wind) and decide whether the plan will work. In the same way, modern scientists design experiments to test hypotheses, just as Bacon urged his contemporaries to move from “tasting” ideas to “chewing” them thoroughly."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which principle did Francis Bacon champion above all?",
+    "options": [
+      "Deductive reasoning from ancient authorities",
+      "Inductive reasoning from careful observation",
+      "Reliance on mystical revelation"
+    ],
+    "answer": 1,
+    "explain": "Bacon argued that knowledge should start with many observations and then build general rules, a process called inductive reasoning."
+  },
+  "bigNumber": {
+    "value": "1597",
+    "label": "Year Bacon became the first Queen’s Counsel, a new legal honor"
+  },
+  "mythFact": {
+    "myth": "Bacon invented the modern scientific method exactly as we use it today.",
+    "fact": "His specific proposals were later refined; only the general idea of skeptical, evidence‑based inquiry endured."
+  },
+  "didYouKnow": "Bacon also entertained a fringe theory that he wrote Shakespeare’s plays, a claim first made in the mid‑19th century.",
+  "rememberIt": "Bacon taught us to test ideas like a recipe – taste, then chew, then digest.",
+  "recall": [
+    {
+      "q": "What kind of reasoning did Bacon promote?",
+      "a": "Inductive reasoning based on observation."
+    },
+    {
+      "q": "Which royal position did Bacon hold under James I?",
+      "a": "Lord Chancellor of England."
+    },
+    {
+      "q": "What library system did Bacon create?",
+      "a": "A three‑category system: history, poetry, philosophy."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Somer_Francis_Bacon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Portrait of Francis Bacon.label QS:Len,\"Portrait of Francis Bacon.\"",
+    "credit": "Paul van Somer I / Formerly attributed to Frans Pourbus the Younger",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/York_Water_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "York Water Gate",
+      "credit": "No machine-readable author provided. Lonpicman~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:York_Water_Gate.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/VerulamHouse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "VerulamHouse",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VerulamHouse.jpg"
+    }
+  ],
+  "source": {
+    "title": "Francis Bacon",
+    "url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+  }
+}
