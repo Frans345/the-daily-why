@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-20",
+  "section": "sport",
+  "slug": "how-a-drop-goal-united-a-nation",
+  "category": "Rugby",
+  "title": "How a Drop Goal United a Nation",
+  "hook": "When the Springboks lifted the 1995 Rugby World Cup, a single kick did more than win a game – it helped stitch a divided country back together.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A nation on the brink",
+      "paragraphs": [
+        "1995 was South Africa's first chance to host a global sporting event after the end of apartheid. The country was still feeling the aftershocks of years of segregation, with many towns still experiencing load‑shedding and political uncertainty. The Rugby World Cup was therefore more than a tournament; it was a chance for the new South Africa to show the world a united face.",
+        "The final was set at Ellis Park in Johannesburg, a stadium that could hold over 60,000 fans. On one side sat the All Blacks, the most successful team in rugby history. On the other, the Springboks, who had never won the World Cup but carried the hopes of a nation eager for a shared celebration."
+      ]
+    },
+    {
+      "heading": "The match that hung in the balance",
+      "paragraphs": [
+        "The game was a tight, bruising affair. By the 70th minute the score was 12–12, each side having scored a try and a penalty. The crowd was a sea of green and gold, but also a noticeable number of black South Africans who had never been invited to a Springbok match before.",
+        "Every tackle felt like a braai fire – intense, smoky, and impossible to ignore. The tension rose when New Zealand earned a penalty that could have given them a two‑point lead. Instead, the All Blacks missed, and the match went into extra time, a rare occurrence in a World Cup final."
+      ]
+    },
+    {
+      "heading": "The drop goal that changed everything",
+      "paragraphs": [
+        "With the scores still level, South Africa’s fly‑half, Joel Stransky, collected the ball near midfield. He looked up, spotted the posts, and took a drop goal – a kick that drops the ball onto the ground and is then struck as it bounces. In everyday terms, think of it like flicking a soccer ball off a curb to get it over a low fence.",
+        "The ball sailed between the uprights, adding three points and putting the Springboks ahead 15–12. That single kick sealed the victory, gave South Africa its first World Cup, and sent the stadium into a roar that echoed beyond the stadium walls."
+      ]
+    },
+    {
+      "heading": "Why the win still matters",
+      "paragraphs": [
+        "Nelson Mandela, newly elected president, walked onto the field wearing a Springbok jersey and presented the trophy to captain Francois Pienaar. The image of a black leader embracing a historically white team became a global symbol of reconciliation, much like a shared braai where everyone brings a different dish but eats from the same grill.",
+        "The triumph also sparked a surge in rugby participation across all communities. Schools that had never fielded a rugby team began to form squads, and the sport’s popularity grew to rival that of soccer in many townships."
+      ]
+    },
+    {
+      "heading": "The legacy today",
+      "paragraphs": [
+        "Four decades later, the Springboks have added three more World Cup titles (2007, 2019, 2023), making them the most successful nation in the competition. Their winning percentage against every country except New Zealand sits above 50%, showing that the 1995 win was not a one‑off miracle.",
+        "The 1995 final remains a reference point whenever South Africans talk about coming together after a hard‑won struggle. It reminds us that sport can be a bridge, turning a simple drop goal into a story that still gets told at family gatherings."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What was the exact score when the Springboks clinched the 1995 World Cup?",
+    "options": [
+      "15–12",
+      "18–15",
+      "21–18"
+    ],
+    "answer": 0,
+    "explain": "The decisive drop goal gave South Africa a 15–12 lead, which was the final score."
+  },
+  "bigNumber": {
+    "value": "15–12",
+    "label": "The narrow margin that decided the 1995 World Cup final."
+  },
+  "mythFact": {
+    "myth": "The Springboks have always dominated New Zealand.",
+    "fact": "Against the All Blacks their win rate is about 40%, the lowest against any nation."
+  },
+  "didYouKnow": "South Africa is the only team to win both the Rugby Championship and the World Cup in the same year (2007).",
+  "rememberIt": "One drop goal in 1995 turned a rugby match into a nation‑wide celebration.",
+  "recall": [
+    {
+      "q": "Who presented the World Cup trophy to the Springboks in 1995?",
+      "a": "President Nelson Mandela."
+    },
+    {
+      "q": "What was the final score of the 1995 Rugby World Cup final?",
+      "a": "South Africa 15, New Zealand 12."
+    },
+    {
+      "q": "How many World Cups have the Springboks won as of 2023?",
+      "a": "Four."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bob_Skinstad.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Bob Skinstad",
+    "credit": "Michel Béga from Johannesburg, South Africa",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bob_Skinstad.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/1937_span_011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "1937 span 011",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1937_span_011.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/09-09-07_058.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "09-09-07 058",
+      "credit": "Jamin",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:09-09-07_058.jpg"
+    }
+  ],
+  "source": {
+    "title": "South Africa national rugby union team",
+    "url": "https://en.wikipedia.org/wiki/South_Africa_national_rugby_union_team"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-20",
+  "section": "philosophy",
+  "slug": "avicenna-the-medieval-mind-doctor",
+  "category": "Medieval",
+  "title": "Avicenna: The Medieval Mind‑Doctor",
+  "hook": "Imagine a teenager who could recite the Quran, solve algebra, and treat patients—all before his twenties.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "A Child of Bukhara",
+      "paragraphs": [
+        "Ibn Sina, better known in the West as Avicenna, was born around 980 in the village of Afshana, near the great Samanid capital of Bukhara in present‑day Uzbekistan. His family was Persian; his father served as a governor for the Samanid ruler Nuh II. The bustling streets of Bukhara, a rival to Baghdad for books and scholars, gave young Ibn Sina access to libraries that held Greek, Persian, and Indian works.",
+        "From the start, Avicenna showed a prodigious memory. By age ten he had memorised the entire Quran, a feat that impressed his parents enough to hire tutors for Arabic, arithmetic and Islamic law. A local Indian greengrocer taught him basic maths, while a court physician, al‑Natili, introduced him to the works of Porphyry and Aristotle. By eighteen he could discuss Euclid’s Elements and Ptolemy’s Almagest as comfortably as a modern student discussing a textbook."
+      ]
+    },
+    {
+      "heading": "A Doctor at Seventeen",
+      "paragraphs": [
+        "At seventeen the Samanid ruler Nuh II appointed Avicenna as his personal physician—a remarkable responsibility for someone still in his teens. The appointment came after he successfully treated the ruler’s son, proving that his knowledge was not just theoretical. Within a few years the political landscape shifted: the Samanid Empire fell in 999, and Avicenna moved to Gurganj, the capital of Khwarezm, to serve the Maʾmūnid ruler Abu al‑Hasan Ali.",
+        "In Gurganj Avicenna joined a circle of scholars that included mathematician Abu Nasr Mansur and philosopher Abu Sahl al‑Masihi. The city’s patron, Abuʾl‑Husayn as‑Sahi, encouraged the study of Greek sciences, allowing Avicenna to deepen his work on medicine and philosophy. He later described his moves as driven by “necessity,” hinting at the precariousness of court life when empires rose and fell."
+      ]
+    },
+    {
+      "heading": "The Canon of Medicine and Beyond",
+      "paragraphs": [
+        "Avicenna’s most enduring legacy is The Canon of Medicine, a five‑volume medical encyclopedia that became the standard textbook at European universities for centuries, staying in use up to the mid‑17th century. The work combined careful observation of patients with logical analysis, a method that mirrors a modern doctor checking symptoms, ordering tests, and then reasoning about a diagnosis. For example, he described how a fever could be a symptom of many different illnesses, urging physicians to look for underlying causes rather than just treating the fever itself.",
+        "His philosophical masterpiece, The Book of Healing, is an even larger encyclopedia covering logic, metaphysics, and psychology. Avicenna belonged to the Peripatetic school, following Aristotle’s tradition but adding his own twists. He argued that the soul has both rational and vegetative parts, a view that can be likened to a car: the engine (reason) drives the vehicle, while the fuel system (basic life processes) keeps it running. This blend of empirical observation and logical reasoning set a template for later scholars in both the Islamic world and medieval Europe."
+      ]
+    },
+    {
+      "heading": "Ideas That Still Echo",
+      "paragraphs": [
+        "Avicenna’s influence stretched far beyond his lifetime. In medieval Europe, scholars such as Thomas Aquinas read Arabic translations of his works, integrating his arguments about existence and causality into Christian Scholasticism. His notion that a single “Necessary Existent” must cause everything else helped shape early arguments for the existence of God, a theme still debated in philosophy classes today.",
+        "In modern medicine, the emphasis on systematic observation and classification that Avicenna championed appears in today’s diagnostic manuals. Think of a South African doctor during load‑shedding: they must rely on careful history‑taking and physical exam when high‑tech equipment is unavailable—just as Avicenna relied on keen observation when sophisticated tools were scarce."
+      ]
+    },
+    {
+      "heading": "A Life of Writing",
+      "paragraphs": [
+        "Avicenna was astonishingly prolific. Of the roughly 450 works he is believed to have authored, about 240 survive, including 150 on philosophy and 40 on medicine. He wrote mainly in Arabic but also produced poetry in Persian, showing a versatility that few modern scholars match. His method blended empirical data, philosophical reasoning, and logical analysis—a trio that still defines scientific inquiry.",
+        "Even after his death on 22 June 1037, his texts continued to travel along trade routes, reaching scholars in Spain, Italy and beyond. The Canon of Medicine was translated into Latin as “Canon Medicinae,” and for centuries it served as the backbone of medical curricula. Avicenna’s name, meaning “son of Sina,” reminds us that he was part of a long lineage of thinkers, each building on the work of those before him."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of Avicenna’s works became the standard medical textbook in medieval European universities?",
+    "options": [
+      "The Book of Healing",
+      "The Canon of Medicine",
+      "The Almagest"
+    ],
+    "answer": 1,
+    "explain": "The Canon of Medicine was the five‑volume encyclopedia that dominated European curricula for centuries."
+  },
+  "bigNumber": {
+    "value": "450",
+    "label": "Approximately 450 works are attributed to Avicenna, with about 240 still existing."
+  },
+  "mythFact": {
+    "myth": "Avicenna was only a philosopher.",
+    "fact": "He was also a leading physician whose medical texts shaped practice for over six centuries."
+  },
+  "didYouKnow": "Avicenna memorised the entire Quran by age ten, a foundation that helped him master Arabic scientific texts later.",
+  "rememberIt": "Avicenna blended observation, logic, and philosophy to create lasting medical and philosophical works.",
+  "recall": [
+    {
+      "q": "Where was Avicenna born?",
+      "a": "In the village of Afshana near Bukhara, in present‑day Uzbekistan."
+    },
+    {
+      "q": "What was the name of Avicenna’s most influential medical encyclopedia?",
+      "a": "The Canon of Medicine."
+    },
+    {
+      "q": "Which philosophical school did Avicenna belong to?",
+      "a": "The Peripatetic (Aristotelian) school."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg/1920px-Avicenna_Bust%2C_left_profile_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Avicenna Bust, left profile (cropped)",
+    "credit": "National Library of Medicine",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%90%D0%B2%D0%B8%D1%86%D0%B5%D0%BD%D0%BD%D1%8B_1.JPG/1920px-%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%90%D0%B2%D0%B8%D1%86%D0%B5%D0%BD%D0%BD%D1%8B_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Мавзолей Авиценны 1",
+      "credit": "Юрочкин Роман",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%90%D0%B2%D0%B8%D1%86%D0%B5%D0%BD%D0%BD%D1%8B_1.JPG"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Skulls_of_Avicenna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Skulls of Avicenna",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skulls_of_Avicenna.jpg"
+    }
+  ],
+  "source": {
+    "title": "Avicenna",
+    "url": "https://en.wikipedia.org/wiki/Avicenna"
+  }
+}

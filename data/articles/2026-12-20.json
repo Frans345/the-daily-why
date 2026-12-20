@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-20",
+  "section": "general",
+  "slug": "how-credit-cards-became-your-everyday-wallet",
+  "category": "How things work",
+  "title": "How Credit Cards Became Your Everyday Wallet",
+  "hook": "The plastic square in your pocket does more than let you swipe – it carries a story of metal coins, airline tickets, and a clever gamble by a bank in Fresno.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Metal Coins to Plastic",
+      "paragraphs": [
+        "In the late 1800s merchants handed out little metal coins with a hole for the key ring. Those charge‑coins held a number, the store’s name and a tiny logo. Imprinting the coin onto a sales slip copied the account details, saving clerks from writing everything by hand.",
+        "The next big step was the Charga‑Plate of the 1930s – a sheet‑metal rectangle that held a paper card for a signature. Stores kept the plates in a file and pulled them out whenever a regular customer bought something. It was a fast, error‑proof way to record purchases, and it foreshadowed the modern credit‑card imprint machine."
+      ]
+    },
+    {
+      "heading": "The First General‑Purpose Card",
+      "paragraphs": [
+        "Airlines saw the potential early. In 1934 American Airlines introduced the Air Travel Card, letting passengers buy a ticket now and pay later, plus a 15 % discount. By the 1940s the card worked with 17 airlines and accounted for half of airline revenue.",
+        "The real breakthrough for everyday shoppers came in 1950 when Ralph Schneider and Frank McNamara launched Diners Club. It was the first card you could use at many different restaurants, not just one store. The bill had to be paid in full each month, so it was a “charge” card, not a revolving‑credit card."
+      ]
+    },
+    {
+      "heading": "BankAmericard: The Birth of Revolving Credit",
+      "paragraphs": [
+        "Until 1958 no bank could issue a card that most merchants accepted. Bank of America solved the chicken‑and‑egg problem by sending 60 000 cards to residents of Fresno, where almost half the people already banked with them. Merchants saw a flood of customers with the new card and began accepting it, creating a network that spread nationwide.",
+        "That card later became Visa in 1976, while a rival group of banks formed Master Charge (later MasterCard) in 1966. Both brands grew by licensing the card to other banks, turning a local experiment into a global system."
+      ]
+    },
+    {
+      "heading": "The Dark Side of Mass Mailings",
+      "paragraphs": [
+        "In the 1960s banks mailed “drops” – unsolicited credit cards – to anyone they thought low‑risk. Life magazine reported that many of those cards went to people with no steady job, alcohol problems or compulsive debt habits. The practice was likened to giving sugar to diabetics and was banned in 1970 after causing financial chaos.",
+        "Even after the ban, the legacy remained: by 1970 roughly 100 million cards had already been dropped into the U.S. population. Today, you still see pre‑approved offers, but they must be requested rather than forced on you."
+      ]
+    },
+    {
+      "heading": "How It Works for You Today",
+      "paragraphs": [
+        "When you swipe, a third‑party bank pays the merchant instantly and later asks you to repay, usually with interest if you carry a balance. That’s why a credit card is different from a debit card, which pulls money directly from your own account like cash.",
+        "The system is now fully digital. Since 1973 Visa’s computer network cut transaction time dramatically, and modern terminals verify cards in seconds. Still, merchants must check signatures or chip data, because fraudsters still try to copy numbers from old paper lists."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which city was chosen for the first large‑scale credit‑card rollout because almost half its residents already banked with the issuer?",
+    "options": [
+      "Chicago",
+      "Fresno",
+      "Atlanta"
+    ],
+    "answer": 1,
+    "explain": "Bank of America sent 60 000 cards to Fresno, California, where 45 % of residents used the bank."
+  },
+  "bigNumber": {
+    "value": "7.75 billion",
+    "label": "Credit cards in circulation worldwide in June 2018."
+  },
+  "mythFact": {
+    "myth": "All credit cards are the same as debit cards, just with a different name.",
+    "fact": "A credit card involves a third‑party bank paying the seller, while a debit card draws money directly from your own account."
+  },
+  "didYouKnow": "The Air Travel Card introduced in 1934 was the first internationally valid charge card, accepted by all members of the International Air Transport Association in 1948.",
+  "rememberIt": "Credit cards let a bank pay the seller now and you repay later, often with interest.",
+  "recall": [
+    {
+      "q": "What was the main difference between a charge card and a credit card?",
+      "a": "A charge card requires full payment each month, while a credit card lets you carry a balance."
+    },
+    {
+      "q": "Which two brands grew out of the original BankAmericard and Master Charge programs?",
+      "a": "Visa and MasterCard."
+    },
+    {
+      "q": "Why were unsolicited credit‑card mailings called “drops” and later banned?",
+      "a": "They were sent to many people without consent, leading to widespread debt and financial chaos."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/WeTakeCreditDebitCardsCrop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "WeTakeCreditDebitCardsCrop",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WeTakeCreditDebitCardsCrop.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/United_States_penny%2C_obverse%2C_2002.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "United States penny, obverse, 2002",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_penny,_obverse,_2002.png"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mastercharge_and_Bankamericard.jpg/1920px-Mastercharge_and_Bankamericard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Mastercharge and Bankamericard",
+      "credit": "Jengod",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastercharge_and_Bankamericard.jpg"
+    }
+  ],
+  "source": {
+    "title": "Credit card",
+    "url": "https://en.wikipedia.org/wiki/Credit_card"
+  }
+}
