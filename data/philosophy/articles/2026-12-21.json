@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-21",
+  "section": "philosophy",
+  "slug": "why-karl-marx-still-pops-up-in-everyday-talk",
+  "category": "19th century",
+  "title": "Why Karl Marx Still Pops Up in Everyday Talk",
+  "hook": "Imagine a world where the boss’s profit and the worker’s paycheck are locked in a never‑ending tug‑of‑war. That’s the picture Karl Marx tried to draw more than 150 years ago.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Was Karl Marx?",
+      "paragraphs": [
+        "Karl Marx was a German thinker born on 5 May 1818 in the small Rhineland town of Trier, then part of the Kingdom of Prussia. He studied philosophy at the University of Jena, earned a doctorate in 1841, and spent most of his adult life moving between Paris, Brussels, and finally London, where he died on 14 March 1883.",
+        "Marx came from a middle‑class family that had converted from Judaism to Christianity so his father could keep his law practice. He was the third of nine children, and after a brief stint at the University of Bonn his father pushed him toward a serious legal education in Berlin. Those early clashes with authority sparked his lifelong interest in how power works in society."
+      ]
+    },
+    {
+      "heading": "Key Moments that Shaped His Thought",
+      "paragraphs": [
+        "In 1848, while living in Brussels, Marx teamed up with his lifelong friend Friedrich Engels to write *The Communist Manifesto*. The pamphlet called for workers of the world to unite and laid out a bold programme for overthrowing capitalist rule. It was printed just after a wave of revolutions swept Europe, and its famous rallying cry still appears on protest banners today.",
+        "Later, after being expelled from Germany, Marx settled in London’s gritty East End. There he wrote the massive three‑volume work *Das Kapital* (first volume 1867). The book dissected how profit is generated from the labour of workers, arguing that the system contains contradictions that would eventually cause it to collapse. While he was drafting those pages, Marx also helped organise the International Workingmen’s Association, a global network of labour activists."
+      ]
+    },
+    {
+      "heading": "What Marx Actually Said",
+      "paragraphs": [
+        "Marx argued that history moves forward because of class conflict. In a capitalist economy, he said, two main groups battle each other: the bourgeoisie, who own factories, mines and the means of production, and the proletariat, the workers who sell their labour for wages. Think of a braai where the grill (the means of production) is owned by one person, while everyone else brings the meat and firewood. The owner decides the price, while the workers do the hard work.",
+        "He believed this conflict would intensify as capitalists seek ever more profit, creating crises like unemployment or inflation. These crises, Marx thought, would raise workers’ “class consciousness” – a collective awareness that they share common interests against the owners. When that consciousness grows, Marx predicted workers would seize political power and eventually build a classless, stateless society where goods are shared according to need."
+      ]
+    },
+    {
+      "heading": "Marx’s Ideas in Today’s World",
+      "paragraphs": [
+        "Even if you never read *Das Kapital*, you’ve likely heard terms like “bourgeoisie,” “proletariat,” or “class struggle” in news reports about strikes, gig‑economy debates, or load‑shedding protests. South African trade unions still reference Marx when they demand fair wages for miners and shop floor workers.",
+        "Beyond politics, Marx’s analysis of how labour creates value influences modern economics, especially studies of wage gaps and corporate profit. Sociologists also use his concept of “alienation” to explain why many people feel disconnected from the work they do – a feeling familiar to anyone stuck on a long commuter taxi ride with no sense of purpose."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these works did Marx write first?",
+    "options": [
+      "The Communist Manifesto",
+      "Das Kapital",
+      "Critique of the Gotha Programme"
+    ],
+    "answer": 0,
+    "explain": "Marx and Engels published *The Communist Manifesto* in 1848, before the first volume of *Das Kapital* appeared in 1867."
+  },
+  "bigNumber": {
+    "value": "1867",
+    "label": "Year the first volume of *Das Kapital* was published, marking a major milestone in Marx’s critique of capitalism."
+  },
+  "mythFact": {
+    "myth": "Marx was only a revolutionary who wanted violent overthrow.",
+    "fact": "Marx also spent decades writing detailed economic analysis and argued for workers’ political organisation, not just spontaneous revolt."
+  },
+  "didYouKnow": "Marx’s mother’s family, the Pressburgs, later founded the Philips electronics company, which still exists today.",
+  "rememberIt": "Marx saw history as a tug‑of‑war between owners and workers, ending in a shared, classless society.",
+  "recall": [
+    {
+      "q": "What two main classes did Marx say fight in capitalism?",
+      "a": "The bourgeoisie (owners) and the proletariat (workers)."
+    },
+    {
+      "q": "What pamphlet did Marx and Engels publish in 1848?",
+      "a": "*The Communist Manifesto*."
+    },
+    {
+      "q": "Where did Marx spend his final years writing *Das Kapital*?",
+      "a": "In London’s East End."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png/1920px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Portrait Karl Marx",
+    "credit": "John Jabez Edwin Mayall",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Neue_Rheinische_Zeitung._1849.05.19._N301._P01._D01._V01-1.2_Universit%C3%A4ts-_und_Stadtbibliothek_K%C3%B6ln_%28USB-Digital%29.jpg/1920px-Neue_Rheinische_Zeitung._1849.05.19._N301._P01._D01._V01-1.2_Universit%C3%A4ts-_und_Stadtbibliothek_K%C3%B6ln_%28USB-Digital%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Neue Rheinische Zeitung. 1849.05.19. N301. P01. D01. V01-1.2 Universitäts- und Stadtbibliothek Köln (USB-Digital)",
+      "credit": "Neue Rheinische Zeitung",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neue_Rheinische_Zeitung._1849.05.19._N301._P01._D01._V01-1.2_Universit%C3%A4ts-_und_Stadtbibliothek_K%C3%B6ln_(USB-Digital).jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Murales_Rivera_-_Treppenhaus_7_Marx.jpg/1920px-Murales_Rivera_-_Treppenhaus_7_Marx.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Murales Rivera - Treppenhaus 7 Marx",
+      "credit": "Wolfgang Sauber",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murales_Rivera_-_Treppenhaus_7_Marx.jpg"
+    }
+  ],
+  "source": {
+    "title": "Karl Marx",
+    "url": "https://en.wikipedia.org/wiki/Karl_Marx"
+  }
+}

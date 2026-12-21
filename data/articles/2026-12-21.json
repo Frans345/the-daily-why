@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "section": "general",
+  "slug": "why-saturn-floats-like-a-giant-balloon",
+  "category": "Space",
+  "title": "Why Saturn Floats Like a Giant Balloon",
+  "hook": "Imagine a planet so light it could float on water. That’s Saturn, the ringed world that feels more like a giant helium balloon than a solid rock.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Size That Tricks the Eye",
+      "paragraphs": [
+        "Saturn sits sixth from the Sun and is the second‑largest planet after Jupiter. Its radius is about nine times Earth’s, so you could line up nine Earths side‑by‑side and still not reach the edge of Saturn’s belly.",
+        "Even with that massive size, Saturn is feather‑light. Its average density is only about 0.69 g/cm³ – roughly 30 % less than water. If you could find a bathtub big enough, Saturn would bob up and stay afloat, unlike any other planet in our Solar System."
+      ]
+    },
+    {
+      "heading": "What Lies Beneath the Clouds",
+      "paragraphs": [
+        "Beneath the pale yellow haze, Saturn hides a layered interior. At the core, a rocky‑ice mixture the size of a small moon sits under a thick ocean of metallic hydrogen, then a mantle of liquid hydrogen‑helium, and finally a thin outer skin of gas that stretches only about a thousand kilometres.",
+        "The pressure inside turns ordinary hydrogen into a metallic fluid that conducts electricity. This metallic layer fuels a magnetic field that, while weaker than Earth’s at the surface, has a magnetic moment 580 times larger because the planet itself is so huge."
+      ]
+    },
+    {
+      "heading": "Rings, Moons, and a Titan Surprise",
+      "paragraphs": [
+        "Saturn’s most famous feature is its bright, icy ring system. The rings are made mostly of water‑ice chunks, ranging from tiny grains to house‑size boulders, all orbiting in a flat disc that spreads out for thousands of kilometres.",
+        "Orbiting the planet are at least 293 moons, though only 63 have official names. The crown jewel is Titan, larger than Mercury and the only moon with a thick atmosphere. Its hazy orange sky and lakes of liquid methane make it a world of its own, even as it circles a planet that could float on water."
+      ]
+    },
+    {
+      "heading": "Windy Days on a Gas Giant",
+      "paragraphs": [
+        "Saturn’s weather is wild. Jet streams race around the equator at speeds up to 1 800 km/h – faster than a South African highway cruiser on the N1. These winds create faint bands and occasional long‑lived storms that drift lazily across the planet’s bland upper atmosphere.",
+        "Because the planet has no solid surface, the winds simply flow over layers of liquid and metallic hydrogen. The result is a planet that looks calm from afar but hides a restless, churning interior."
+      ]
+    },
+    {
+      "heading": "A Day, a Year, and a Little Mystery",
+      "paragraphs": [
+        "Measuring a day on Saturn is tricky. Different latitudes rotate at slightly different speeds, so astronomers use three systems. The most reliable, System III, ties the planet’s internal rotation to radio emissions and gives a period of about 10 hours 39 minutes.",
+        "Saturn also takes a long stroll around the Sun – 9.59 AU away, it needs 29.45 Earth years to complete one orbit. That means a Saturnian year spans more than half a human lifetime, a reminder of how slow the outer Solar System moves compared to our daily hustle."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these statements about Saturn is true?",
+    "options": [
+      "Saturn is denser than water and would sink if placed in a giant bathtub.",
+      "Saturn’s rings are made mostly of rocky debris with only a tiny amount of ice.",
+      "Saturn could float on water because its overall density is less than that of water."
+    ],
+    "answer": 2,
+    "explain": "Saturn’s average density is about 0.69 g/cm³, roughly 30 % less than water, so it would float."
+  },
+  "bigNumber": {
+    "value": "1 800 km/h",
+    "label": "Maximum wind speed on Saturn, faster than any earthly jet."
+  },
+  "mythFact": {
+    "myth": "Saturn is a solid planet with a hard surface you could stand on.",
+    "fact": "Saturn is a gas giant; it has no solid surface, only layers of liquid and metallic hydrogen."
+  },
+  "didYouKnow": "Saturn radiates about 2.5 times more energy into space than it receives from the Sun, thanks to internal heat sources like helium rain.",
+  "rememberIt": "Saturn is huge, light, and ringed – a floating giant with a stormy, layered interior.",
+  "recall": [
+    {
+      "q": "How many times more massive is Saturn than Earth?",
+      "a": "About 95 times."
+    },
+    {
+      "q": "What is the main ingredient of Saturn’s rings?",
+      "a": "Water ice."
+    },
+    {
+      "q": "Which Saturn moon has a thick atmosphere?",
+      "a": "Titan."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/1920px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Saturn global view from Cassini, rings open Better Colour",
+    "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Saturnoppositions.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Saturnoppositions",
+      "credit": "The Saturn views were simulated with a computer program written by Tom Ruen (created here for public domain).",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturnoppositions.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Saturn_in_natural_colors_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Saturn in natural colors (captured by the Hubble Space Telescope)",
+      "credit": "Hubble Heritage Team (AURA/STScI/NASA/ESA)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_in_natural_colors_(captured_by_the_Hubble_Space_Telescope).jpg"
+    }
+  ],
+  "source": {
+    "title": "Saturn",
+    "url": "https://en.wikipedia.org/wiki/Saturn"
+  }
+}

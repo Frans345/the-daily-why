@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "section": "sport",
+  "slug": "why-le-mans-is-the-ultimate-test-of-speed-and-stamina",
+  "category": "Motorsport",
+  "title": "Why Le Mans Is the Ultimate Test of Speed and Stamina",
+  "hook": "Imagine racing a car for a whole day while the sun never sets and the track stretches like a runway to the horizon. That’s the 24 Hours of Le Mans – a marathon where engineering, strategy and human endurance collide.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "The Birth of an Endurance Legend",
+      "paragraphs": [
+        "When Grand Prix racing dazzled Europe in the 1920s, the Automobile Club de l'Ouest wanted a different kind of challenge. Instead of rewarding the fastest lap, they asked manufacturers to build a car that could run for 24 hours without breaking down. The first race in 1923 was a simple idea: cover the greatest distance in a day, not finish first after a set number of laps.",
+        "That concept forced car makers to think about reliability and fuel use, not just outright speed. It was a bit like a braai where you must keep the fire going all night without running out of charcoal – the longer you last, the better the grill master’s reputation. Over the decades the race grew into a proving ground for everything from aerodynamics to tyre wear, shaping the cars we drive today."
+      ]
+    },
+    {
+      "heading": "A Day‑and‑Night Battlefield",
+      "paragraphs": [
+        "The Le Mans circuit is a hybrid of public roads and purpose‑built track, featuring the famous Mulsanne Straight – a 6‑kilometre stretch where cars once hit 407 km/h (253 mph) in 1988. That blistering speed scared officials enough to add chicanes, but the straight still feels like a runway for a jet plane taking off.",
+        "Racing takes place in mid‑June, right around the summer solstice, so the night is short and the heat is brutal. Drivers sit in cramped cockpits with limited ventilation, much like a taxi stuck in rush‑hour traffic on a scorching day. Rain can appear without warning, turning the asphalt into a slick that tests a team’s grip and a driver’s nerves."
+      ]
+    },
+    {
+      "heading": "The Human Factor: Three Drivers, One Car",
+      "paragraphs": [
+        "Modern regulations demand three drivers share each car, each limited to four hours behind the wheel in any six‑hour window and no more than 14 hours total. Think of it as a relay race where each runner must sprint, rest, and then sprint again, all while the baton is a high‑tech machine that can’t afford a single misstep.",
+        "During a pit stop, a driver may be handed a sandwich, a drink, and a quick nap before returning to the track. The crew’s choreography is as precise as a well‑timed load‑shedding schedule: one mis‑timed action and the whole plan collapses. Managing fuel, tyres and brake wear while keeping the car alive for a full day is a balancing act that few sports demand."
+      ]
+    },
+    {
+      "heading": "Classes, Competition and the Triple Crown",
+      "paragraphs": [
+        "Le Mans isn’t a single race; it’s a battle of several classes racing side by side. The top‑tier Hypercars (formerly LMP1) are purpose‑built prototypes, followed by LMP2 prototypes and finally the GT3 cars that look more like the sports cars you see on the highway. All compete for overall placement, but each class has its own podium, much like a marathon that awards medals for overall winners and age‑group finishers.",
+        "Winning Le Mans is one leg of the informal Triple Crown of Motorsport, alongside Monaco’s Grand Prix and the Indianapolis 500. Drivers who capture all three are celebrated as legends, because each event tests a different skill: raw speed, precision and endurance. The prestige of Le Mans often outweighs the points earned in the FIA World Endurance Championship, making it a career‑defining target for many."
+      ]
+    },
+    {
+      "heading": "Why the Race Still Matters",
+      "paragraphs": [
+        "The 2025 edition attracted 332 000 spectators, and the 2026 race marked the 94th running of the event. Modern winners cover more than 5 000 km in 24 hours, with the 2010 record standing at 5 410 km – roughly six times the distance of the Indianapolis 500 and about eighteen times a typical Formula One Grand Prix. Those numbers show how far technology has come, yet the core challenge remains the same: build a car that can go fast, stay reliable, and use as little fuel as possible.",
+        "Every breakthrough on the Le Mans track eventually trickles down to road cars – from fuel‑efficiency formulas born in the 1970s oil crisis to today’s hybrid energy‑recovery systems. When you see a hybrid supercar on the streets of Johannesburg, you’re witnessing a technology that proved its worth on a 13‑kilometre circuit where the slightest mistake can cost a whole day of racing."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these speeds was ever reached on the Mulsanne Straight?",
+    "options": [
+      "366 km/h (227 mph)",
+      "407 km/h (253 mph)",
+      "450 km/h (280 mph)"
+    ],
+    "answer": 1,
+    "explain": "In 1988 a car hit 407 km/h on the straight, prompting officials to add chicanes for safety."
+  },
+  "bigNumber": {
+    "value": "5 410 km",
+    "label": "The 2010 distance record – about six times the Indy 500 distance."
+  },
+  "mythFact": {
+    "myth": "Le Mans is just a speed contest like any other race.",
+    "fact": "It is won by the car that covers the greatest distance in 24 hours, so reliability and fuel efficiency are just as crucial as outright speed."
+  },
+  "didYouKnow": "The race’s original purpose was to showcase cars that could be bought by the public, a concept that faded as prototypes became more specialized.",
+  "rememberIt": "Le Mans rewards the car that lasts the longest, not the fastest lap.",
+  "recall": [
+    {
+      "q": "What three drivers‑share rule limits a driver to how many hours in a six‑hour period?",
+      "a": "No more than four hours."
+    },
+    {
+      "q": "Which straight allowed cars to reach 407 km/h before chicanes were added?",
+      "a": "The Mulsanne Straight."
+    },
+    {
+      "q": "What is the name of the informal Triple Crown that includes Le Mans?",
+      "a": "The Triple Crown of Motorsport."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Le_mans_F40_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Le mans F40 1",
+    "credit": "Kitoaparit",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_mans_F40_1.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Le_Mans_Race_Control.jpg/1920px-Le_Mans_Race_Control.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Le Mans Race Control",
+      "credit": "Mike Roberts from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Mans_Race_Control.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Le_Mans_Pits_at_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Le Mans Pits at Night",
+      "credit": "Sander from Rotterdam, Netherlands",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Mans_Pits_at_Night.jpg"
+    }
+  ],
+  "source": {
+    "title": "24 Hours of Le Mans",
+    "url": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans"
+  }
+}
