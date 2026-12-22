@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-22",
+  "section": "sport",
+  "slug": "why-netball-s-no-backboard-goal-is-a-game-changer",
+  "category": "Olympics and more",
+  "title": "Why Netball’s No‑Backboard Goal Is a Game‑Changer",
+  "hook": "Ever watched a netball shooter aim for a ring that hangs in mid‑air with nothing behind it? The trick lies in a rule that shapes every pass, sprint and defensive move.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Moment the Rule Decides the Match",
+      "paragraphs": [
+        "Picture the 2018 Commonwealth Games final between Australia and England. The scores are level, seconds left on the clock, and the ball lands in the hands of Australia's Goal Shooter inside the shooting circle. She launches a perfect shot, but the ball bounces off the rim and drops to the floor. Because the ball touched the post, the English defender is allowed to pick it up – but only after the ball has touched the ground. That tiny detail – the absence of a backboard – forces the shooter to aim for a clean, straight‑through goal, and it often decides who lifts the gold.",
+        "If netball had a backboard like basketball, the shooter could bank the ball off it, giving a larger margin for error. Instead, the ring is just a hoop 380 mm wide, perched 3.05 m high with nothing behind it. Players must judge distance, angle and wind (when played outdoors) in one clean strike. The rule turns a simple shot into a high‑pressure moment that can swing a whole tournament."
+      ]
+    },
+    {
+      "heading": "How the No‑Backboard Rule Works",
+      "paragraphs": [
+        "When the ball hits the rim and falls back into play, the player who last touched it cannot be the first to touch it again unless it rebounds off the goal post. This is called the “rebound rule”. Think of it like a braai where you can’t grab the same piece of meat twice in a row – you have to let someone else flip it before you can take another bite.",
+        "The rule also means defenders must stay at least 90 cm away from the shooter when a pass is made inside the circle. If they get too close, a penalty pass is awarded to the attacking team from the spot of the infringement. It’s similar to a traffic officer pulling you over for being too close to a pedestrian crossing – you have to stop and let the other side go first."
+      ]
+    },
+    {
+      "heading": "A Brief History of the Rule’s Origin",
+      "paragraphs": [
+        "Netball’s unique court zones trace back to Clara Baer’s 1895 misreading of James Naismith’s basketball diagram. She thought the lines marked forbidden zones, not just player positions. That mistake became the foundation of netball’s positional restrictions and, eventually, the decision to remove the backboard to keep the game fast‑paced and focused on precise passing.",
+        "When Martina Bergman‑Österberg introduced the sport to English girls in the 1890s, she swapped the heavy basketball baskets for lightweight rings with nets, deliberately leaving out a backboard. The idea was to make the game suitable for schoolyards and outdoor grass courts, where a bulky board would be impractical."
+      ]
+    },
+    {
+      "heading": "Why It Still Matters Today",
+      "paragraphs": [
+        "Modern netball leagues – from Britain’s Superleague to Australia’s Super Netball – all follow the same rule. It forces players to develop sharp shooting technique, quick decision‑making and disciplined defence. Coaches spend hours practising “clean shots” because a missed ring can hand the opposition a free pass or a rebound opportunity.",
+        "The rule also keeps the sport uniquely women‑focused. While basketball has evolved into a global, mixed‑gender spectacle, netball remains a game where women dominate participation – over 20 million players in more than 80 countries, according to World Netball. The no‑backboard rule is a subtle reminder of that distinct heritage."
+      ]
+    },
+    {
+      "heading": "Everyday Comparison",
+      "paragraphs": [
+        "Imagine you’re loading a dishwasher and you have to place each plate perfectly without a rack to hold them – one slip and the whole load tilts. Netball shooters face the same challenge: they must place the ball cleanly through a tiny hoop without any support, or risk giving the other team a free chance.",
+        "Just as you’d check the height of a load‑shedding generator before plugging it in, netball players constantly gauge the height of the hoop and the distance to the circle, adjusting their throw like a careful braai master turning meat over a fire."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What happens if the ball hits the netball hoop and falls back into play?",
+    "options": [
+      "The same player can immediately catch it again",
+      "The ball must touch the ground before anyone can touch it again",
+      "Play stops and a free pass is awarded"
+    ],
+    "answer": 1,
+    "explain": "The rebound rule says the ball must touch the ground before the same player can touch it again; otherwise a free pass is given."
+  },
+  "bigNumber": {
+    "value": "380 mm",
+    "label": "Diameter of the netball hoop – about the width of a standard coffee mug."
+  },
+  "mythFact": {
+    "myth": "Netball is just a watered‑down version of basketball.",
+    "fact": "Netball developed from a misinterpretation of basketball rules and introduced its own court zones and the no‑backboard hoop."
+  },
+  "didYouKnow": "Netball was recognised by the International Olympic Committee in 1995, but it has never been included in an Olympic programme.",
+  "rememberIt": "No backboard means every shot must be clean – the difference between gold and a free pass.",
+  "recall": [
+    {
+      "q": "How far must defenders stay from a shooter inside the circle?",
+      "a": "At least 90 centimetres."
+    },
+    {
+      "q": "How many players are allowed on a netball court per team?",
+      "a": "Seven."
+    },
+    {
+      "q": "What is the diameter of a netball hoop?",
+      "a": "About 380 mm (15 inches)."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Reygersdal_netball.jpg/1920px-Reygersdal_netball.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Reygersdal netball",
+    "credit": "Andy Jou from Kirksville, Missouri, USA",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reygersdal_netball.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Netball_NZ_1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Netball NZ 1920s",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Netball_NZ_1920s.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Natalei_netball.jpg/1920px-Natalei_netball.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Natalei netball",
+      "credit": "Jess &amp; Peter",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natalei_netball.jpg"
+    }
+  ],
+  "source": {
+    "title": "Netball",
+    "url": "https://en.wikipedia.org/wiki/Netball"
+  }
+}

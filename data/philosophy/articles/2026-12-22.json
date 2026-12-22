@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-22",
+  "section": "philosophy",
+  "slug": "nietzsche-the-rebel-who-said-god-is-dead",
+  "category": "19th century",
+  "title": "Nietzsche: The Rebel Who Said ‘God is Dead’",
+  "hook": "What does a 19th‑century German professor have to do with a braai and a power cut? More than you might think.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Young Scholar in Basel",
+      "paragraphs": [
+        "Friedrich Wilhelm Nietzsche was born on 15 October 1844 in the small town of Röcken, near Leipzig, then part of Prussia. After the early loss of his father and brother, he grew up with his mother, sister Elisabeth and a strict Lutheran background. By the time he was 24, Nietzsche had earned a doctorate and was appointed Professor of Classical Philology at the University of Basel in Switzerland – a remarkable achievement for someone his age.",
+        "His years in Basel were marked by intense study of Greek tragedy and a growing dissatisfaction with the academic routine. Health problems – chronic migraines and vision trouble – began to surface, forcing him to resign in 1879. From then on he lived as an independent writer, moving between Switzerland, Italy and southern France, always hunting for a climate that might ease his ailments."
+      ]
+    },
+    {
+      "heading": "The Collapse and the Aftermath",
+      "paragraphs": [
+        "In January 1889, at age 44, Nietzsche suffered a sudden neurological collapse that left him unable to speak or think clearly. He spent the last eleven years under the care of his mother and later his sister, Elisabeth, until his death on 25 August 1900. During those final years his original manuscripts were edited by Elisabeth, who reshaped them to fit her own nationalist agenda – a distortion that later linked Nietzsche unfairly to fascism.",
+        "Scholars such as Walter Kaufmann and R. J. Hollingdale later rescued Nietzsche’s reputation by publishing corrected editions. Their work showed that Nietzsche himself opposed antisemitism and nationalism, despite the way his sister’s versions had been used."
+      ]
+    },
+    {
+      "heading": "Key Ideas in Plain Language",
+      "paragraphs": [
+        "Nietzsche questioned the idea of a single, objective truth. He argued that every person sees the world from a particular perspective – like how a taxi driver in Johannesburg experiences rush hour differently from a commuter on a train. This “perspectivism” suggests that truth is always tied to the viewpoint of the knower.",
+        "He also critiqued Christian morality, calling it a “slave morality” that values humility and meekness because the powerless needed a way to feel superior. In contrast, he praised a “master morality” that affirms strength, creativity and the will to shape one’s own values. The famous line “God is dead” captures his sense that traditional religion no longer provides meaning for many people."
+      ]
+    },
+    {
+      "heading": "From Übermensch to Eternal Return",
+      "paragraphs": [
+        "One of Nietzsche’s most talked‑about concepts is the Übermensch, or “over‑human”. He imagined a future individual who creates new values rather than following inherited ones – think of a chef who invents a completely new braai style instead of copying the old recipe. This figure is meant to overcome the nihilism that follows the “death of God”.",
+        "Another striking idea is the eternal return: the claim that every event will repeat itself infinitely. While it sounds like a sci‑fi plot, Nietzsche used it as a test – if you could gladly live the same life over and over, you are living authentically."
+      ]
+    },
+    {
+      "heading": "Why Nietzsche Still Matters",
+      "paragraphs": [
+        "Today, Nietzsche’s thoughts echo in existentialism, post‑modernism and even pop culture. The phrase “God is dead” appears on T‑shirts, while the Übermensch shows up in superhero stories that celebrate self‑made heroes. Philosophers still debate his perspectivism when discussing how media bias shapes public opinion.",
+        "In South Africa, his critique of herd morality can be seen in debates about conformity versus innovation – whether we follow the crowd during load‑shedding or find creative ways to generate our own power. Nietzsche invites us to ask: whose values are we living by, and can we create our own?"
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these roles did Nietzsche hold before becoming a full‑time writer?",
+    "options": [
+      "University professor",
+      "Railway engineer",
+      "Medical doctor"
+    ],
+    "answer": 0,
+    "explain": "He was appointed Professor of Classical Philology at the University of Basel at age 24."
+  },
+  "bigNumber": {
+    "value": "24",
+    "label": "Nietzsche became a university professor at just twenty‑four years old."
+  },
+  "mythFact": {
+    "myth": "Nietzsche was a Nazi supporter.",
+    "fact": "His sister edited his work to fit nationalist ideas; Nietzsche himself opposed antisemitism and nationalism."
+  },
+  "didYouKnow": "Nietzsche composed music for voice, piano and violin from the age of fourteen, though his pieces were harshly criticized by contemporaries like Richard Wagner.",
+  "rememberIt": "Nietzsche urges us to make our own values, not just inherit them.",
+  "recall": [
+    {
+      "q": "What famous phrase did Nietzsche use to describe the decline of traditional religion?",
+      "a": "He said “God is dead.”"
+    },
+    {
+      "q": "Which concept describes a future individual who creates new values?",
+      "a": "The Übermensch."
+    },
+    {
+      "q": "What health event ended Nietzsche’s productive writing career?",
+      "a": "A neurological collapse in 1889."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nietzsche187a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Nietzsche187a",
+    "credit": "Friedrich Hermann Hartmann",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Villa_Silberblick.jpg/1920px-Villa_Silberblick.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Villa Silberblick",
+      "credit": "Carl Novator",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Silberblick.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/R%C3%B6cken_%28L%C3%BCtzen%29%2C_the_grave_of_Friedrich_Nietzsche.jpg/1920px-R%C3%B6cken_%28L%C3%BCtzen%29%2C_the_grave_of_Friedrich_Nietzsche.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Röcken (Lützen), the grave of Friedrich Nietzsche",
+      "credit": "Dguendel",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B6cken_(L%C3%BCtzen),_the_grave_of_Friedrich_Nietzsche.jpg"
+    }
+  ],
+  "source": {
+    "title": "Friedrich Nietzsche",
+    "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+  }
+}
