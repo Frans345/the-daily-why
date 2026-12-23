@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "section": "philosophy",
+  "slug": "why-john-stuart-mill-still-matters",
+  "category": "19th century",
+  "title": "Why John Stuart Mill Still Matters",
+  "hook": "Imagine a 19th‑century thinker who argued that the best society lets you speak your mind, vote, and even share the kitchen table with women as equals. That was John Stuart Mill.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Precocious Child of London",
+      "paragraphs": [
+        "John Stuart Mill was born on 20 May 1806 in a modest house on Rodney Street, then on the edge of London. His father, James Mill, was a Scottish philosopher and economist who wanted to mould his son into a brilliant mind for the cause of utilitarianism – the idea that actions are right if they promote the greatest happiness for the greatest number.",
+        "From the age of three Mill was learning Greek, and by eight he could recite Aesop’s fables, read Herodotus, and discuss Plato’s dialogues. He also studied Latin, Euclid’s geometry and algebra, and even taught the younger children of the household. This intense schooling was meant to keep him away from ordinary playmates, a decision that later left him feeling isolated."
+      ]
+    },
+    {
+      "heading": "A Crisis and a Turn Toward Beauty",
+      "paragraphs": [
+        "When Mill turned twenty, he fell into a deep depression and even thought about ending his life. He wondered whether a perfectly just society would ever make him happy. The turning point came when he read the poetry of William Wordsworth, which showed him that beauty could stir compassion and joy.",
+        "This experience softened Mill’s earlier, more rigid utilitarian outlook inherited from his father. He began to see that human happiness was not just a tally of pleasures but also involved emotions, art, and personal fulfillment. The shift helped him later argue for freedoms that protect individual expression, not just economic efficiency."
+      ]
+    },
+    {
+      "heading": "Liberty, the Harm Principle, and Women’s Rights",
+      "paragraphs": [
+        "Mill’s most famous work, *On Liberty* (1859), defends the idea that individuals should be free to act however they wish unless their actions cause harm to others. He called this the “harm principle.” Think of a braai in a suburb where neighbours can grill their meat, but they must keep the fire away from the shared garden to avoid damage – that’s the principle in everyday life.",
+        "Beyond personal freedom, Mill championed gender equality. Together with his wife Harriet, he co‑authored *The Subjection of Women* (1869), arguing that society would be richer if women could vote, work, and own property. In the South African context, imagine a township council where both men and women sit side by side, shaping decisions about water and electricity – a vision Mill would have applauded."
+      ]
+    },
+    {
+      "heading": "Politics, Economics, and Early Socialism",
+      "paragraphs": [
+        "Mill entered Parliament as a Liberal Party member and pushed for reforms such as proportional representation, which would give smaller parties a fairer chance at seats. He also supported labour organisations and farm cooperatives, ideas that hint at early market socialism – a blend of free markets with social safety nets.",
+        "Although he started as a disciple of Jeremy Bentham’s utilitarianism, Mill later questioned Bentham’s “psychological egoism,” the claim that people act only out of self‑interest. Influenced by the French sociologist Auguste Comte, Mill began to view humans as socially complex beings whose motives include empathy, art, and community."
+      ]
+    },
+    {
+      "heading": "Why Mill Still Shows Up Today",
+      "paragraphs": [
+        "Mill’s ideas echo in modern debates about free speech, gender equality, and voting systems. The UK Liberal Democrats still pass a copy of *On Liberty* to their leader as a symbolic reminder of his legacy. In South Africa, the Constitution’s Bill of Rights reflects Mill’s harm principle by protecting speech while limiting hate speech that harms others.",
+        "His blend of individual liberty with concern for the common good also informs contemporary discussions on how to balance personal freedom with public health measures, such as during load‑shedding emergencies where one’s right to use electricity meets the need to protect the grid for everyone."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of Mill’s writings introduced the famous “harm principle”?",
+    "options": [
+      "On Liberty",
+      "Utilitarianism",
+      "The Subjection of Women"
+    ],
+    "answer": 0,
+    "explain": "The principle that people may act freely unless they harm others appears in Mill’s 1859 essay *On Liberty*."
+  },
+  "bigNumber": {
+    "value": "1806",
+    "label": "The year Mill was born, marking the start of a life that would shape liberal thought."
+  },
+  "mythFact": {
+    "myth": "Mill was a cold, calculating economist.",
+    "fact": "He later embraced poetry, beauty, and emotional wellbeing as part of human happiness."
+  },
+  "didYouKnow": "Mill once saved the manuscript of Thomas Carlyle’s *The French Revolution* by paying the writer for the lost pages after a housemaid used them as tinder.",
+  "rememberIt": "Freedom is good until it hurts someone else.",
+  "recall": [
+    {
+      "q": "What principle says you can act freely unless you harm others?",
+      "a": "The harm principle."
+    },
+    {
+      "q": "Which work did Mill co‑author with his wife Harriet?",
+      "a": "The Subjection of Women."
+    },
+    {
+      "q": "What political reform did Mill support that gives smaller parties a fair chance?",
+      "a": "Proportional representation."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "John Stuart Mill by London Stereoscopic Company, c1870",
+    "credit": "London Stereoscopic Company",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/John_Stuart_Mill%2C_Vanity_Fair%2C_1873-03-29.jpg/1920px-John_Stuart_Mill%2C_Vanity_Fair%2C_1873-03-29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "John Stuart Mill, Vanity Fair, 1873-03-29",
+      "credit": "Leslie Ward",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill,_Vanity_Fair,_1873-03-29.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/JohnStuartMill.jpg/1920px-JohnStuartMill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "JohnStuartMill",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnStuartMill.jpg"
+    }
+  ],
+  "source": {
+    "title": "John Stuart Mill",
+    "url": "https://en.wikipedia.org/wiki/John_Stuart_Mill"
+  }
+}

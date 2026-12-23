@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "section": "sport",
+  "slug": "why-the-green-jacket-means-more-than-a-prize",
+  "category": "Golf",
+  "title": "Why the Green Jacket Means More Than a Prize",
+  "hook": "When Tiger Woods lifted the emerald jacket in 2001, he wasn’t just celebrating a win – he was joining a tradition that began with a retired champion’s dream.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Dream Grows on an Old Nursery",
+      "paragraphs": [
+        "Bobby Jones, the 1930 Grand Slam hero, wanted a place to play after hanging up his clubs. He found a former indigo plantation that had become a plant nursery in 1857, and declared, “Perfect!” The land was turned into Augusta National, opening in 1933 with the help of architect Alister MacKenzie.",
+        "Jones and his business partner Clifford Roberts soon faced a setback: the USGA refused to let them host the U.S. Open in the hot Georgia spring. Rather than give up, they created their own tournament, the Augusta National Invitation, in 1934. The first champion, Horton Smith, won $1,500 – paid by 17 club members who each chipped in because the club was still in debt."
+      ]
+    },
+    {
+      "heading": "From Invitation to the Masters",
+      "paragraphs": [
+        "The early field was tiny – only close friends of Jones – and even the chairs for spectators were borrowed from local funeral homes. Yet the event survived, and by 1939 the name “Masters Tournament” was official. Unlike the other majors that wander from course to course, the Masters stayed put at Augusta, giving it a unique sense of place.",
+        "Because the tournament is an invitational, the field stays smaller than the Open or the PGA Championship. That exclusivity adds to the aura: you have to be invited, you have to play the same hallowed fairways every April, and you have to earn the chance to wear the green jacket."
+      ]
+    },
+    {
+      "heading": "The Green Jacket: More Than a Piece of Cloth",
+      "paragraphs": [
+        "Since 1949 the champion receives a jacket in Pantone 342C – the exact shade known as “Augusta Green”. It isn’t a trophy you can display on a shelf; it’s a garment you wear for a year, then return to the clubhouse’s cloakroom where hundreds of former champions’ jackets hang side by side.",
+        "Only a first‑time winner and the reigning champion may take the jacket off the club grounds. If you win again, you keep the same jacket unless you need a new fit. This ritual ties every champion, from Jack Nicklaus to South Africa’s own Gary Player, to the same thread of history."
+      ]
+    },
+    {
+      "heading": "Moments That Made the Masters Legendary",
+      "paragraphs": [
+        "Gene Sarazen’s 1935 double‑eagle on the 15th hole – a shot that landed in the cup from the fairway – was called the “shot heard ’round the world”. It gave him the lead and a 36‑hole playoff win, and Roberts later claimed it “put the Masters in business”.",
+        "Fast forward to 2001: Tiger Woods birdied the final hole, sealing his fourth Masters title. The crowd erupted, but the real picture was Woods slipping the green jacket over his shoulders, joining a line that includes his idol, Jack Nicklaus, who still holds the record with six wins."
+      ]
+    },
+    {
+      "heading": "Why the Masters Still Matters",
+      "paragraphs": [
+        "Every April, the world watches as the world’s best line up on the same 18 holes that Jones once walked as a teenager. The traditions – the Champions Dinner, the honorary tee‑shots, the Par‑3 contest – create a continuity that no other major can match.",
+        "For South African fans, Gary Player’s 1961 win was more than a trophy; it proved that a player from the other side of the world could conquer the most exclusive American tournament. Today, his green jacket sits beside those of newer South African stars, reminding us that the Masters is as much about heritage as it is about the game itself."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which player’s spectacular 1935 shot is credited with saving the early Masters from financial ruin?",
+    "options": [
+      "Horton Smith",
+      "Gene Sarazen",
+      "Jack Nicklaus"
+    ],
+    "answer": 1,
+    "explain": "Sarazen’s double‑eagle on the 15th hole captured worldwide attention and helped boost attendance."
+  },
+  "bigNumber": {
+    "value": "6",
+    "label": "Jack Nicklaus’s record six Masters victories, spanning 23 years (1963‑1986)."
+  },
+  "mythFact": {
+    "myth": "The Masters has always been called the Masters Tournament.",
+    "fact": "The name was officially adopted in 1939; earlier it was the Augusta National Invitation Tournament."
+  },
+  "didYouKnow": "The first Champions Dinner in 1952 was started by Ben Hogan and is still a private, invitation‑only feast for past champions.",
+  "rememberIt": "The green jacket links every Masters champion across generations.",
+  "recall": [
+    {
+      "q": "Where is the Masters Tournament always played?",
+      "a": "At Augusta National Golf Club in Augusta, Georgia."
+    },
+    {
+      "q": "Who co‑designed Augusta National with Bobby Jones?",
+      "a": "Alister MacKenzie."
+    },
+    {
+      "q": "What unique rule applies to the champion’s green jacket?",
+      "a": "The winner must return it to the clubhouse after one year, though it remains his personal property."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jack_Nicklaus_-_DPLA_-_c3744982c8d746cacdf950282b6f014b.jpg/1920px-Jack_Nicklaus_-_DPLA_-_c3744982c8d746cacdf950282b6f014b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Jack Nicklaus",
+    "credit": "David E. Lucas",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Nicklaus_-_DPLA_-_c3744982c8d746cacdf950282b6f014b.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/JackNicklaus2006MastersPar3.jpg/1920px-JackNicklaus2006MastersPar3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "JackNicklaus2006MastersPar3",
+      "credit": "pocketwiley",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JackNicklaus2006MastersPar3.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hole_16_-_Redbud_%2817050741187%29.jpg/1920px-Hole_16_-_Redbud_%2817050741187%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Hole 16 - Redbud (17050741187)",
+      "credit": "Ryan Schreiber",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hole_16_-_Redbud_(17050741187).jpg"
+    }
+  ],
+  "source": {
+    "title": "Masters Tournament",
+    "url": "https://en.wikipedia.org/wiki/Masters_Tournament"
+  }
+}

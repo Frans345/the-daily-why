@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "section": "general",
+  "slug": "why-birds-take-the-long-way-home",
+  "category": "Nature and animals",
+  "title": "Why Birds Take the Long Way Home",
+  "hook": "Every spring you hear the hum of wings overhead, but few realize the epic journeys those birds are on.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Two‑Way Ticket of the Sky",
+      "paragraphs": [
+        "Bird migration is simply a twice‑a‑year shuffle between breeding and wintering grounds. Most species travel between the north, where they raise their young in warm summer days, and the south, where milder winters keep food available. Think of it like a commuter train that runs north in the spring and heads back south when the evenings grow cold.",
+        "The pattern is strikingly regular: birds leave their nesting sites when daylight stretches, arrive at feeding‑rich breeding grounds, then turn around as days shorten. In the Southern Hemisphere the directions flip, but the idea stays the same – move to where the sun shines longest and where food is plentiful."
+      ]
+    },
+    {
+      "heading": "How Far Do They Go?",
+      "paragraphs": [
+        "About 1,800 of the world’s 10,000 bird species are long‑distance migrants, and some truly extraordinary distances are covered. The Arctic tern holds the record, flying from the Arctic to the Antarctic and back each year – a round‑trip that tops any human road trip. Albatrosses, members of the tubenose family, can circle the globe over the southern oceans, while Manx shearwaters trek roughly 14,000 km (8,700 mi) between their northern breeding islands and the Southern Ocean.",
+        "Even shorter journeys matter. Many birds perform altitudinal migrations, climbing up mountain slopes in summer and descending to valleys when winter freezes the peaks. The Andes and Himalayas host countless such seasonal climbs, a bit like a mountain‑town resident moving to the city for work and back again each year."
+      ]
+    },
+    {
+      "heading": "What Guides Them?",
+      "paragraphs": [
+        "The primary cue for timing is day length. As sunrise arrives earlier in spring, birds sense the longer daylight and know it’s time to head north. Navigation, however, is a more complex orchestra. Birds use the Sun’s position during the day, the stars at night, and even the Earth’s magnetic field as an invisible compass.",
+        "Scientists also suspect that many species carry a mental map of their routes, built up over generations. This map helps them find stop‑over sites where they can refuel – much like a driver stopping at a service station on a long highway. Without these safe havens, the journey would be far riskier."
+      ]
+    },
+    {
+      "heading": "Risks, Rewards, and the Odd History",
+      "paragraphs": [
+        "Migration is not a leisurely cruise. Birds face predators such as Eleonora’s falcon, which times its breeding to coincide with the autumn passage of south‑bound migrants, feeding its chicks on the passing birds. Even bats join the feast, hunting nocturnal migrants on the wing. Concentrated stop‑over sites also become hotspots for parasites and diseases, forcing migrants to mount stronger immune responses.",
+        "Humans have long tried to explain these movements. Ancient Greeks, like Aristotle, thought swallows hibernated in the cold, a belief that lingered into the 19th century. It wasn’t until the late 1700s that naturalists such as Gilbert White and Thomas Bewick began to accept true migration, backed by observations of swallows flying north over the Mediterranean. A famous early clue came in 1822 when a German stork was found with an African arrow lodged in its leg – the “Pfeilstorch” – proving that some birds travel continents."
+      ]
+    },
+    {
+      "heading": "Partial Migration and Leap‑Frog Tricks",
+      "paragraphs": [
+        "Not every population of a species migrates. In “partial migration,” some individuals stay put while others travel. This is common in Australia, where roughly a third of passerine species and almost half of non‑passerine birds show mixed strategies. The migratory fraction usually lives at higher latitudes and heads south for winter, while their lower‑latitude cousins remain year‑round.",
+        "A related phenomenon is “leap‑frog migration.” Birds that breed far north may skip over nearer, non‑migratory populations and winter even farther south. Conversely, “chain migration” sees populations sliding gradually north‑south without crossing each other, like a line of commuters boarding successive train cars."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these birds holds the record for the longest round‑trip migration each year?",
+    "options": [
+      "Arctic tern",
+      "European robin",
+      "African grey parrot"
+    ],
+    "answer": 0,
+    "explain": "The Arctic tern travels from the Arctic to the Antarctic and back, covering the greatest annual distance of any bird."
+  },
+  "bigNumber": {
+    "value": "14,000 km",
+    "label": "Approximate distance Manx shearwaters migrate between northern breeding sites and the Southern Ocean."
+  },
+  "mythFact": {
+    "myth": "Swallows hibernate during winter.",
+    "fact": "Swallows actually migrate to warmer regions; the hibernation idea persisted until the late 18th century."
+  },
+  "didYouKnow": "Micronesian and Polynesian navigators have been watching bird migrations for over 3,000 years, using the birds’ movements to locate distant islands.",
+  "rememberIt": "Birds move twice a year, guided by daylight and a built‑in compass, to find food and safe breeding grounds.",
+  "recall": [
+    {
+      "q": "What is the main environmental cue that triggers birds to start their migration?",
+      "a": "Changes in day length, or how long daylight lasts."
+    },
+    {
+      "q": "Name one predator that times its breeding to take advantage of migrating birds.",
+      "a": "Eleonora’s falcon."
+    },
+    {
+      "q": "What does ‘partial migration’ mean?",
+      "a": "Only some individuals of a species migrate while others stay resident."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Waders_in_flight_Roebuck_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Waders in flight Roebuck Bay",
+    "credit": "Mdk572",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waders_in_flight_Roebuck_Bay.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Vulture_19o05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Vulture 19o05",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vulture_19o05.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_natural_terrace_of_Mount_Dinnammare_on_the_Strait_of_Messina%2C_sicily_.JPG/1920px-The_natural_terrace_of_Mount_Dinnammare_on_the_Strait_of_Messina%2C_sicily_.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The natural terrace of Mount Dinnammare on the Strait of Messina, sicily",
+      "credit": "Fediona",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_natural_terrace_of_Mount_Dinnammare_on_the_Strait_of_Messina,_sicily_.JPG"
+    }
+  ],
+  "source": {
+    "title": "Bird migration",
+    "url": "https://en.wikipedia.org/wiki/Bird_migration"
+  }
+}
