@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-24",
+  "section": "sport",
+  "slug": "why-a-cricket-run-isn-t-just-a-run",
+  "category": "Cricket",
+  "title": "Why a Cricket Run Isn’t Just a Run",
+  "hook": "Imagine a single swap of ends on a 22‑yard strip deciding a match. That tiny foot‑step is the heart of cricket’s scoring mystery.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "The Moment That Made the Rule Famous",
+      "paragraphs": [
+        "It was the 2019 Cricket World Cup final at Lord’s. England and New Zealand were tied after 50 overs each, and the match went to a dramatic super‑over. In the final ball of England’s second over, Ben Stokes struck the ball high into the air. It seemed a simple six, but the ball bounced off the boundary rope, rolled back onto the field, and the batters kept running. The umpires ruled that the ball had touched the boundary, so the runs counted only up to the point of contact, not the extra two runs from the bounce‑back. That split‑second decision hinged on a rule most fans only hear about in passing: the boundary‑ball rule."
+      ]
+    },
+    {
+      "heading": "What the Boundary‑Ball Rule Actually Says",
+      "paragraphs": [
+        "In cricket, a boundary is worth either four runs (if the ball hits the ground before crossing the rope) or six runs (if it clears the rope on the full). If the ball touches the rope or the ground beyond it and then comes back into play, the batting side only gets the runs completed before the ball touched the boundary. Any runs attempted after that point are cancelled. Think of it like a taxi ride: you pay the fare once you cross the city limit, even if the driver turns back and drops you off a few streets later.",
+        "The rule is written in the Laws of Cricket as Law 19.7. It exists to prevent endless running after a ball has technically left the field of play. Without it, a ball that ricochets off the fence could lead to chaotic, endless sprinting, turning a neat sport into a marathon of footwork."
+      ]
+    },
+    {
+      "heading": "Why the Rule Matters More Than You Think",
+      "paragraphs": [
+        "The 2019 final showed how a single boundary decision can change a tournament’s fate. England’s extra run from the bounce‑back would have given them a higher total, potentially avoiding the super‑over altogether. Instead, the match went to the rarest of cricket spectacles, and England eventually won on a boundary count‑back – a method that looks at how many boundaries each side hit during the match. That method itself exists because the boundary rule creates a clear, countable metric.",
+        "Beyond finals, the rule influences everyday tactics. Batsmen often aim to hit the ball just short of the rope, allowing them to run a few quick singles before the fielders retrieve it. Bowlers, meanwhile, try to force a mistimed shot that will glance off the fence, knowing the batting side can’t add extra runs after the touch. It’s a subtle chess game that adds a layer of strategy comparable to deciding whether to take a shortcut through a busy market or stick to the main road."
+      ]
+    },
+    {
+      "heading": "A Little History: From Village Greens to Global Laws",
+      "paragraphs": [
+        "Cricket’s earliest recorded match dates back to a 1598 court case in Guildford, where boys were accused of playing “creckett” on a school field. Back then, the game was far simpler: under‑arm bowling, a low two‑stump wicket, and runs counted by notching tally sticks. As the sport spread across the British Empire, the need for standardized rules grew, leading to the formation of the Marylebone Cricket Club (MCC) in 1787. The MCC still maintains the Laws of Cricket, including the boundary rule, which was formalised in the 20th century as fields became larger and stadiums added permanent ropes.",
+        "The rule also reflects cricket’s evolution from a children’s pastime to a professional spectacle. Early matches were played on open fields with no defined edges, so the concept of a “boundary” didn’t exist. When fenced grounds became the norm in the 1800s, officials introduced a clear line to mark the field’s limits, and with it, the need to decide what happens when the ball touches that line and then re‑enters play."
+      ]
+    },
+    {
+      "heading": "How You Can Spot the Rule in Action",
+      "paragraphs": [
+        "Next time you watch a game, keep an eye on the rope. When a ball hits the fence and bounces back, the umpire will signal a boundary with both arms raised. If the batsmen keep running, you’ll hear the crowd’s mixed reaction – some cheering the effort, others reminding the players that the runs after the touch won’t count. The scoreboard will update instantly, adding only the runs completed before the touch.",
+        "Even at a local club, you can try it yourself. Set up a makeshift boundary with a piece of string or a garden fence. Hit the ball so it strikes the rope and rolls back. Count how many runs you completed before the touch, then stop. The simplicity of the experiment mirrors the elegance of the rule: a clear line, a single decision, and a fair outcome for both sides."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What happens to runs scored after a ball touches the boundary rope and then rolls back into play?",
+    "options": [
+      "They are added to the total as extra runs",
+      "They are cancelled and only runs before the touch count",
+      "The batting side can choose to keep them or not"
+    ],
+    "answer": 1,
+    "explain": "The Law of Cricket states that once the ball touches the boundary, any subsequent runs are void."
+  },
+  "bigNumber": {
+    "value": "6",
+    "label": "A six is the maximum runs from a single hit, awarded when the ball clears the boundary without touching the ground."
+  },
+  "mythFact": {
+    "myth": "If the ball bounces off the boundary rope, you still get six runs.",
+    "fact": "Only a ball that clears the rope on the full counts as six; a bounce nullifies extra runs."
+  },
+  "didYouKnow": "The term ‘boundary’ was first used in official cricket rules in 1900, coinciding with the construction of permanent fenced stadiums.",
+  "rememberIt": "A boundary touch stops the run count – only runs before the touch count.",
+  "recall": [
+    {
+      "q": "What law governs the boundary‑ball rule?",
+      "a": "Law 19.7 of the Laws of Cricket."
+    },
+    {
+      "q": "Why was the boundary rule introduced?",
+      "a": "To prevent endless running after the ball leaves the field of play."
+    },
+    {
+      "q": "How many runs is a ball worth if it clears the rope without touching the ground?",
+      "a": "Six runs."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Historical_cricket_bat_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Historical cricket bat art",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historical_cricket_bat_art.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Highgate_Cricket_Club_manual_scoreboard_detail_at_Crouch_End%2C_London_1.jpg/1920px-Highgate_Cricket_Club_manual_scoreboard_detail_at_Crouch_End%2C_London_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Highgate Cricket Club manual scoreboard detail at Crouch End, London 1",
+      "credit": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highgate_Cricket_Club_manual_scoreboard_detail_at_Crouch_End,_London_1.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Francis_Cotes_-_The_young_cricketer_%281768%29.jpg/1920px-Francis_Cotes_-_The_young_cricketer_%281768%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Young Cricketer – Portrait of Lewis Cagelabel QS:Len,\"The Young Cricketer – Portrait of Lewis Cage\"",
+      "credit": "Francis Cotes",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Cotes_-_The_young_cricketer_(1768).jpg"
+    }
+  ],
+  "source": {
+    "title": "Cricket",
+    "url": "https://en.wikipedia.org/wiki/Cricket"
+  }
+}

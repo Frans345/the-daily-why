@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "section": "general",
+  "slug": "why-plastic-can-be-bent-melted-and-never-gets-tired",
+  "category": "How things work",
+  "title": "Why Plastic Can Be Bent, Melted and Never Gets Tired",
+  "hook": "Ever notice how a water bottle snaps back into shape after you squeeze it, while a wooden spoon stays broken? The secret lies in the chemistry of plastic.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What Makes Plastic Plastic",
+      "paragraphs": [
+        "Plastic gets its name from the Greek word meaning “capable of being shaped.” At the molecular level, most plastics are long chains of carbon atoms called polymers. Think of each chain as a string of LEGO bricks – the bricks are the repeating units, or monomers, and the string is the backbone that holds them together.",
+        "Attached to this backbone are side chains, like tiny flags hanging off the LEGO string. The size and chemistry of these side chains decide whether the plastic feels hard like a bottle cap or flexible like a cling film. Because the chains can slide past each other when you apply force, the material can be molded, extruded, or pressed into countless shapes."
+      ]
+    },
+    {
+      "heading": "Thermoplastics vs. Thermosets – The Heat Test",
+      "paragraphs": [
+        "When you heat a plastic, not all of them behave the same. Thermoplastics, such as polyethylene (the material in most grocery bags), soften when heated and can be reshaped over and over. Imagine a chocolate bar that melts in your hand and then hardens again when it cools – that’s a thermoplastic in action.",
+        "Thermosetting plastics, like the old Bakelite used for telephone casings, undergo a one‑time chemical change when heated. After they set, reheating them makes them decompose rather than melt. This is why a baked clay pot never turns back into soft clay, just as a cured epoxy never becomes liquid again."
+      ]
+    },
+    {
+      "heading": "From Packaged Snacks to City Pipes",
+      "paragraphs": [
+        "Around 40 % of all plastic produced ends up as packaging – the clear cling film on a loaf of bread, the PET bottle for your soda, or the bubble wrap protecting a new phone. Another 20 % goes into building and construction: PVC pipes, vinyl siding, and even the flexible tubing that carries water to our taps.",
+        "In South Africa, you’ll see plastic in everyday life from the sturdy water tanks on a braai site to the lightweight panels used in new housing projects. Its low weight and resistance to corrosion make it ideal for these jobs, saving both money and labour."
+      ]
+    },
+    {
+      "heading": "The Scale of Production – A Global Perspective",
+      "paragraphs": [
+        "Since the first fully synthetic plastic, Bakelite, was invented in 1907, we have made about 9.2 billion metric tons of plastic up to 2017. More than half of that amount was produced after 2004, showing how quickly our reliance has grown.",
+        "In 2023 alone, over 400 million metric tons were made – enough to wrap the Earth’s equator more than 1 000 times. If current trends continue, annual production could top 1.3 billion tons by 2060. That’s roughly 50 kg of new plastic for every person on the planet each year."
+      ]
+    },
+    {
+      "heading": "The Dark Side – Why Plastic Persists",
+      "paragraphs": [
+        "Plastics are praised for durability, but that same durability means they decompose very slowly in nature. Most of the plastic we throw away never gets reused; less than 10 % is recycled, and about 14 % is incinerated. The rest lingers in landfills or drifts into oceans, breaking down into micro‑plastics that are hard to clean up.",
+        "Even though plastic can be made from renewable resources like polylactic acid, the overwhelming majority still comes from petroleum and natural gas. This reliance ties the material to fossil‑fuel extraction and adds another layer to the environmental puzzle."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of these plastics can be melted and reshaped many times?",
+    "options": [
+      "Bakelite",
+      "Polyethylene",
+      "Epoxy resin"
+    ],
+    "answer": 1,
+    "explain": "Polyethylene is a thermoplastic, so it softens with heat and can be remolded repeatedly, unlike thermosets such as Bakelite or epoxy."
+  },
+  "bigNumber": {
+    "value": "400 million metric tons",
+    "label": "Plastic produced worldwide in just 2023 – enough to circle the globe over a thousand times."
+  },
+  "mythFact": {
+    "myth": "All plastic is made from oil and gas.",
+    "fact": "While most plastics come from petroleum, a growing minority are produced from renewable resources like polylactic acid."
+  },
+  "didYouKnow": "The word “plastic” comes from the ancient Greek ‘plastikos’, meaning ‘capable of being shaped’, a definition that still fits modern polymers perfectly.",
+  "rememberIt": "Plastic’s strength and flexibility come from long carbon chains that can slide and reshape under heat.",
+  "recall": [
+    {
+      "q": "What percentage of global plastic use is for packaging?",
+      "a": "About 40 %."
+    },
+    {
+      "q": "Name one key difference between thermoplastics and thermosets.",
+      "a": "Thermoplastics can be melted and reshaped repeatedly, while thermosets harden permanently after one heating."
+    },
+    {
+      "q": "How much plastic is produced per person each year worldwide?",
+      "a": "Roughly 50 kg per person."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Plastic_household_items.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Plastic household items",
+    "credit": "ImGz",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plastic_household_items.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Registered_Mail_Royal_Mail_-_Great_Britain-Germany_2017_-_envelope_front_side.jpg/1920px-Registered_Mail_Royal_Mail_-_Great_Britain-Germany_2017_-_envelope_front_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Registered Mail Royal Mail - Great Britain-Germany 2017 - envelope front side",
+      "credit": "Royal Mail",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registered_Mail_Royal_Mail_-_Great_Britain-Germany_2017_-_envelope_front_side.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Red_Polypropylene_Chair_with_Stainless_Steel_Structure.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Red Polypropylene Chair with Stainless Steel Structure",
+      "credit": "Alex Rio Brazil",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Polypropylene_Chair_with_Stainless_Steel_Structure.JPG"
+    }
+  ],
+  "source": {
+    "title": "Plastic",
+    "url": "https://en.wikipedia.org/wiki/Plastic"
+  }
+}
