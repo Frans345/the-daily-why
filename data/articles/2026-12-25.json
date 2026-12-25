@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "section": "general",
+  "slug": "why-your-money-buys-less-over-time",
+  "category": "Money and the economy",
+  "title": "Why Your Money Buys Less Over Time",
+  "hook": "Ever notice how the same grocery bill seems to stretch thinner each year? That's inflation at work, and it’s more than just a number on the news.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "What Inflation Really Means",
+      "paragraphs": [
+        "In everyday talk, inflation is simply the rise in the average price of the things we buy – food, transport, a cup of coffee. Economists measure this with a price index, most commonly the Consumer Price Index (CPI), which tracks a basket of typical goods and services. When the CPI goes up, each rand you hold can buy fewer items – that’s the loss of purchasing power.",
+        "The word “inflation” originally described an increase in the money supply, not price levels. Think of blowing up a balloon: the same amount of air spreads out over a larger volume. When more money circulates in the economy, each unit of currency is a little less dense, and prices tend to rise to reflect that."
+      ]
+    },
+    {
+      "heading": "What Drives Prices Up",
+      "paragraphs": [
+        "There are several engines behind inflation. The most talked‑about is a surge in the money supply – central banks printing more cash or lowering interest rates, which makes borrowing cheap. Another driver is demand shocks: when people suddenly want more of something, like during a holiday season, prices can climb because sellers know buyers are willing to pay more.",
+        "Supply shocks work the other way. If a drought cuts wheat harvests, the limited supply pushes food prices higher, even if the amount of money in the system hasn’t changed. Energy crises are a classic example; when oil becomes scarce, everything that relies on fuel – from transport to plastic – feels the pinch. Finally, expectations matter: if workers and businesses believe prices will keep rising, they may ask for higher wages or raise prices pre‑emptively, creating a self‑fulfilling loop."
+      ]
+    },
+    {
+      "heading": "Good and Bad Sides of a Little Inflation",
+      "paragraphs": [
+        "Moderate inflation isn’t all doom and gloom. A small, steady rise (around 2‑3% per year in many countries) can actually help the economy. It eases the burden of “nominal wage rigidity” – the fact that workers resist cutting their pay even when business slows. With prices slowly climbing, employers can adjust real wages without cutting nominal salaries, helping keep unemployment lower.",
+        "On the flip side, higher inflation raises the cost of holding cash. If you keep money under the mattress, its value erodes, pushing people to spend or invest rather than save. That can fuel asset bubbles, and rapid price hikes can cause uncertainty – businesses may delay expansion, and households might hoard goods, leading to shortages. When inflation spikes dramatically, it can spiral into hyperinflation, where prices double in days or even hours."
+      ]
+    },
+    {
+      "heading": "How Central Banks Keep Inflation Tamed",
+      "paragraphs": [
+        "Most modern economies rely on independent central banks to steer inflation toward a low, stable target – often around 2%. They do this mainly by setting interest rates: higher rates make borrowing expensive, cooling demand; lower rates do the opposite. Open market operations – buying or selling government bonds – also let them add or withdraw money from the banking system.",
+        "Why not aim for zero inflation? A tiny amount of inflation gives the central bank room to cut rates in a recession without hitting the “zero lower bound,” where rates can’t go any lower. This flexibility helps avoid a liquidity trap, a situation where monetary policy loses its power to stimulate the economy. In short, a modest rise in prices is a safety valve that keeps the economic engine running smoothly."
+      ]
+    },
+    {
+      "heading": "A Quick History Lesson",
+      "paragraphs": [
+        "Inflation isn’t a modern invention. The earliest recorded case dates back to Alexander the Great’s empire in 330 BC, when an influx of precious metals altered the value of money. Fast forward to the 16th‑century “price revolution,” driven by massive silver shipments from the Spanish colonies, which lifted European prices for decades.",
+        "The most dramatic episodes appear when governments flood the market with paper money during crises. Germany’s Weimar Republic in the early 1920s saw prices skyrocket so fast that workers needed wheelbarrows of cash to buy a loaf of bread. More recently, Venezuela’s annual inflation hit an eye‑watering 833,997% in October 2018, turning everyday purchases into a race against the clock."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of the following is NOT a common cause of inflation?",
+    "options": [
+      "A sudden surge in consumer demand for a popular product",
+      "A major discovery of new gold reserves that expands the money supply",
+      "A government decision to lower income taxes without changing money supply"
+    ],
+    "answer": 2,
+    "explain": "Lowering taxes can boost demand but does not directly increase the money supply, so it’s not a primary cause of inflation."
+  },
+  "bigNumber": {
+    "value": "833,997 %",
+    "label": "Venezuela’s annual inflation rate in October 2018, the highest recorded in the modern era."
+  },
+  "mythFact": {
+    "myth": "Inflation always means prices go up for everything at the same rate.",
+    "fact": "Inflation measures the average price change; some items may rise faster, others may even fall."
+  },
+  "didYouKnow": "When currency was tied to gold, a new gold find could actually lower the value of money, making all other goods more expensive – the opposite of what we think of as ‘more gold, richer economy.’",
+  "rememberIt": "A modest, steady rise in prices lets economies adjust without freezing the money supply.",
+  "recall": [
+    {
+      "q": "What does the Consumer Price Index (CPI) track?",
+      "a": "It tracks the average price changes of a typical basket of goods and services."
+    },
+    {
+      "q": "Why do central banks prefer low, steady inflation over zero inflation?",
+      "a": "Because it gives them room to cut interest rates during a recession without hitting a zero lower bound."
+    },
+    {
+      "q": "Name one historical event that caused a major inflation surge.",
+      "a": "The influx of silver from Spanish colonies in the 16th century sparked a long‑lasting price rise."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/World_inflation_rate.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "World inflation rate",
+    "credit": "Justin Liu (JJLiu112)",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_inflation_rate.png"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Two_20kr_gold_coins.png/1920px-Two_20kr_gold_coins.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Two 20kr gold coins",
+      "credit": "Anonimski",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_20kr_gold_coins.png"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Restaurant_increasing_prices_by_%241.00_due_to_inflation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Restaurant increasing prices by $1.00 due to inflation",
+      "credit": "Th78blue",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurant_increasing_prices_by_$1.00_due_to_inflation.jpg"
+    }
+  ],
+  "source": {
+    "title": "Inflation",
+    "url": "https://en.wikipedia.org/wiki/Inflation"
+  }
+}

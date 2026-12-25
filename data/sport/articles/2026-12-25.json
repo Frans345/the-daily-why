@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "section": "sport",
+  "slug": "when-a-millisecond-matters-the-story-of-the-photo-finish",
+  "category": "Athletics",
+  "title": "When a Millisecond Matters: The Story of the Photo Finish",
+  "hook": "Imagine watching two sprinters lean forward, noses almost touching the line, and wondering who actually won. The answer often hides in a strip of light that looks more like a barcode than a photograph.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "A Race Too Close to Call",
+      "paragraphs": [
+        "The 1999 World Championships 100‑metre final in Seville is a perfect example. As the starter’s pistol cracked, three athletes surged down the track, each hitting the line within a whisper of each other. The stadium’s giant screen showed a blur, the crowd roared, but the officials could not tell who touched first. In that split‑second, the race hung in limbo, the medals undecided, and the athletes’ faces turned from triumph to anxiety.",
+        "The tension was palpable because the difference was measured in thousandths of a second – far beyond what the human eye can resolve. A single hair’s width on a runner’s toe could decide a gold medal worth millions of dollars in sponsorship. The officials called for the photo‑finish system, a piece of technology that would turn a fleeting moment into a permanent record."
+      ]
+    },
+    {
+      "heading": "How a Photo Finish Works",
+      "paragraphs": [
+        "Unlike a regular camera that captures a whole scene at one instant, a photo‑finish camera uses strip photography. Picture a narrow vertical slit aimed at the finish line, while a film or digital sensor moves past it at the same speed as the racers. Every time a runner’s foot crosses the line, the sensor records a single line of pixels. When you line those slices together, you get a long image that shows time flowing from left to right.",
+        "In the finished picture the background is a solid white strip – the painted line – and each athlete appears as a distorted silhouette. A runner whose torso stays still as they cross will look stretched, while a fast‑moving arm may appear truncated. By reading the time marks printed along the bottom, officials can pinpoint the exact instant each body part passed the line, often to the nearest thousandth of a second."
+      ]
+    },
+    {
+      "heading": "From Film to Digital – A Technological Leap",
+      "paragraphs": [
+        "Early photo‑finish systems were bulky film cameras that snapped 136 images per second. The first known race‑track photos date back to 1890, taken by John Charles Hemment. Those machines were limited – they only captured the winner and required minutes of dark‑room processing. In the 1930s, engineers like Lorenzo Del Riccio introduced the circular‑flow camera, which used a moving slit of film to record each horse in succession, reducing distortion but still needing a dark‑room.",
+        "The real breakthrough arrived with digital sensors. Modern cameras read a single line of a CCD sensor at up to 20,000 frames per second, eliminating any film‑development delay. The image appears on a monitor within seconds, and the timing data is automatically logged. Triggers can be laser beams, photovoltaic cells, or motion sensors, ensuring the camera starts the exact moment a competitor breaks an invisible line. This immediacy is why today’s Olympic finals are decided in front of a live audience without a pause."
+      ]
+    },
+    {
+      "heading": "Why the Photo Finish Still Matters",
+      "paragraphs": [
+        "Even with ultra‑fast electronic timing, the photo finish remains the ultimate arbiter. Electronic sensors can mis‑fire, and in some events – like marathon finishes or wheelchair races – the exact point of contact can be ambiguous. A visual record gives judges a concrete reference that can be reviewed repeatedly, much like a security camera footage of a traffic light.",
+        "Beyond fairness, the photo finish creates iconic moments that fans replay for years. The 2008 Olympic 100‑metre final, where Usain Bolt’s lean was captured in a crisp strip, is still shown on screens worldwide. Those images turn a fleeting victory into a piece of cultural history, allowing anyone – from a child at a school sports day to a seasoned coach – to study the exact mechanics of a winning lean."
+      ]
+    },
+    {
+      "heading": "Every Split Second Has a Story",
+      "paragraphs": [
+        "The next time you watch a sprint, think of the invisible line of light that records each runner’s final breath. It’s similar to the way a barcode scanner reads the tiny bars on a grocery item: a single line of light moves past a fixed point, translating motion into data. In the same way, the photo‑finish camera translates a runner’s speed into a picture we can all understand.",
+        "The technology also reminds us that sport is a blend of human effort and precise measurement. While athletes train their bodies, engineers fine‑tune cameras to capture the tiniest fraction of a second. Together they create moments that are both raw and perfectly measured – a reminder that sometimes the smallest slice of time carries the biggest story."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Before we explained it, what do you think a photo‑finish camera actually records?",
+    "options": [
+      "A single wide‑angle photograph of the whole track",
+      "A series of narrow vertical slices that together show time",
+      "A video that plays in slow motion after the race"
+    ],
+    "answer": 1,
+    "explain": "The camera captures a thin vertical slit over the line and records successive slices, turning time into a single long image."
+  },
+  "bigNumber": {
+    "value": "136 images per second",
+    "label": "Early film‑based photo‑finish cameras could capture this many frames, still fast for the 1940s."
+  },
+  "mythFact": {
+    "myth": "A photo finish is just a high‑speed video.",
+    "fact": "It uses strip photography, recording one line of pixels at a time, not a conventional video."
+  },
+  "didYouKnow": "The first Olympic use of a photo‑finish camera was at the 1912 Stockholm Games in the men's 1500‑metre race.",
+  "rememberIt": "A photo finish turns time into a strip of light, letting us see who truly crossed first.",
+  "recall": [
+    {
+      "q": "What technique does a photo‑finish camera use to record the race?",
+      "a": "Strip photography, capturing a narrow vertical slice over time."
+    },
+    {
+      "q": "Why are photo finishes still used even with electronic timing?",
+      "a": "They provide a visual record that can be reviewed if sensors fail or are ambiguous."
+    },
+    {
+      "q": "What modern sensor speed can digital photo‑finish cameras reach?",
+      "a": "Up to about 20,000 frames per second."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Triple_dead-heat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Triple dead-heat",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triple_dead-heat.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/GGF_Race7d.jpg/1920px-GGF_Race7d.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "GGF Race7d",
+      "credit": "Noah Salzman",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGF_Race7d.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bundesarchiv_Bild_183-1987-0822-034%2C_Sabine_Busch%2C_Cornelia_Ulrich.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Bundesarchiv Bild 183-1987-0822-034, Sabine Busch, Cornelia Ulrich",
+      "credit": "Unknown authorUnknown author",
+      "license": "CC BY-SA 3.0 de",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0822-034,_Sabine_Busch,_Cornelia_Ulrich.jpg"
+    }
+  ],
+  "source": {
+    "title": "Photo finish",
+    "url": "https://en.wikipedia.org/wiki/Photo_finish"
+  }
+}
