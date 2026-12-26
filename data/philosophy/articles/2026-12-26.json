@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-26",
+  "section": "philosophy",
+  "slug": "john-locke-the-blank-slate-of-freedom",
+  "category": "Enlightenment",
+  "title": "John Locke: The Blank Slate of Freedom",
+  "hook": "Imagine a world where your mind starts empty and your government lives only with your consent. That was the radical idea of a 17th‑century English thinker we still hear about today.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who He Was and When",
+      "paragraphs": [
+        "John Locke was born on 29 August 1632 in the small Somerset village of Wrington, England. He grew up during the English Civil War, a time when the country swung between monarchy and parliament, and later lived through the Restoration and the Glorious Revolution of 1688. As a physician and philosopher, he spent most of his adult life in London and Oxford, and died on 28 October 1704."
+      ]
+    },
+    {
+      "heading": "Key Moments in His Life",
+      "paragraphs": [
+        "At age ten, Locke’s father, a Puritan captain in the Parliamentarian cavalry, helped secure a scholarship for his son at Westminster School, a prestigious London academy. This move put Locke in the middle of the political storm, and he later recalled feeling \"in a storm\" himself. Later, after a fifteen‑year stint at Christ Church, Oxford, Locke became a close associate of Lord Shaftesbury, which led to his appointment to government posts and his election as a Fellow of the Royal Society in 1668. When Shaftesbury fell out of favour, Locke spent five years in exile in the Netherlands (1683‑89), where he wrote his most influential works, including the *Two Treatises of Government* and the *Essay Concerning Human Understanding*."
+      ]
+    },
+    {
+      "heading": "Main Beliefs, Plainly Stated",
+      "paragraphs": [
+        "Locke argued that the human mind at birth is a \"blank slate\"—a tabula rasa—shaped only by experience. Think of a fresh loaf of bread: it has no flavour until you add butter, jam, or cheese. Similarly, we acquire ideas through our senses, not because we are born with them. In politics, Locke claimed that legitimate government rests on the consent of the governed. Imagine a braai where everyone agrees on the fire’s size and the meat’s cooking time; if the host keeps changing the rules without asking, the guests have the right to walk away. He also said that people have a natural right to private property when they mix their labour with nature—like a farmer who tills a piece of land and plants crops, turning wild soil into personal food."
+      ]
+    },
+    {
+      "heading": "Why He Still Matters",
+      "paragraphs": [
+        "Locke’s ideas about consent and the right to revolt inspired the language of the American Declaration of Independence in 1776, and they continue to shape modern liberal democracies that protect freedom of religion, speech, and property. His empiricist view that knowledge comes from experience underpins today’s scientific method and education, reminding us that learning is a process of gathering evidence, not just recalling innate truths. In South Africa, the principle that the state should not force anyone into a particular religion echoes in the country’s constitutional guarantee of religious freedom."
+      ]
+    },
+    {
+      "heading": "Everyday Echoes of Locke Today",
+      "paragraphs": [
+        "When you vote in a municipal election, you are exercising Locke’s consent‑based government: the elected council only has authority because you allowed it. Load‑shedding schedules, decided by the electricity board, are another example—if the board repeatedly ignored public input, citizens could demand change, just as Locke argued people could revolt against tyrannical rule. Even the way we think about learning—teachers encouraging experiments and field trips—reflects Locke’s belief that experience builds knowledge."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of Locke’s ideas directly influenced the wording of the 1776 American Declaration of Independence?",
+    "options": [
+      "The right to private property",
+      "Government based on consent of the governed",
+      "The mind as a blank slate"
+    ],
+    "answer": 1,
+    "explain": "Locke’s social‑contract theory, that government exists only with the people’s consent, was echoed in the Declaration’s claim that governments derive \"their just powers from the consent of the governed.\""
+  },
+  "bigNumber": {
+    "value": "1689‑90",
+    "label": "Years when Locke’s major works on tolerance, government, and understanding were published"
+  },
+  "mythFact": {
+    "myth": "Locke invented the idea of private property.",
+    "fact": "Locke argued that property becomes personal when one mixes labour with natural resources, but he did not create the concept."
+  },
+  "didYouKnow": "Locke was a shareholder in the Royal Company of Adventures Trading to Africa, a venture that began trading slaves in 1663.",
+  "rememberIt": "Locke taught that minds start blank and governments need our consent.",
+  "recall": [
+    {
+      "q": "What does Locke mean by \"blank slate\"?",
+      "a": "He meant we are born without innate ideas, learning everything through experience."
+    },
+    {
+      "q": "Which political principle did Locke say people could withdraw from if a ruler became tyrannical?",
+      "a": "The right to consent to government, allowing rebellion against a tyrant."
+    },
+    {
+      "q": "Name one modern South African example that reflects Locke’s idea of consent‑based governance.",
+      "a": "Voting in local elections to choose representatives who serve with the people's consent."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1920px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Portrait of John Locke label QS:Luk,\"Портрет Джона Локка\"label QS:Lru,\"Портрет Джона Локка\"label QS:Len,\"Portrait of John Locke\"",
+    "credit": "Godfrey Kneller",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tomb_of_John_Locke%2C_High_Laver_-_geograph.org.uk_-_5621863.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Tomb of John Locke, High Laver - geograph.org.uk - 5621863",
+      "credit": "David Kemp",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_John_Locke,_High_Laver_-_geograph.org.uk_-_5621863.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tom_Quad%2C_Christ_Church_2004-01-21.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Tom Quad, Christ Church 2004-01-21",
+      "credit": "Toby Ord",
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom_Quad,_Christ_Church_2004-01-21.jpg"
+    }
+  ],
+  "source": {
+    "title": "John Locke",
+    "url": "https://en.wikipedia.org/wiki/John_Locke"
+  }
+}

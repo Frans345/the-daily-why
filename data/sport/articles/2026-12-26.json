@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-26",
+  "section": "sport",
+  "slug": "from-zwide-to-world-cup-glory",
+  "category": "Rugby",
+  "title": "From Zwide to World Cup Glory",
+  "hook": "What does a boy who once worried about his next meal have in common with a trophy that sits on a pedestal in Paris?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A humble start in Zwide",
+      "paragraphs": [
+        "Siya Kolisi grew up in the township of Zwide, where food insecurity was a daily reality and his mother died when he was just 15. Raised mainly by his grandmother, he found a rare escape on the dusty fields of the African Bombers Rugby Club. At 12, a standout performance at a youth tournament earned him a scholarship to Grey Junior School – the first step out of his neighbourhood.",
+        "The move was like getting a ticket onto a commuter train that suddenly headed straight to the city centre. At Grey High School he became a regular in the first XV, and by the time he was playing for Eastern Province at the under‑18 Craven Week, scouts were already noting his relentless work rate."
+      ]
+    },
+    {
+      "heading": "Breaking through to the Springboks",
+      "paragraphs": [
+        "Kolisi’s senior debut for Western Province came at 19, and a year later his Super Rugby performances with the Stormers caught the eye of national selectors. In 2013 he earned his first Springbok cap, becoming the first player from his township to wear the green and gold at senior level. It felt like a braai where the fire finally catches – the heat is on and the whole community gathers around.",
+        "His rise was swift but not without setbacks; a thumb injury kept him out of the Currie Cup final in 2012. Still, his determination turned each obstacle into a stepping stone, and by 2017 he was captaining the Stormers, a role that foreshadowed something even bigger."
+      ]
+    },
+    {
+      "heading": "Making history as captain",
+      "paragraphs": [
+        "In 2018 Kolisi shattered a long‑standing barrier by becoming the first black African to captain the Springboks in a test match. The moment was more than a symbolic first – it was a statement that talent can rise from any corner of the country. Two years later, he lifted the Rugby World Cup in Japan, leading a team that many had doubted could unite under his leadership.",
+        "Four years on, Kolisi repeated the feat in France, becoming only the second captain in men’s international rugby history to win back‑to‑back World Cups, joining New Zealand’s Richie McCaw. The achievement is like winning the same marathon twice, each time against a fresh field of world‑class runners."
+      ]
+    },
+    {
+      "heading": "The injury that threatened a dream",
+      "paragraphs": [
+        "April 2023 seemed to write a different ending. During a United Rugby Championship match against Munster, Kolisi tore his anterior cruciate ligament – a serious knee injury that usually sidelines players for a year. The news sent shockwaves through South African sport; fans wondered if the captain who had just led them to glory would ever play again.",
+        "Yet Kolisi’s recovery was a lesson in resilience. He underwent surgery, followed a grueling rehab programme, and returned to the Springboks just in time to captain the side to another World Cup triumph. His comeback is comparable to a load‑shedding schedule that finally stabilises – the darkness passes and the lights come back brighter than before."
+      ]
+    },
+    {
+      "heading": "Beyond the field",
+      "paragraphs": [
+        "Kolisi’s influence stretches far beyond the try line. In 2021 he was named SA Rugby Player of the Year and received the Order of Ikhamanga in gold for his leadership and promotion of social cohesion. He has used his platform to speak about education, poverty alleviation, and the power of sport to bridge divides.",
+        "His journey from a township to the pinnacle of world sport continues to inspire a new generation of players who now see a clear path from their own backyard to the World Cup podium."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What historic milestone did Siya Kolisi achieve in 2018?",
+    "options": [
+      "He became the first South African to win the Laureus World Sports Award",
+      "He was the first black African appointed as Springbok test captain",
+      "He scored the winning try in a Rugby World Cup final"
+    ],
+    "answer": 1,
+    "explain": "In 2018 Kolisi broke new ground by being named the Springboks’ first black African test captain."
+  },
+  "bigNumber": {
+    "value": "2",
+    "label": "Kolisi is only the second captain ever to win consecutive Rugby World Cups (2019 & 2023)."
+  },
+  "mythFact": {
+    "myth": "The Springboks have always been led by white captains.",
+    "fact": "Siya Kolisi became the first black African test captain in 2018."
+  },
+  "didYouKnow": "Kolisi briefly played for French Top 14 side Racing 92 before returning to South Africa in 2024.",
+  "rememberIt": "From township pitches to world trophies, Kolisi shows talent and perseverance can rewrite history.",
+  "recall": [
+    {
+      "q": "Which two Rugby World Cups did Kolisi captain South Africa to victory?",
+      "a": "2019 and 2023."
+    },
+    {
+      "q": "What serious injury did Kolisi overcome before the 2023 World Cup?",
+      "a": "A torn anterior cruciate ligament."
+    },
+    {
+      "q": "What national honour did Kolisi receive in 2023?",
+      "a": "The Order of Ikhamanga in gold."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Siya_Kolisi_2022.jpg/1920px-Siya_Kolisi_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Siya Kolisi 2022",
+    "credit": "Stefano Delfrate",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siya_Kolisi_2022.jpg"
+  },
+  "gallery": [],
+  "source": {
+    "title": "Siya Kolisi",
+    "url": "https://en.wikipedia.org/wiki/Siya_Kolisi"
+  }
+}
