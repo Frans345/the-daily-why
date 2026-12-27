@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-27",
+  "section": "sport",
+  "slug": "why-the-dogleg-makes-golf-a-puzzle",
+  "category": "Golf",
+  "title": "Why the Dogleg Makes Golf a Puzzle",
+  "hook": "Ever wondered why a hole sometimes bends like a road sign? That twist is called a dogleg, and it changes everything.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Moment the Dogleg Decides a Match",
+      "paragraphs": [
+        "Picture the 2023 Open Championship final round at St Andrews. The leaders stood on the 7th hole, a classic dogleg left. One player, feeling confident, tried to cut the corner with a powerful drive, only to see the ball hug the bunker and lose precious strokes. The other, playing it safe, aimed for the fairway, kept the ball in play and eventually won by two strokes. That single decision on a curved hole swung the tournament.",
+        "In golf, a dogleg is a hole that bends left or right, like a dog's knee. It forces players to choose between a risky shortcut over rough or water, or a longer but safer route around the bend. The choice can add or subtract several strokes, turning a routine round into a strategic battle."
+      ]
+    },
+    {
+      "heading": "What Exactly Is a Dogleg?",
+      "paragraphs": [
+        "A dogleg is simply a hole whose fairway does not run straight from tee to green. If the fairway angles left, it’s a “dogleg left”; if it angles right, a “dogleg right”. Some holes even bend twice – a “double dogleg”. The term comes from the shape of a dog's bent knee, a familiar image for anyone who’s watched a pet navigate a tight turn.",
+        "Think of it like driving down a suburban road that suddenly curves around a park. You can either stay on the main road, taking the longer route, or cut through the park shortcut – which might be quicker but could involve potholes or a steep hill. In golf, the shortcut is often over rough grass, a bunker, or water, and the penalty for mis‑judging it can be severe."
+      ]
+    },
+    {
+      "heading": "How Golfers Decide the Best Line",
+      "paragraphs": [
+        "When faced with a dogleg, players measure the angle, the distance to the green, and the condition of the terrain. A short, gentle bend may invite an aggressive drive that lands near the green, while a sharp turn with a sand bunker guarding the inside corner usually calls for a safer lay‑up shot.",
+        "Modern technology helps: rangefinders give exact distances, and GPS‑enabled carts show the shape of the hole. Yet the ultimate decision still rests on the golfer’s feel – the same way you might decide whether to take a shortcut through a neighbour’s garden when you’re late for a braai."
+      ]
+    },
+    {
+      "heading": "History of the Dogleg on the Course",
+      "paragraphs": [
+        "The dogleg is not a modern invention. Early Scottish courses, laid out on natural dunes and hills, naturally produced bends as designers worked around existing terrain. The famous 18‑hole layout at the Old Course, St Andrews, created in 1764, includes several classic doglegs that have challenged players for over two centuries.",
+        "When golf spread to the United States, designers copied the Scottish tradition. The first 18‑hole American course, built on a sheep farm in Downers Grove, Illinois in 1892, featured doglegs that mimicked the undulating links of Scotland, proving the concept’s lasting appeal."
+      ]
+    },
+    {
+      "heading": "Why the Dogleg Still Matters Today",
+      "paragraphs": [
+        "Even with modern equipment that can launch a ball farther than ever, the dogleg remains a true test of strategy. It rewards creativity, punishes over‑confidence, and adds drama to every round. That’s why tournament organizers preserve classic doglegs and why new courses still incorporate them.",
+        "For everyday players, understanding the dogleg can turn a frustrating round into a satisfying puzzle. It teaches you to weigh risk versus reward, much like deciding whether to load‑shed your washing machine now or wait for a steadier supply of electricity."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What does the term “dogleg” describe in golf?",
+    "options": [
+      "A type of club used for short shots",
+      "A hole that bends left or right",
+      "A special kind of sand bunker"
+    ],
+    "answer": 1,
+    "explain": "The word comes from the shape of a dog's knee, describing a hole that curves."
+  },
+  "bigNumber": {
+    "value": "18",
+    "label": "Standard number of holes on a full golf course, set at St Andrews in 1764."
+  },
+  "mythFact": {
+    "myth": "All golf courses are flat and easy to walk.",
+    "fact": "Courses vary wildly – from seaside links to hilly desert layouts, with doglegs adding extra challenge."
+  },
+  "didYouKnow": "The oldest recorded golf course, Musselburgh Links, was playing as early as 2 March 1672 and is listed by Guinness World Records.",
+  "rememberIt": "A dogleg is a curved hole that forces you to choose risk or safety.",
+  "recall": [
+    {
+      "q": "What is the main strategic choice a golfer faces on a dogleg?",
+      "a": "Whether to cut the corner aggressively or play a safer route around the bend."
+    },
+    {
+      "q": "Where did the 18‑hole standard for golf originate?",
+      "a": "At the Old Course in St Andrews, Scotland, in 1764."
+    },
+    {
+      "q": "What everyday comparison helps explain a dogleg?",
+      "a": "It’s like deciding to take a shortcut through a park versus staying on the main road."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Golfer_swing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Golfer swing",
+    "credit": "Lilrizz",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golfer_swing.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Phoenician-Canyon.jpg/1920px-The_Phoenician-Canyon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Phoenician-Canyon",
+      "credit": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Phoenician-Canyon.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tammer-Golf.jpg/1920px-Tammer-Golf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tammer-Golf",
+      "credit": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tammer-Golf.jpg"
+    }
+  ],
+  "source": {
+    "title": "Golf",
+    "url": "https://en.wikipedia.org/wiki/Golf"
+  }
+}

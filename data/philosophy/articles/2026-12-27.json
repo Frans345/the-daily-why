@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-27",
+  "section": "philosophy",
+  "slug": "why-hobbes-wanted-a-strong-king",
+  "category": "Enlightenment",
+  "title": "Why Hobbes Wanted a Strong King",
+  "hook": "Imagine a world where every neighbour could turn on you at any moment—no police, no courts, just raw survival. That unsettling picture is exactly what Thomas Hobbes saw, and it shaped his ideas about government.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Was Thomas Hobbes?",
+      "paragraphs": [
+        "Thomas Hobbes was born on 5 April 1588 in the small village of Westport, now part of Malmesbury in Wiltshire, England. He grew up after his father, a vicar, left the family following a fight, and was raised by his wealthy uncle, a glove‑maker who could afford a good education. Hobbes studied at Oxford and then earned his degree at Cambridge in 1608, before becoming a tutor for the influential Cavendish family."
+      ]
+    },
+    {
+      "heading": "Key Moments that Shaped His Thinking",
+      "paragraphs": [
+        "One turning point came when Hobbes joined his patron William Cavendish on a grand European tour from 1610 to 1615. In cities like Venice and Florence he met scholars such as Galileo and saw the new scientific way of questioning the world, which pushed him away from the old scholastic teachings of Oxford. Another decisive episode was the English Civil War (1642‑1651). Watching the country split into fighting Parliamentarians and Royalists, Hobbes saw how quickly order could collapse, reinforcing his belief that a powerful sovereign was needed to keep peace."
+      ]
+    },
+    {
+      "heading": "The Core of Hobbes’s Thought",
+      "paragraphs": [
+        "In his 1651 book *Leviathan*, Hobbes argued that without a ruler, humans live in a \"state of nature\" that is essentially a war of all against all. He used the everyday image of a braai where everyone brings their own meat: if there were no one to organise the fire, the grill would quickly become a chaotic mess of burnt meat and angry cooks. Hobbes said that rational people would therefore agree to a social contract—give up some freedoms to a single authority in exchange for safety and order. This sovereign, whether king or parliament, would have absolute power to enforce laws, because any lesser authority would risk slipping back into the chaos he had witnessed."
+      ]
+    },
+    {
+      "heading": "Hobbes’s Ideas in Modern Life",
+      "paragraphs": [
+        "Today you can see Hobbes’s influence whenever a government imposes strict lockdown rules during a pandemic. The logic is similar: citizens accept limits on movement and gatherings so that the collective health—our shared safety—remains intact. In South Africa, the practice of load‑shedding is another example. The national power utility, Eskom, decides when to cut electricity to prevent a total blackout; households accept these temporary inconveniences because they know a total collapse of the grid would be far worse. Hobbes would call this a modern social contract, where the state’s absolute decisions are tolerated for the sake of stability."
+      ]
+    },
+    {
+      "heading": "Why Hobbes Still Matters",
+      "paragraphs": [
+        "Hobbes helped launch modern political philosophy by putting the idea of a social contract into clear, secular terms. His view that government must be strong to prevent disorder influenced later thinkers like John Locke and the framers of the U.S. Constitution, even if they argued for more limited power. Moreover, his work sparked ongoing debates about how much authority a state should have versus individual liberty—a conversation that still animates politics worldwide."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What historical event most directly pushed Hobbes to argue for an absolute sovereign?",
+    "options": [
+      "His travels with the Cavendish family",
+      "The English Civil War",
+      "His meeting with Galileo"
+    ],
+    "answer": 1,
+    "explain": "The brutality of the Civil War convinced Hobbes that only a powerful ruler could stop society’s descent into chaos."
+  },
+  "bigNumber": {
+    "value": "1651",
+    "label": "Year *Leviathan* was published, laying out his social contract theory"
+  },
+  "mythFact": {
+    "myth": "Hobbes was an outright atheist.",
+    "fact": "He was accused of atheism, but his writings still engaged with theological arguments."
+  },
+  "didYouKnow": "Hobbes produced the first English translation of Thucydides directly from the Greek, publishing it in 1628.",
+  "rememberIt": "Without a strong ruler, Hobbes thought life would be a constant, dangerous scramble for survival.",
+  "recall": [
+    {
+      "q": "What does Hobbes call the condition of humanity without government?",
+      "a": "The state of nature, a war of all against all."
+    },
+    {
+      "q": "Which book first presented Hobbes’s social contract ideas?",
+      "a": "*Leviathan*, published in 1651."
+    },
+    {
+      "q": "What modern South African practice mirrors Hobbes’s idea of a social contract?",
+      "a": "Load‑shedding, where people accept temporary power cuts for overall grid stability."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Thomas_Hobbes_by_John_Michael_Wright_%28colour%29_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Thomas Hobbes (copy after an original of c.1669–1670) title QS:P1476,en:\"Thomas Hobbes (copy after an original of c.1669–1670) \"label QS:Len,\"Thomas Hobbes (copy after an original of c.1669–1670) \"",
+    "credit": "John Michael Wright",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Thomas_Hobbes._Line_engraving_by_W._Faithorne%2C_1668._Wellcome_V0002798.jpg/1920px-Thomas_Hobbes._Line_engraving_by_W._Faithorne%2C_1668._Wellcome_V0002798.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Thomas Hobbes (1588-1679)",
+      "credit": "William Faithorne",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes._Line_engraving_by_W._Faithorne,_1668._Wellcome_V0002798.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1920px-Leviathan_frontispiece_cropped_British_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Leviathan frontispiece cropped British Library",
+      "credit": "Abraham Bosse",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg"
+    }
+  ],
+  "source": {
+    "title": "Thomas Hobbes",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+  }
+}

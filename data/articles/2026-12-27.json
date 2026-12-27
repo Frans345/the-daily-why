@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "section": "general",
+  "slug": "why-paying-interest-isn-t-just-a-bank-thing",
+  "category": "Money and the economy",
+  "title": "Why Paying Interest Isn’t Just a Bank Thing",
+  "hook": "You’ve seen interest on your credit card and heard it at family braais, but what does it really mean when money changes hands?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Simple Idea Behind Interest",
+      "paragraphs": [
+        "When you borrow a cup of sugar from a neighbour, you probably give them a little extra back – maybe a slice of cake – as a thank‑you. In economics, that extra bit is called interest. It’s the payment a borrower makes to a lender for the privilege of using money they don’t own, and it’s calculated as a percentage of the amount borrowed.",
+        "The percentage is called the interest rate. If you borrow R1,000 at a 10% annual rate, you’ll owe R1,100 after a year. The extra R100 is the lender’s reward for waiting and for taking the risk that you might not pay back. This basic idea works whether the loan is a personal loan, a mortgage, or even a short‑term credit‑card balance."
+      ]
+    },
+    {
+      "heading": "Why Lenders Charge Interest",
+      "paragraphs": [
+        "Lenders aren’t just being greedy; they need to cover several costs. First, there’s inflation – the general rise in prices over time – which means the money they get back later is worth less than the money they gave out today. Second, there’s the risk that borrowers might default, or fail to repay. The higher the risk, the higher the interest rate, much like a taxi driver might charge more during a storm because the road is slippery.",
+        "Finally, lenders need to make a profit to stay in business. Banks, for example, use the interest they receive to pay staff, maintain branches, and invest in technology. The interest you see on a loan statement is therefore a blend of compensation for time, risk, and operating costs."
+      ]
+    },
+    {
+      "heading": "Different Flavors of Interest",
+      "paragraphs": [
+        "Not all interest works the same way. Simple interest is calculated only on the original amount borrowed, while compound interest adds the interest earned back into the principal, so you earn interest on interest. Think of it like a snowball rolling down a hill – the longer it rolls, the bigger it gets.",
+        "There are also fixed and variable rates. A fixed rate stays the same for the whole loan term, giving you certainty, like a prepaid load‑shedding schedule. A variable rate can change with market conditions, similar to how a taxi fare might rise during rush hour. Choosing between them depends on how comfortable you are with uncertainty."
+      ]
+    },
+    {
+      "heading": "Interest Beyond Money",
+      "paragraphs": [
+        "The word “interest” also pops up in other parts of life. In law, a government may claim a “government interest” to justify regulation, such as protecting public safety during a load‑shedding crisis. Companies talk about a “controlling interest” when one shareholder owns the majority of voting shares, giving them the power to steer the business.",
+        "Even emotions have a name: when something catches your curiosity, you say you have an interest in it. While unrelated to money, the idea of paying attention mirrors the economic concept – you’re giving a little of your time in exchange for something you value."
+      ]
+    },
+    {
+      "heading": "A Quick History of Interest",
+      "paragraphs": [
+        "Interest isn’t a modern invention. Ancient Mesopotamian tablets show that farmers paid extra grain when borrowing seeds. Over centuries, societies debated whether charging interest was fair, with some religions even labeling it usury – an excessively high charge.",
+        "Today, interest rates are set by central banks to steer the economy. When they raise rates, borrowing becomes pricier, slowing spending – a tool used to tame inflation. When they lower rates, loans become cheaper, encouraging investment and growth. So the simple act of adding a few percent to a loan can ripple through the whole country."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which type of interest grows faster over time?",
+    "options": [
+      "Simple interest",
+      "Compound interest",
+      "Fixed interest"
+    ],
+    "answer": 1,
+    "explain": "Compound interest adds interest to the principal each period, so the next period’s interest is larger."
+  },
+  "bigNumber": {
+    "value": "majority",
+    "label": "A controlling interest means owning more than half of a company's voting shares."
+  },
+  "mythFact": {
+    "myth": "All interest is profit for the bank.",
+    "fact": "Interest also covers inflation, risk of default, and the lender’s operating costs."
+  },
+  "didYouKnow": "The same word ‘interest’ describes both the extra payment on a loan and a person’s hobby or passion.",
+  "rememberIt": "Interest is the extra you pay for borrowing money, covering time, risk, and costs.",
+  "recall": [
+    {
+      "q": "What does an interest rate represent?",
+      "a": "A percentage of the borrowed amount paid as extra."
+    },
+    {
+      "q": "Why might a lender choose a variable interest rate?",
+      "a": "To adjust to changing market conditions."
+    },
+    {
+      "q": "What does a controlling interest give a shareholder?",
+      "a": "The power to make major corporate decisions."
+    }
+  ],
+  "image": null,
+  "gallery": [],
+  "source": {
+    "title": "Interest",
+    "url": "https://en.wikipedia.org/wiki/Interest"
+  }
+}
