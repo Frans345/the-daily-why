@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-28",
+  "section": "general",
+  "slug": "why-your-phone-loves-those-square-dots",
+  "category": "How things work",
+  "title": "Why Your Phone Loves Those Square Dots",
+  "hook": "You’ve scanned a QR code on a restaurant table or a concert ticket without even thinking about it. But what makes that tiny black‑and‑white square so quick and reliable?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Car Parts to Coffee Shops",
+      "paragraphs": [
+        "The story begins in 1994 at Denso Wave, a Japanese automotive parts company. Engineer Masahiro Hara and his team needed a faster way to track thousands of tiny components. Barcodes were already in use, but they could only hold a few numbers and required a line‑of‑sight scan. Hara’s answer was a two‑dimensional matrix of black and white squares – the QR code – that could hold much more data and be read from any angle.",
+        "The design was inspired by the game of Go, with its alternating black‑white stones. The three big squares in the corners – called fiducial markers – act like the board’s corners, helping a camera locate and orient the code. Inside, the pattern of tiny modules stores the information, while a clever error‑correction system (Reed–Solomon) repairs up to 30% of damage, so even a smudged code can still be read."
+      ]
+    },
+    {
+      "heading": "How a QR Code Stores Information",
+      "paragraphs": [
+        "A QR code isn’t just a picture; it’s a digital map. The grid can encode data in four modes: numeric, alphanumeric, byte (binary), and kanji. Numeric mode squeezes the most digits into the smallest space – think of a phone number written in just a few squares. Alphanumeric adds letters and common symbols, while byte mode handles any computer file, and kanji lets Japanese characters fit efficiently.",
+        "When you point your phone’s camera at the code, the app first finds the corner markers, then measures the distance between the tiny squares to determine the version (size) of the code. It reads the black‑white pattern, runs error correction, and finally translates the binary stream back into text, a URL, or even a payment request."
+      ]
+    },
+    {
+      "heading": "A Pandemic Push and Everyday Uses",
+      "paragraphs": [
+        "COVID‑19 turned QR codes into a touch‑free hero. Restaurants swapped paper menus for QR stickers on tables, letting diners view the menu on their phones without sharing a physical page. Governments used them for contact‑tracing entry logs, and vaccination certificates in Canada and the EU carry QR codes that verify a person’s status in seconds.",
+        "Beyond health, QR codes have become a Swiss‑army knife for everyday life. Scan one to open a website, add a vCard contact, join a Wi‑Fi network, compose an email, or pay for a coffee. In South Africa, many street vendors now display a QR code so you can tip with a mobile payment, just as you would hand over cash at a braai."
+      ]
+    },
+    {
+      "heading": "Why QR Codes Outshine Traditional Barcodes",
+      "paragraphs": [
+        "A classic UPC barcode is a single line of bars that can store about 12 numeric digits – roughly the length of a small grocery item’s ID. A QR code, by contrast, can hold up to 7,000 numeric characters or 4,300 alphanumeric ones, all in a square that fits on a postage stamp. That extra capacity means a single QR code can replace dozens of separate barcodes, each with its own label.",
+        "Speed is another advantage. A scanner can read a QR code from any direction and at a greater distance than a linear barcode, which must be aligned perfectly. The error‑correction also means you can put a QR code on a coffee cup, a bottle, or even a coin, and it will still work after a few washes or scratches."
+      ]
+    },
+    {
+      "heading": "A Coin with a Code",
+      "paragraphs": [
+        "In June 2011 the Royal Dutch Mint minted the world’s first official coin with a QR code, celebrating its building’s centenary. The tiny pattern on the coin could be scanned to open a website about the mint’s history – a playful blend of tradition and technology.",
+        "That coin shows how QR codes have moved from factory floors to our pockets, wallets, and even money. It’s a reminder that a simple grid of squares can bridge the physical and digital worlds in a flash."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What was the main reason Denso Wave created the QR code?",
+    "options": [
+      "To make a decorative pattern for car dashboards",
+      "To speed up tracking of automobile parts",
+      "To replace the need for smartphones"
+    ],
+    "answer": 1,
+    "explain": "The code was invented to replace many individual bar‑code labels on auto parts with one fast‑reading square."
+  },
+  "bigNumber": {
+    "value": "30%",
+    "label": "Maximum portion of a QR code that can be damaged and still be read, thanks to error correction."
+  },
+  "mythFact": {
+    "myth": "QR codes are only useful for marketing and advertising.",
+    "fact": "They also store contact info, Wi‑Fi passwords, payment details, and even vaccination records."
+  },
+  "didYouKnow": "The pattern of the three corner markers (1:1:3:1:1) was chosen because it was the least‑used sequence of alternating black‑white areas on printed material.",
+  "rememberIt": "A QR code is a fast, error‑tolerant square that can hold many kinds of data.",
+  "recall": [
+    {
+      "q": "What four data modes can a QR code use?",
+      "a": "Numeric, alphanumeric, byte (binary), and kanji."
+    },
+    {
+      "q": "Why did QR codes become popular during the COVID‑19 pandemic?",
+      "a": "They allowed touch‑free menus, contact tracing, and digital vaccination verification."
+    },
+    {
+      "q": "What feature lets a QR code still work even if part of it is smudged?",
+      "a": "Reed–Solomon error correction can recover up to about 30% damage."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Z80-Tianjin_-Beijing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Z80-Tianjin -Beijing",
+    "credit": "China Railway",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z80-Tianjin_-Beijing.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/QR_code_on_Pepsi_Diet_can.jpg/1920px-QR_code_on_Pepsi_Diet_can.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "QR code on Pepsi Diet can",
+      "credit": "David Alcubierre",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QR_code_on_Pepsi_Diet_can.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/QR_Code_Damaged.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "QR Code Damaged",
+      "credit": "QR code for mobile English Wikipedia.svg: brdall. Original uploader was Brdall at en.wikipedia. Later version(s) were up",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QR_Code_Damaged.jpg"
+    }
+  ],
+  "source": {
+    "title": "QR code",
+    "url": "https://en.wikipedia.org/wiki/QR_code"
+  }
+}

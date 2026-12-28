@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "section": "philosophy",
+  "slug": "why-ibn-khald-n-is-called-the-father-of-sociology",
+  "category": "Medieval",
+  "title": "Why Ibn Khaldūn Is Called the Father of Sociology",
+  "hook": "Imagine trying to explain why a city grows, then shrinks, and why empires rise and fall – centuries before modern social science existed.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Scholar from Tunis",
+      "paragraphs": [
+        "Ibn Khaldūn was born on 27 May 1332 in the North‑African city of Tunis. His family traced its roots back to Andalusian Arab elites who had fled Spain after the Reconquista, settling first in Ceuta and then in Tunis. Though the exact day of his birth is recorded in the Islamic calendar (1 Ramadan 732 AH), the most important fact for us is that he lived in the medieval Mediterranean world, moving between the Maghreb and Egypt during his long career.",
+        "He grew up during the Black Death, a plague that claimed his mother, father and many relatives. Losing so many loved ones at a young age left a deep impression on him, shaping his later interest in how societies cope with crises, disease and population change."
+      ]
+    },
+    {
+      "heading": "From Student to Court Official",
+      "paragraphs": [
+        "Ibn Khaldūn’s first teacher was his own father, a respected scholar of Islamic law and literature. Under his father’s guidance he learned the Qur’an, Arabic grammar, poetry and the rational sciences that were part of the standard curriculum for elite youths. He also memorised large collections of hadith (sayings of the Prophet) and became a hafiz, someone who can recite the entire Qur’an from memory.",
+        "After finishing his studies, he entered public service. For about twenty years he held political offices in the Hafsid court of Tunis, later moving to Egypt where he served as a judge and teacher. These roles gave him a front‑row seat to the inner workings of government, court intrigue and the ebb and flow of power – material that would later become the backbone of his famous theories."
+      ]
+    },
+    {
+      "heading": "The Muqaddimah: A Blueprint for Society",
+      "paragraphs": [
+        "In 1377, while travelling between Tunis and Cairo, Ibn Khaldūn wrote the Muqaddimah (Arabic for “Introduction”). He claimed to have composed it in just six months, and the book indeed reads like a rapid, wide‑ranging survey of human life. It is not a history of events; rather, it is a study of the underlying forces that make societies grow, prosper, and eventually decline.",
+        "One of his key ideas is the concept of ‘asabiyyah – social cohesion or group solidarity. He argued that tribes or groups with strong asabiyyah can conquer weaker societies, but over time that cohesion erodes as wealth and luxury set in. Think of a rugby team that starts out tight‑knit, wins a championship, then each player starts demanding a bigger share of the prize – the team’s unity weakens and a rival side can overtake them. Ibn Khaldūn used this pattern to explain the rise of the Arab empire, the fall of the Umayyads, and even the later Ottoman decline."
+      ]
+    },
+    {
+      "heading": "Why He Still Matters",
+      "paragraphs": [
+        "Modern scholars see Ibn Khaldūn as a forerunner of sociology, economics and demography. His analysis of urbanisation, taxation, and the impact of disease on population numbers anticipates ideas later developed by Adam Smith and Karl Marx. In South Africa, his thoughts on how a community’s shared purpose can drive development echo in debates about post‑apartheid nation‑building and the role of Ubuntu in public policy.",
+        "His work also influenced Ottoman historians like Kâtip Çelebi, who used Ibn Khaldūn’s framework to understand the empire’s own cycles of strength and weakness. Today, university courses on world history often begin with a short chapter on the Muqaddimah, showing that his insights still help us make sense of contemporary social change."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What personal tragedy most shaped Ibn Khaldūn’s view of societies?",
+    "options": [
+      "The death of his brother in battle",
+      "The Black Death that killed his parents",
+      "A famine that hit Tunis during his youth"
+    ],
+    "answer": 1,
+    "explain": "The plague killed his mother, father and many relatives, leaving a lasting impression on his thinking about population and public health."
+  },
+  "bigNumber": {
+    "value": "1377",
+    "label": "Year Ibn Khaldūn finished writing the Muqaddimah, a work that still guides social science."
+  },
+  "mythFact": {
+    "myth": "Ibn Khaldūn was only a historian who listed dates.",
+    "fact": "He created a theory of social dynamics that goes beyond simple chronology."
+  },
+  "didYouKnow": "Ibn Khaldūn once met the conqueror Tamerlane and recorded their conversation, showing his curiosity about power in action.",
+  "rememberIt": "Strong group bonds fuel rise; luxury and division cause decline.",
+  "recall": [
+    {
+      "q": "Where was Ibn Khaldūn born?",
+      "a": "In Tunis, present‑day Tunisia."
+    },
+    {
+      "q": "What is the Arabic term for social cohesion that Ibn Khaldūn emphasized?",
+      "a": "‘Asabiyyah."
+    },
+    {
+      "q": "Which book did he write in six months?",
+      "a": "The Muqaddimah."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/1920px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria)",
+    "credit": "Reda Kerbush",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tunisia588.jpg/1280px-Tunisia588.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tunisia588",
+      "credit": "Wael Ghabara",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunisia588.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ibn_Khaldun_Statue_and_Square%2C_Mohandesin%2C_Cairo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Ibn Khaldun Statue and Square, Mohandesin, Cairo",
+      "credit": "Ashashyou",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibn_Khaldun_Statue_and_Square,_Mohandesin,_Cairo.jpg"
+    }
+  ],
+  "source": {
+    "title": "Ibn Khaldun",
+    "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+  }
+}

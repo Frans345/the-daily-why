@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-28",
+  "section": "sport",
+  "slug": "how-the-world-cup-became-the-planet-s-biggest-party",
+  "category": "Football",
+  "title": "How the World Cup Became the Planet’s Biggest Party",
+  "hook": "Imagine a tournament that pulls half the world’s eyes onto a single screen – that’s the FIFA World Cup in a nutshell.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Dream Born in Uruguay",
+      "paragraphs": [
+        "In 1928 the FIFA Congress gathered in Amsterdam and, after much debate, voted to create a global championship. Jules Rimet, the federation’s president, wanted a tournament that would stand on its own, not just be a side‑show to the Olympics. The choice of Uruguay as the first host was both a tribute to their two Olympic titles and a celebration of the country’s centenary of independence.",
+        "Getting European teams to the South Atlantic was no easy feat. The Great Depression made the long, expensive voyage across the ocean seem reckless, and no European nation committed until just two months before kickoff. Rimet’s persuasive charm finally convinced Belgium, France, Romania and Yugoslavia to make the trek, joining seven South American and two North American sides for a total of 13 teams."
+      ]
+    },
+    {
+      "heading": "The First Goal and the Inaugural Final",
+      "paragraphs": [
+        "The tournament kicked off on 13 July 1930 with two matches played simultaneously. France beat Mexico 4–1 and the United States thumped Belgium 3–0. It was in that French‑Mexico game that Lucien Laurent scored the very first World Cup goal, a moment that would be replayed in history books forever.",
+        "The climax came in Montevideo’s Estadio Centenario, where 93,000 spectators watched Uruguay face Argentina. The South Americans won 4–2, clinching the inaugural title in front of a roaring crowd. That victory not only gave Uruguay its first World Cup trophy but also set a template: a host nation, a final that feels like a national holiday, and a story that fans would retell for generations."
+      ]
+    },
+    {
+      "heading": "From 13 Nations to 48 – The Tournament Grows",
+      "paragraphs": [
+        "For decades the World Cup stayed at 24 teams, then expanded to 32 in 1998. The next big jump arrives in 2026, when the competition will feature 48 nations – a change that mirrors the event’s global reach. Qualification now stretches over three years, with each regional confederation running its own mini‑tournament to decide who earns a spot.",
+        "The host nation automatically qualifies, a perk that encourages countries to bid for the honour. So far, nineteen nations have taken on the role, sometimes sharing the duties as co‑hosts. The expansion means more stories from places that previously never made it past the qualifiers, turning the World Cup into a true world festival."
+      ]
+    },
+    {
+      "heading": "Why the World Cup Captures Everyone’s Attention",
+      "paragraphs": [
+        "The 2018 edition drew an estimated 3.57 billion viewers – almost half the planet. By 2022 that number swelled to about 5 billion, with roughly 1.5 billion people watching the final alone. Those figures are comparable to the population of the entire African continent, showing how the tournament transcends sport and becomes a cultural moment.",
+        "Think of it like a national braai that suddenly becomes a continent‑wide gathering. Families pause their load‑shedding schedules, taxis reroute to stadiums, and even schools adjust timetables so that everyone can catch the action. The World Cup’s power lies in its ability to unite strangers under a common chant, whether it’s “¡Vamos!” in a South American bar or “Go Spain!” in a Johannesburg living room."
+      ]
+    },
+    {
+      "heading": "The Legacy of Eight Champion Nations",
+      "paragraphs": [
+        "Since 1930, only eight countries have lifted the trophy. Brazil leads with five titles and the distinction of having played in every tournament. Germany and Italy follow with four each, while Argentina, France, Spain and Uruguay have two, and England has one. This small elite creates a mythic aura around each victory, turning every final into a chance to join an exclusive club.",
+        "Spain’s recent triumph in 2026, beating the holders Argentina, added a second star to La Roja’s crest. That win reminded us that even a nation with a relatively modest footballing history can rise to the top, reinforcing the idea that the World Cup is a stage where underdogs can become legends."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which country hosted the very first FIFA World Cup?",
+    "options": [
+      "Brazil",
+      "Uruguay",
+      "Italy"
+    ],
+    "answer": 1,
+    "explain": "Uruguay was chosen to celebrate its centenary of independence and to honour its Olympic successes."
+  },
+  "bigNumber": {
+    "value": "5 billion",
+    "label": "Estimated total viewers of the 2022 World Cup, about two‑thirds of the global population."
+  },
+  "mythFact": {
+    "myth": "The World Cup started as a continuation of the Olympic football tournament.",
+    "fact": "The first World Cup was a separate event created by FIFA in 1930, after the Olympics had already become an amateur competition."
+  },
+  "didYouKnow": "The very first international football match was played in Glasgow in 1872 between Scotland and England, laying the groundwork for global competitions like the World Cup.",
+  "rememberIt": "The World Cup began in Uruguay in 1930 and now unites billions every four years.",
+  "recall": [
+    {
+      "q": "How many teams will compete in the World Cup starting in 2026?",
+      "a": "Forty‑eight teams."
+    },
+    {
+      "q": "Which player scored the first ever World Cup goal?",
+      "a": "Lucien Laurent of France."
+    },
+    {
+      "q": "How many different nations have won the World Cup as of 2026?",
+      "a": "Eight nations."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg/1920px-FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "FIFA World Cup Trophy (Ank Kumar, Infosys Limited) 04",
+    "credit": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_(Ank_Kumar,_Infosys_Limited)_04.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/FIFA_World_Cup_2010_Uruguay_Ghana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "FIFA World Cup 2010 Uruguay Ghana",
+      "credit": "Steve Evans",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Uruguay_Ghana.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FIFA_Cup_Host_Countries.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "FIFA Cup Host Countries",
+      "credit": "Empirecoins",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIFA_Cup_Host_Countries.png"
+    }
+  ],
+  "source": {
+    "title": "FIFA World Cup",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  }
+}
