@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "section": "general",
+  "slug": "why-your-phone-s-battery-is-called-a-rocking-chair",
+  "category": "How things work",
+  "title": "Why Your Phone’s Battery Is Called a Rocking‑Chair",
+  "hook": "Ever wonder why a tiny slab in your phone can power a whole day and still survive hundreds of charges?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Simple Idea: Lithium Ions Move Back and Forth",
+      "paragraphs": [
+        "Inside every lithium‑ion cell are two solid electrodes – a negative one made of graphite and a positive one of a metal oxide like lithium cobalt oxide. When you plug in your charger, electrons are forced to travel through the external circuit from the positive electrode to the negative one, while lithium ions drift through the liquid electrolyte in the opposite direction. This swapping of ions and electrons stores energy as chemical bonds inside the electrodes.",
+        "When you use the device, the process reverses. Electrons flow out of the negative electrode, through your phone’s circuitry, and back into the positive electrode, while lithium ions slip back through the electrolyte. The back‑and‑forth motion is why these cells are also called “rocking‑chair batteries.” Think of it like a seesaw: the weight (lithium ions) moves from one end to the other, and the board (the electrons) moves in the opposite direction."
+      ]
+    },
+    {
+      "heading": "Guess What Determines How Long Your Phone Lasts",
+      "paragraphs": [
+        "Not all lithium‑ion cells are built the same. Manufacturers choose different chemistry for the positive electrode – cobalt‑based, iron‑phosphate, or nickel‑manganese‑cobalt (NMC) – each giving a trade‑off between how much energy can be stored (energy density) and how quickly the battery can deliver power (power density). A phone usually uses a lithium‑cobalt oxide cathode with a graphite anode because that combo squeezes the most energy into a tiny space."
+      ]
+    },
+    {
+      "heading": "A Quick History Lesson",
+      "paragraphs": [
+        "The story began in the 1970s when M. Stanley Whittingham first tried to shove lithium ions into a solid host. The early prototype was unsafe, but it proved the concept of intercalation – inserting lithium into a crystal lattice. In 1980 John Goodenough swapped the cathode material to lithium cobalt oxide, raising the voltage dramatically. Finally, in 1985 Akira Yoshino added a carbon anode, creating the modern, safer design that Sony brought to market in 1991. Those three scientists shared the 2019 Nobel Prize in Chemistry for turning a laboratory curiosity into the power source we now take for granted."
+      ]
+    },
+    {
+      "heading": "Why Lithium‑Ion Batteries Can Be Dangerous",
+      "paragraphs": [
+        "The electrolyte that lets lithium ions move is a flammable liquid. If the cell is overcharged or damaged, the electrolyte can ignite, leading to fire or even an explosion. Engineers now add safety layers, such as shutdown separators and better battery‑management software, and researchers are working on solid‑state batteries that replace the liquid with a non‑flammable solid.",
+        "Beyond safety, the raw materials raise ethical and environmental questions. Mining lithium uses a lot of water, especially in dry regions, and cobalt – a key ingredient in many high‑energy cells – is often sourced from conflict‑prone areas. That’s why scientists are exploring alternatives like lithium iron phosphate or even sodium‑ion chemistries that avoid those problem minerals."
+      ]
+    },
+    {
+      "heading": "How the Numbers Have Changed",
+      "paragraphs": [
+        "When lithium‑ion cells first hit the market in 1991, they stored about a third of the energy per litre that today’s cells do. In the three decades since, their volumetric energy density has tripled while the cost per kilowatt‑hour has fallen by a factor of ten. That’s why a single battery pack can now lift a heavy electric car the same distance a gasoline car did with a full tank.",
+        "The market reflects this progress: by late 2024 global demand topped one terawatt‑hour per year, and manufacturers built capacity more than double that amount. The surge is driven by everything from smartphones to grid‑scale storage, showing how a simple ion‑shuttle has reshaped modern life."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which part of a lithium‑ion cell mainly determines how much energy it can store?",
+    "options": [
+      "The graphite anode",
+      "The liquid electrolyte",
+      "The cathode material"
+    ],
+    "answer": 2,
+    "explain": "The cathode chemistry (e.g., lithium cobalt oxide vs. iron phosphate) sets the cell’s energy density."
+  },
+  "bigNumber": {
+    "value": "1 TWh",
+    "label": "Global lithium‑ion demand in 2024, enough to power about 30 million homes for a year"
+  },
+  "mythFact": {
+    "myth": "All rechargeable batteries work the same way.",
+    "fact": "Lithium‑ion cells store energy by moving lithium ions between solid electrodes, unlike nickel‑metal hydride or lead‑acid batteries."
+  },
+  "didYouKnow": "Lithium‑ion cells are sometimes called \"swing batteries\" in Europe because the ions swing back and forth between the electrodes.",
+  "rememberIt": "Lithium‑ion batteries store power by shuttling lithium ions between two solid electrodes.",
+  "recall": [
+    {
+      "q": "What is the typical nominal voltage of a lithium‑ion cell?",
+      "a": "About 3.6 or 3.7 volts."
+    },
+    {
+      "q": "Who were the three scientists awarded the 2019 Nobel Prize for lithium‑ion batteries?",
+      "a": "M. Stanley Whittingham, John Goodenough, and Akira Yoshino."
+    },
+    {
+      "q": "Why are solid‑state lithium‑ion batteries considered safer?",
+      "a": "They replace the flammable liquid electrolyte with a non‑flammable solid."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Li_ion_laptop_battery.jpg/1920px-Li_ion_laptop_battery.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Li ion laptop battery",
+    "credit": "Kristoferb",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li_ion_laptop_battery.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nissan_Leaf_012.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Nissan Leaf 012",
+      "credit": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_012.JPG"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lithium_Ionen_Akku_%C3%9Cberwachungselektronik.jpg/1920px-Lithium_Ionen_Akku_%C3%9Cberwachungselektronik.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Lithium Ionen Akku Überwachungselektronik",
+      "credit": "selbst fotografiert. Oldobelix at German Wikipedia",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lithium_Ionen_Akku_%C3%9Cberwachungselektronik.jpg"
+    }
+  ],
+  "source": {
+    "title": "Lithium-ion battery",
+    "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+  }
+}

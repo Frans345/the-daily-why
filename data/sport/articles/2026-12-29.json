@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-29",
+  "section": "sport",
+  "slug": "how-spain-s-first-world-cup-win-changed-the-game",
+  "category": "Football",
+  "title": "How Spain’s First World Cup Win Changed the Game",
+  "hook": "Imagine a final that stretches into extra time, a lone goal that decides everything, and a team that had never won before. That was the 2010 World Cup finale in Johannesburg.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "Setting the Stage in South Africa",
+      "paragraphs": [
+        "When the tournament kicked off on 11 June 2010, South Africa was buzzing like a braai on a Saturday night. Ten stadiums across nine cities welcomed 32 nations, each hoping to lift the golden trophy. The opening match at Soccer City, Johannesburg, was a showcase of colour, music and the continent’s first chance to host the world’s biggest football party.",
+        "The host nation automatically qualified, but the real drama began in the group stage. Spain, the reigning European champions, stumbled in their opening game, losing 1‑0 to Switzerland. It was a shock – the Spanish side, famed for their “tiki‑taka” passing, seemed vulnerable. Yet the tournament’s format, with the top two from each group advancing, gave them a lifeline. They won their next two matches, finished second in Group H and moved on to the knockout rounds."
+      ]
+    },
+    {
+      "heading": "The Road Through the Knockouts",
+      "paragraphs": [
+        "Spain’s path to the final was anything but easy. In the round of 16 they faced Portugal, a team that had knocked them out of Euro 2008. A single goal from David Villa in the 63rd minute proved enough, and Spain advanced 1‑0. The quarter‑final against Paraguay was a tighter affair; Villa’s second goal in the 73rd minute gave them a 2‑0 win, but Paraguay threatened with a late scramble that reminded fans how thin the margin can be.",
+        "The semi‑final against Germany was a masterclass in patience. Both sides created chances, yet the match ended 0‑0 after 120 minutes, forcing a penalty shoot‑out. Spain’s goalkeeper Iker Casillas, who had already saved a crucial spot‑kick in the 2008 final, kept his composure and saved Germany’s Lukas Podolski. The Spaniards won 4‑2 on penalties, earning a place in the final against the Netherlands, a team that had never won a World Cup but had reached the final twice before."
+      ]
+    },
+    {
+      "heading": "The Final: A Goal in Extra Time",
+      "paragraphs": [
+        "The final on 11 July was a tense, goalless 90 minutes. Both sides had chances – the Dutch winger Arjen Robben cut in from the right, while Spain’s Xavi tried a clever through‑ball that was blocked. As the clock ticked into extra time, the atmosphere in Soccer City felt like a load‑shedding blackout – the lights were on, but the excitement was dimmed by fatigue.",
+        "In the 116th minute, Andrés Iniesta received a pass just outside the penalty area, turned, and curled a low shot past Dutch keeper Maarten Stekelenburg. The stadium erupted, and Spain led 1‑0. The Dutch pressed, but a final clearance from Carles Puyol sealed the win. After 120 minutes, Spain lifted the trophy, becoming the eighth nation to win the World Cup and the first European side to win it outside Europe."
+      ]
+    },
+    {
+      "heading": "Why the Victory Still Matters",
+      "paragraphs": [
+        "Spain’s triumph was historic for several reasons. They were the first team to win the World Cup after losing their opening match, proving that an early slip need not end a campaign. They also became the first European nation to win the tournament on another continent, breaking a pattern where South American teams had claimed every World Cup held outside Europe.",
+        "Beyond the statistics, the win cemented Spain’s “tiki‑taka” style as the gold standard of modern football. Young players across Africa and South America began emulating the quick, short passes that defined the Spanish side. The victory also showed that a nation can achieve greatness without a single star scorer; instead, it was a collective effort where midfield control and defensive solidity mattered more than individual brilliance."
+      ]
+    },
+    {
+      "heading": "Legacy for South Africa and the World",
+      "paragraphs": [
+        "Hosting the tournament left a lasting imprint on South Africa. Five new stadiums were built and five existing ones upgraded, costing around R8.4 billion. While the host nation exited in the group stage – a first for any World Cup host – the event sparked a surge in grassroots football, with schools and clubs receiving better facilities.",
+        "The 2010 World Cup also sparked conversations about governance in football. Years later, investigations revealed that bribes had influenced the awarding of the tournament to South Africa. Though the scandal tarnished the legacy of the bid, the memories of the matches, the vuvuzela soundtrack, and Spain’s dramatic win remain vivid for fans worldwide."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which team did Spain defeat to win their first World Cup in 2010?",
+    "options": [
+      "Italy",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": 1,
+    "explain": "Spain beat the Netherlands 1‑0 after extra time to claim the title."
+  },
+  "bigNumber": {
+    "value": "1‑0",
+    "label": "The final score after extra time – a single goal decided the whole tournament."
+  },
+  "mythFact": {
+    "myth": "Spain dominated every match in the 2010 World Cup.",
+    "fact": "Spain lost their opening game to Switzerland and needed extra time in the final."
+  },
+  "didYouKnow": "New Zealand finished the tournament unbeaten with three draws, yet they were eliminated in the group stage.",
+  "rememberIt": "Spain’s 2010 win showed a single goal can rewrite a nation’s football history.",
+  "recall": [
+    {
+      "q": "What was the score after 90 minutes in the 2010 final?",
+      "a": "It was 0‑0."
+    },
+    {
+      "q": "Which country hosted the 2010 World Cup?",
+      "a": "South Africa."
+    },
+    {
+      "q": "How many teams participated in the tournament?",
+      "a": "Thirty‑two teams."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/FIFA_World_Cup_Trophy_Tour_Coca-Cola_aeroplane.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "FIFA World Cup Trophy Tour Coca-Cola aeroplane",
+    "credit": "2010 World Cup - Shine 2010 from Johannesburg, South Africa",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_Tour_Coca-Cola_aeroplane.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/FIFA_World_Cup_2010_Brazil_North_Korea_3.jpg/1920px-FIFA_World_Cup_2010_Brazil_North_Korea_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "FIFA World Cup 2010 Brazil North Korea 3",
+      "credit": "Marcello Casal Jr/ABr",
+      "license": "CC BY 3.0 br",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Brazil_North_Korea_3.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ellis_Park_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Ellis Park Stadium",
+      "credit": "Leglo09",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ellis_Park_Stadium.jpg"
+    }
+  ],
+  "source": {
+    "title": "2010 FIFA World Cup",
+    "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup"
+  }
+}
