@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-30",
+  "section": "sport",
+  "slug": "the-secret-behind-the-perfect-baton-pass",
+  "category": "Athletics",
+  "title": "The Secret Behind the Perfect Baton Pass",
+  "hook": "Ever watched a 4×100 relay and wondered why a split‑second handoff can make or break the race? Let’s pull back the curtain on that decisive moment.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Moment That Changes Everything",
+      "paragraphs": [
+        "Picture the stadium humming, the crowd buzzing like a kettle on the boil, and the third runner sprinting down the backstretch. The baton is still in the hand of the second sprinter, who is already edging into the exchange zone. In a split second, the second runner extends a hand, the baton snaps into place, and the third athlete rockets forward. That handoff—often called a \"blind\" exchange—can shave up to a second off the total time, a margin that decides medals.",
+        "If the exchange happens too early or too late, the team is disqualified. The rules say the baton must be passed within a marked 20‑meter zone, usually indicated by triangles on the track. Miss the zone, and the whole effort vanishes, no matter how fast the runners were."
+      ]
+    },
+    {
+      "heading": "Why the Blind Hand‑Off Works",
+      "paragraphs": [
+        "In sprint relays, runners don’t look back. The outgoing runner stands at a predetermined spot, counts their strides, and starts accelerating as the incoming runner approaches. By the time the incoming sprinter reaches the visual marker—a tiny triangle—the outgoing athlete’s hand is already out, waiting. This “blind” method is like two people passing a hot cup of tea while both are walking: you don’t need to stare, you just trust the timing.",
+        "The technique saves precious fractions of a second because the outgoing runner can already be at top speed when the baton arrives. If they had to wait and watch, they'd lose momentum, just as you’d lose speed if you stopped your car to look for a pothole."
+      ]
+    },
+    {
+      "heading": "A Quick History of the Baton",
+      "paragraphs": [
+        "The baton itself is a relatively modern invention. Early relay races used any object—a stick, a piece of cloth—so long as it could be handed off cleanly. It wasn’t until the early 20th century that the sleek, hollow cylinder became standard, making the exchange smoother and reducing the chance of a drop.",
+        "Interestingly, world records in relays are only ratified if every team member shares the same nationality. Some lightning‑fast teams composed of athletes from different countries have posted faster times, but those marks sit in the record books as “unofficial” because the IAAF wants the achievement to represent a single nation’s effort."
+      ]
+    },
+    {
+      "heading": "Strategy Beyond Speed",
+      "paragraphs": [
+        "Most elite teams line up their runners as second‑fastest, third‑fastest, slowest, then the fastest—known as the anchor. The idea is to build a solid middle, keep the baton moving smoothly, and unleash the star sprinter on the final straight. Some younger squads flip the order, putting the slowest runner second to give the third‑fastest a clearer lane for the third leg.",
+        "Coaches also practice the auditory cue “Stick!” repeatedly. That shout acts like a taxi driver’s horn, alerting the receiving runner that the handoff is imminent. It’s a small detail, but in a sport where 0.01 seconds can separate gold from silver, every cue counts."
+      ]
+    },
+    {
+      "heading": "Why Relays Still Capture Our Hearts",
+      "paragraphs": [
+        "Unlike individual sprints, relays blend personal speed with teamwork, turning a race into a story of trust. The final leg often decides the meet, and crowds erupt when the anchor surges ahead in the last 50 metres—much like a braai where the last sausage hits the grill just as everyone’s plates are ready.",
+        "The drama of a flawless handoff, the tension of a possible disqualification, and the collective roar when a team crosses the line together make relays the climax of any track meet. That shared moment of triumph is why we keep coming back for more."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What is the main advantage of a blind baton handoff in a 4×100 relay?",
+    "options": [
+      "It lets the outgoing runner start from a stationary position",
+      "It allows the outgoing runner to already be at top speed",
+      "It reduces the length of the exchange zone"
+    ],
+    "answer": 1,
+    "explain": "The blind handoff lets the outgoing runner accelerate before receiving the baton, saving precious fractions of a second."
+  },
+  "bigNumber": {
+    "value": "0.6–1.0 seconds",
+    "label": "Time saved by a moving start in swimming relays, similar to the sprint relay advantage"
+  },
+  "mythFact": {
+    "myth": "Dropping the baton automatically disqualifies a relay team.",
+    "fact": "A dropped baton is not a disqualification as long as the exchange occurs within the zone."
+  },
+  "didYouKnow": "Mixed‑gender relays were first introduced in swimming at the 2014 World Championships and only reached the Olympic programme in 2020.",
+  "rememberIt": "A perfect handoff is the hidden engine that powers a relay to victory.",
+  "recall": [
+    {
+      "q": "Where must a baton be passed in a sprint relay?",
+      "a": "Within the marked exchange zone, usually shown by triangles on the track."
+    },
+    {
+      "q": "Why are world relay records only ratified for teams of one nationality?",
+      "a": "The IAAF requires all members to share the same nationality for a record to count."
+    },
+    {
+      "q": "What is the typical order of swimmers in a swimming relay?",
+      "a": "Second‑fastest, third‑fastest, slowest, then the fastest anchor."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gold_Relay_UK_WOC_2008-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Gold Relay UK WOC 2008-crop",
+    "credit": "derivative work: Una Smith (talk) Gold_Relay_United_Kingdom_WOC_2008.jpg: Pernak1",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_Relay_UK_WOC_2008-crop.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Swimming_relay_exchange.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Swimming relay exchange",
+      "credit": "Rob",
+      "license": "CC BY-SA 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swimming_relay_exchange.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Southern_12_stage-02_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Southern 12 stage-02 1988",
+      "credit": "Brakspear at English Wikipedia",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_12_stage-02_1988.jpg"
+    }
+  ],
+  "source": {
+    "title": "Relay race",
+    "url": "https://en.wikipedia.org/wiki/Relay_race"
+  }
+}

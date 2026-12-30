@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-30",
+  "section": "general",
+  "slug": "how-a-tiny-brick-became-a-global-phenomenon",
+  "category": "History behind everyday things",
+  "title": "How a Tiny Brick Became a Global Phenomenon",
+  "hook": "Next time you snap a brick together, think about the century‑old story behind that click and why it still feels so satisfying.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Wood to Plastic",
+      "paragraphs": [
+        "Ole Kirk Christiansen was a carpenter in the small Danish town of Billund. In the early 1930s he made wooden toys for local children, but by 1947 he saw the future in plastic. The first plastic bricks, called \"Automatic Binding Bricks\", were a copy of an English design by Hilary Page, itself a modern take on the classic wooden block.",
+        "Christiansen’s company adopted the name Lego – short for the Danish phrase \"leg godt\", meaning \"play well\" – and began shaping plastic in 1949. Those early bricks were made from cellulose acetate, a material that softened in heat and didn’t click as tightly as today’s pieces. Still, the idea of a reusable, interlocking brick was born, setting the stage for a toy that could be taken apart and rebuilt forever."
+      ]
+    },
+    {
+      "heading": "The Modern Brick and Its Precision",
+      "paragraphs": [
+        "In 1958 the modern Lego brick was patented. Its secret was a tiny tube inside each stud that allowed bricks to lock together firmly while still being easy to pull apart. Five years later the material switched to ABS – acrylonitrile butadiene styrene – a sturdy plastic that resists warping and holds colour well.",
+        "Lego’s factories are famous for precision. The moulds that shape each brick are calibrated to within ten micrometres – about the width of a human hair. That tiny tolerance means a brick made in Denmark in 1958 still fits perfectly with one moulded in China today. Six ordinary 2 × 4 bricks can be combined in 915,103,765 different ways, a number that shows just how many structures a handful of pieces can create."
+      ]
+    },
+    {
+      "heading": "A Brand That Grows With Us",
+      "paragraphs": [
+        "Lego’s production numbers are staggering: about 36 billion bricks are made each year, roughly 1 140 pieces every second. By July 2015 the company had already manufactured 600 billion parts, enough to circle the Earth many times if laid end to end. This scale makes Lego the world’s largest toy maker by sales, and one of Europe’s biggest companies.",
+        "The brand has also expanded beyond the plastic bricks. In 1969 Lego introduced Duplo, twice‑sized blocks for toddlers, and in 1978 the first minifigures appeared, giving every set a tiny human story. Today there are ten Legoland parks, a string of movies, video games, and even a line of sets aimed at adults – from a detailed Concorde to a full‑scale Star Wars X‑wing made of five million bricks."
+      ]
+    },
+    {
+      "heading": "Lego in Unexpected Places",
+      "paragraphs": [
+        "Lego isn’t just for playrooms. In 2011 astronauts took 13 Lego kits to the International Space Station to see how the bricks behaved in micro‑gravity. The experiment showed that the bricks still lock, but the lack of weight makes them easier to separate – a fun reminder that the design works even beyond Earth.",
+        "The bricks have also drifted into the ocean. In 1997 a cargo ship off Cornwall lost more than five million pieces to a wave, and over the years those tiny blocks have washed up on beaches, becoming a quirky treasure hunt for collectors. Even a wave‑swept Lego set can spark curiosity about plastic pollution and the durability of ABS."
+      ]
+    },
+    {
+      "heading": "Why the Brick Still Clicks",
+      "paragraphs": [
+        "The secret to Lego’s lasting appeal lies in its universal system. Every piece, whether a tiny 1 × 1 tile or a massive Technic gear, is designed to be compatible with everything made before or after it. This backward compatibility means a child can open a box from 1960 and still use those bricks with a set bought in 2024.",
+        "That compatibility also fuels a massive fan community. Builders share designs online, compete in building contests, and even create custom pieces that fit the standard system. The result is a self‑reinforcing loop: more ideas lead to more sales, which fund more ideas. It’s a simple toy with a sophisticated ecosystem."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which material did Lego switch to in the 1960s that gave the bricks their iconic strength?",
+    "options": [
+      "Cellulose acetate",
+      "Polypropylene",
+      "ABS plastic"
+    ],
+    "answer": 2,
+    "explain": "ABS replaced the softer cellulose acetate in 1963, providing the durability and colour stability we know today."
+  },
+  "bigNumber": {
+    "value": "36 billion",
+    "label": "Bricks produced each year – about 1 140 per second."
+  },
+  "mythFact": {
+    "myth": "Lego bricks are a recent invention from the 1990s.",
+    "fact": "The modern interlocking brick was patented in 1958, and its basic design has stayed unchanged for over six decades."
+  },
+  "didYouKnow": "In 2015 Lego was ranked the world's most powerful brand, overtaking even Ferrari.",
+  "rememberIt": "A Lego brick made in 1958 still fits perfectly with one made today.",
+  "recall": [
+    {
+      "q": "What does the name \"Lego\" mean in Danish?",
+      "a": "It means \"play well\"."
+    },
+    {
+      "q": "How many ways can six 2 × 4 bricks be combined?",
+      "a": "915,103,765 different ways."
+    },
+    {
+      "q": "Which toy line did Lego launch for younger children in 1969?",
+      "a": "Duplo, with blocks twice the size of standard bricks."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Trafalgar_Legoland_2003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Trafalgar Legoland 2003",
+    "credit": "Kaihsu Tai",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trafalgar_Legoland_2003.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tel_Aviv-Yafo_16236_%2811713802863%29.jpg/1920px-Tel_Aviv-Yafo_16236_%2811713802863%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tel Aviv-Yafo 16236 (11713802863)",
+      "credit": "Sarah Murray from South Bend, IN, USA",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-Yafo_16236_(11713802863).jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Original_6_Ninja.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Original 6 Ninja",
+      "credit": "Legoland Billund Resort",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_6_Ninja.jpeg"
+    }
+  ],
+  "source": {
+    "title": "Lego",
+    "url": "https://en.wikipedia.org/wiki/Lego"
+  }
+}
