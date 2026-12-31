@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-31",
+  "section": "general",
+  "slug": "why-your-body-suddenly-says-hic",
+  "category": "Science in everyday life",
+  "title": "Why Your Body Suddenly Says “Hic!”",
+  "hook": "You’ve probably felt that sudden “hic” while sipping tea or laughing with friends, but the tiny spasm behind it has a surprisingly complex story.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "heading": "The Quick Jolt Inside You",
+      "paragraphs": [
+        "A hiccup starts with an involuntary contraction of the diaphragm – the big muscle that helps you breathe. In about 35 milliseconds the diaphragm jerks down, then the glottis – the space between your vocal cords – snaps shut, creating the characteristic “hic” sound. This reflex arc repeats at a fairly steady rhythm, so a bout of hiccups can feel like a metronome ticking inside your chest.",
+        "The sound is brief, lasting less than half a second, and is often accompanied by a tiny tremor that can be felt in the shoulders, throat or even the whole body. Because the reflex is hard‑wired, it doesn’t need your brain’s conscious approval; it’s a reflex action, much like a knee‑jerk. The whole cycle happens so fast you can’t consciously stop it, which is why folk cures feel like a battle of wills against a reflex you can’t see."
+      ]
+    },
+    {
+      "heading": "What Sets It Off?",
+      "paragraphs": [
+        "A surprisingly wide range of everyday triggers can start the hiccup reflex. Eating too quickly, swallowing air while talking, or gulping carbonated drinks all introduce extra air into the stomach, irritating sensory nerves that line the diaphragm’s underside. Spicy foods, alcohol, and even a good laugh can also provoke a bout, as can more serious conditions like gastroesophageal reflux, a hiatal hernia, or irritation of the vagus nerve after surgery.",
+        "Medical literature notes that certain illnesses – diabetes, uraemia, and even a heart attack – can cause hiccups, though that’s rare. In animals, cats, dogs, rabbits and horses show the same reflex, suggesting the underlying wiring is shared across many mammals. Even unborn babies hiccup in the womb, showing the reflex develops before the lungs are fully functional."
+      ]
+    },
+    {
+      "heading": "A Peek into Evolution",
+      "paragraphs": [
+        "One leading theory says hiccups helped newborn mammals get more milk. When a suckling infant swallows, some air inevitably slips into the stomach, taking up space that could hold nutritious milk. The hiccup reflex senses that air bubble, triggers a quick diaphragm contraction, and closes the airway, creating a suction that pulls the air back up into the esophagus and out as a burp. By expelling the air, the infant makes room for more milk – a clear survival edge for a species that relies on frequent feeding.",
+        "Another hypothesis looks further back, to our amphibian ancestors. Tadpoles gulp water and air across their gills using a simple reflex that resembles hiccuping. The motor pathways for hiccups appear early in fetal development, even before the pathways for regular breathing are fully formed. This suggests hiccups may be an evolutionary leftover, a vestigial reflex that persisted because it never proved harmful enough to disappear."
+      ]
+    },
+    {
+      "heading": "When Hiccups Overstay Their Welcome",
+      "paragraphs": [
+        "Most hiccups fade within minutes, and a bout lasting under 30 minutes is considered normal. If the spasms continue for more than 48 hours they’re called persistent, and anything beyond a month is labeled intractable. Though rare, prolonged hiccups can lead to serious complications, such as weight loss, exhaustion, or even death, because the constant diaphragm contraction interferes with normal breathing and eating.",
+        "Medical intervention is usually reserved for these chronic cases. Treatments range from vagus nerve stimulators – tiny devices that send rhythmic electrical bursts to the brain – to more experimental approaches like digital rectal massage, which has coincidentally stopped hiccups in a single reported case. However, high‑quality evidence for any single cure is lacking, so doctors often focus on identifying and treating the underlying cause rather than the hiccups themselves."
+      ]
+    },
+    {
+      "heading": "Folk Fixes and Why They Might Work",
+      "paragraphs": [
+        "Across cultures you’ll hear a dizzying array of home remedies: holding your breath, drinking water upside‑down, swallowing a spoonful of peanut butter, or even getting startled. Many of these tricks aim to increase carbon dioxide in the blood or stimulate the vagus nerve, both of which can interrupt the hiccup reflex. For example, holding your breath raises CO₂ levels, which can dampen diaphragm activity and give the reflex a chance to reset.",
+        "Acupressure offers another angle. Pressing the indentations just below the collarbones while taking deep breaths may activate pressure points linked to the vagus nerve, creating a calming effect. Whether these methods work through physiological pathways or a strong placebo effect, they’re harmless enough to try while you wait for the hiccups to pass on their own."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which everyday activity is most likely to trigger a hiccup?",
+    "options": [
+      "Running a marathon",
+      "Drinking carbonated soda quickly",
+      "Reading a book in the dark"
+    ],
+    "answer": 1,
+    "explain": "Swallowing air from a fizzy drink can irritate the diaphragm’s sensory nerves, starting the hiccup reflex."
+  },
+  "bigNumber": {
+    "value": "2.5%",
+    "label": "Premature infants spend about 2.5% of their time hiccuping, possibly mimicking amphibian gulping."
+  },
+  "mythFact": {
+    "myth": "Hiccups are caused by a sudden drop in body temperature.",
+    "fact": "They result from an involuntary diaphragm contraction, not temperature changes."
+  },
+  "didYouKnow": "The first documented case of hiccups being the initial symptom of malaria was reported in a patient with Plasmodium vivax infection.",
+  "rememberIt": "A hiccup is a quick diaphragm spasm followed by a closed airway, making that tiny ‘hic’ sound.",
+  "recall": [
+    {
+      "q": "What muscle contracts during a hiccup?",
+      "a": "The diaphragm."
+    },
+    {
+      "q": "How long does a single hiccup cycle take?",
+      "a": "About 35 milliseconds."
+    },
+    {
+      "q": "What term describes hiccups lasting more than a month?",
+      "a": "Intractable hiccups."
+    }
+  ],
+  "image": null,
+  "gallery": [],
+  "source": {
+    "title": "Hiccup",
+    "url": "https://en.wikipedia.org/wiki/Hiccup"
+  }
+}

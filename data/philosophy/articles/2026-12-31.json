@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "section": "philosophy",
+  "slug": "why-william-james-still-talks-to-us",
+  "category": "19th century",
+  "title": "Why William James Still Talks to Us",
+  "hook": "Imagine a mind that jumps from the operating table to the coffee shop, asking what matters most in everyday life. That was William James, a 19th‑century thinker whose ideas still pop up when we decide what to do next.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Doctor Who Turned to the Mind",
+      "paragraphs": [
+        "William James was born on January 11, 1842, in Manhattan’s Astor House and died in August 1910. He grew up in a wealthy, intellectual family: his father, Henry James Sr., was a Swedenborgian theologian, and his brother Henry became a famous novelist. James studied at Harvard, earned an MD in 1869, but never opened a medical practice. Instead he followed a restless curiosity that led him from anatomy labs to lecture halls about how we think and feel."
+      ]
+    },
+    {
+      "heading": "Key Turns in a Turbulent Life",
+      "paragraphs": [
+        "Two moments shaped James’s direction. First, a disastrous Amazon expedition with naturalist Louis Agassiz in 1865 left him seasick and mildly ill, forcing him back to Harvard and prompting a deeper look at the mind’s limits. Second, a year spent in Germany (1867‑68) gave him the intellectual spark to abandon medicine for philosophy and psychology, a shift he later described as a kind of fatal drift. Both episodes showed him that personal crisis could become a laboratory for new ideas."
+      ]
+    },
+    {
+      "heading": "What James Believed – Plain and Simple",
+      "paragraphs": [
+        "James helped launch a philosophical current called pragmatism. In everyday terms, pragmatism asks: *What difference does a belief make?* If an idea helps us navigate the world, solve a problem, or guide action, it earns its keep. Think of a South African braai: you might believe that a certain wood makes the best smoke. If that belief leads to tastier meat and happy guests, pragmatism says the belief is justified. James also championed radical empiricism, the view that experience includes not only sensory data but also the relationships between those data. So when you notice that the load‑shedding schedule makes you drink more tea, the feeling of calm that follows is part of the experience, not an extra afterthought."
+      ]
+    },
+    {
+      "heading": "James’s Legacy in Modern Life",
+      "paragraphs": [
+        "Today, James’s ideas surface in many corners. In psychology, functionalism—his belief that mental processes should be studied by what they do—underpins modern cognitive science and behavioral therapy. In education, his famous quote about the “will to believe” influences how teachers encourage students to try out ideas before they’re fully proven. Even tech designers echo his pragmatism when they ask whether a new app actually improves users’ lives, not just whether it looks sleek."
+      ]
+    },
+    {
+      "heading": "Why It Still Matters for You",
+      "paragraphs": [
+        "When you decide whether to take the bus or drive during a rush‑hour traffic jam, you’re doing a tiny version of James’s pragmatist test: Which choice works best for you right now? When you feel a sudden surge of confidence after a good night’s sleep, you’re experiencing the kind of whole‑felt moment James said should count as real knowledge. By keeping an eye on what works, what feels true, and how our experiences knit together, James gives us a toolkit for living a more examined, yet practical, life."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of James’s interests did he *never* turn into a career?",
+    "options": [
+      "Painting",
+      "Psychology",
+      "Medicine"
+    ],
+    "answer": 0,
+    "explain": "James tried painting early on but abandoned it for medicine, then psychology and philosophy."
+  },
+  "bigNumber": {
+    "value": "1842",
+    "label": "The year William James was born, marking the start of a mind that would reshape American thought."
+  },
+  "mythFact": {
+    "myth": "James was a strict laboratory scientist who never cared about religion.",
+    "fact": "He wrote *The Varieties of Religious Experience*, exploring spirituality from a psychological angle."
+  },
+  "didYouKnow": "James once joined a scientific expedition up the Amazon River, but severe seasickness forced him to turn back after eight months.",
+  "rememberIt": "Ideas are worth keeping if they help us act better in the world.",
+  "recall": [
+    {
+      "q": "What philosophical school did William James help create?",
+      "a": "Pragmatism"
+    },
+    {
+      "q": "Did James ever practice medicine after earning his MD?",
+      "a": "No, he never practiced as a physician."
+    },
+    {
+      "q": "Which family member was a famous novelist?",
+      "a": "His brother Henry James."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/William_James_b1842c.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "William James b1842c",
+    "credit": "Notman Studios (photographer)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/WilliamJames_JosiahRoyce_ca1910_Harvard.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "WilliamJames JosiahRoyce ca1910 Harvard",
+      "credit": "Margaret Mary James",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WilliamJames_JosiahRoyce_ca1910_Harvard.png"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Houghton_MS_Am_1092_%281185%29_-_William_James_in_Brazil%2C_1865.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Houghton MS Am 1092 (1185) - William James in Brazil, 1865",
+      "credit": "Photographer unidentified",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houghton_MS_Am_1092_(1185)_-_William_James_in_Brazil,_1865.jpg"
+    }
+  ],
+  "source": {
+    "title": "William James",
+    "url": "https://en.wikipedia.org/wiki/William_James"
+  }
+}
