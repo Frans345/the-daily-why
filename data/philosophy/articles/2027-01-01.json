@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01",
+  "section": "philosophy",
+  "slug": "averroes-the-medieval-mind-who-loved-aristotle",
+  "category": "Medieval",
+  "title": "Averroes: The Medieval Mind Who Loved Aristotle",
+  "hook": "Imagine a 12th‑century scholar who argued that reason and faith could sit together at the same table, even when the ruler’s eyebrows were raised.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Averroes Was",
+      "paragraphs": [
+        "Ibn Rushd, better known in the West as Averroes, was born on 14 April 1126 in Córdoba, a city that was then a bustling centre of learning in Muslim Spain. He came from a distinguished family of judges – his grandfather was the chief judge of Córdoba and his father followed the same path – so law and public service were in his blood.",
+        "Averroes was a true polymath. He wrote more than a hundred books on subjects ranging from philosophy and theology to medicine, astronomy and linguistics. In the Latin West he earned the nicknames “The Commentator” and “Father of Rationalism” because of his exhaustive commentaries on Aristotle, the ancient Greek thinker whose ideas he tried to restore to their original form."
+      ]
+    },
+    {
+      "heading": "Key Moments in His Life",
+      "paragraphs": [
+        "In 1153 Averroes travelled to Marrakesh, the capital of the Almohad Caliphate, to observe the stars and help build new colleges. There he met the philosopher‑physician Ibn Tufayl, who later introduced him to the powerful caliph Abu Yaqub Yusuf. The caliph asked a daring question: had the heavens existed forever or had they been created? Averroes stayed silent at first, fearing the political danger, but after the caliph outlined the arguments of Plato, Aristotle and earlier Muslim thinkers, Averroes gave his own view and impressed the ruler.",
+        "The second turning point came in 1169 when the caliph asked Averroes to explain Aristotle’s difficult texts. Averroes accepted and began a lifetime of commentaries that would later be translated into Latin and spark a new wave of Aristotelian study in Europe. That same year he was appointed qadi (judge) in Seville, a post that let him blend his legal expertise with his philosophical pursuits."
+      ]
+    },
+    {
+      "heading": "What He Believed",
+      "paragraphs": [
+        "Averroes argued that philosophy was not only allowed in Islam, it was compulsory for the educated elite. He believed that if a literal reading of the Qur’an seemed to clash with reason, the scriptural text should be read allegorically – much like we might interpret a proverb about “the lion’s share” as a metaphor for taking the biggest part, not a call to hunt lions.",
+        "He also defended Aristotelianism against the Neoplatonist trends of earlier Muslim thinkers such as Avicenna. For Averroes, Aristotle’s emphasis on observable causes and logical deduction was the best way to understand the world. In law, he wrote the *Bidāyat al‑Mujtahid* to explain why different Islamic schools of law differed, insisting that the principles behind the differences mattered more than the surface disagreements."
+      ]
+    },
+    {
+      "heading": "Averroes Today",
+      "paragraphs": [
+        "Averroes’ commentaries travelled across the Mediterranean and were translated into Latin and Hebrew. In the 13th century they sparked “Averroism,” a movement that argued, among other things, that all humans share a single, universal intellect. This idea alarmed the Catholic Church, leading to condemnations in 1270 and 1277, yet the debate persisted for centuries and influenced thinkers like Thomas Aquinas.",
+        "Even in modern science, Averroes’ medical work left a mark. His book *Al‑Kulliyat fi al‑Tibb* (the “Colliget”) became a standard textbook in European universities for many years, and he was the first to describe the signs of Parkinson’s disease and to identify the retina as the light‑sensing part of the eye."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which ruler first asked Averroes to explain Aristotle’s ideas?",
+    "options": [
+      "Caliph Abu Yaqub Yusuf",
+      "King Alfonso VII of Castile",
+      "Sultan Saladin"
+    ],
+    "answer": 0,
+    "explain": "The Almohad caliph Abu Yaqub Yusuf invited Averroes to discuss Aristotle, launching his famous commentaries."
+  },
+  "bigNumber": {
+    "value": "1126",
+    "label": "The year Averroes was born in Córdoba, a city famed for its grand mosque."
+  },
+  "mythFact": {
+    "myth": "Averroes was a medieval atheist who rejected religion.",
+    "fact": "He argued that philosophy and Islam could coexist, insisting that reason could interpret scripture allegorically."
+  },
+  "didYouKnow": "Averroes may have been the first person to describe Parkinson’s disease symptoms, centuries before it was named in Europe.",
+  "rememberIt": "Reason and faith can be friends, not foes, according to Averroes.",
+  "recall": [
+    {
+      "q": "What was Averroes’ main philosophical target?",
+      "a": "He aimed to restore Aristotle’s original teachings."
+    },
+    {
+      "q": "Which work of his became a standard medical textbook in Europe?",
+      "a": "The *Colliget*, a Latin translation of his *Al‑Kulliyat fi al‑Tibb*."
+    },
+    {
+      "q": "What did Averroes propose about interpreting the Qur’an when it seemed to conflict with reason?",
+      "a": "He suggested reading the text allegorically."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Andrea_di_bonaiuto%2C_apoteosi_di_san_tommaso_d%27aquino%2C_11_averro%C3%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Andrea di bonaiuto, apoteosi di san tommaso d'aquino, 11 averroè",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_di_bonaiuto,_apoteosi_di_san_tommaso_d%27aquino,_11_averro%C3%A8.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Galenosgruppe_%28Wiener_Dioskurides%29.jpg/1920px-Galenosgruppe_%28Wiener_Dioskurides%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Galenosgruppe (Wiener Dioskurides)",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galenosgruppe_(Wiener_Dioskurides).jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bnf_lat16151_f22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Averroes, Commentary on De Anima, French Manuscript",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bnf_lat16151_f22.jpg"
+    }
+  ],
+  "source": {
+    "title": "Averroes",
+    "url": "https://en.wikipedia.org/wiki/Averroes"
+  }
+}

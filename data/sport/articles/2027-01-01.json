@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-01",
+  "section": "sport",
+  "slug": "messi-the-journey-from-rosario-to-global-legend",
+  "category": "Football",
+  "title": "Messi: The Journey from Rosario to Global Legend",
+  "hook": "What does a boy from a modest Argentine town and a napkin contract have in common with a record‑breaking career that reshaped football?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "A Dream Takes Root",
+      "paragraphs": [
+        "Lionel Messi was born in Rosario in 1987, the son of a steel plant supervisor and a workshop worker. From the moment he could kick a ball, he was surrounded by family – older brothers, cousins, and a supportive grandmother who later became his silent muse on the pitch.",
+        "At four, Messi joined a tiny local side, Abanderado Grandoli, and by seven he was already dazzling crowds with tricks at Newell's Old Boys. Even as a child he faced a massive hurdle: a growth‑hormone deficiency that required costly treatment. The family’s insurance covered only two years, and the club that could have helped him move to River Plate refused to release his player card."
+      ]
+    },
+    {
+      "heading": "The Napkin Deal",
+      "paragraphs": [
+        "In 2000, when Messi was just 13, his family travelled to Catalonia seeking a trial with FC Barcelona. The club’s director Carles Rexach saw the spark and, after a week of training, offered a contract written on a napkin – a gesture that would later become football folklore.",
+        "That napkin was more than paper; it was a promise that a boy from Rosario could become a world‑class player. Within a year, the Messi family moved to Spain, and the young forward entered La Masia, Barcelona’s famed academy, where his talent was honed alongside education."
+      ]
+    },
+    {
+      "heading": "Rise to the Pinnacle",
+      "paragraphs": [
+        "Messi debuted for Barcelona’s senior team at 17 in 2004 and quickly became indispensable. By the 2008‑09 season he helped the club claim Spain’s first treble, earning his first of four consecutive Ballons d’Or. He shattered the European record for goals in a season in 2011‑12 and became Barcelona’s all‑time top scorer.",
+        "His partnership with Luis Suárez and Neymar – the famed “MSN” trio – produced another historic treble in 2014‑15. Over 17 years at Barcelona, Messi lifted a club‑record 34 trophies, including ten La Liga titles and four Champions Leagues, and set records for most goals for a single club (672) and most La Liga goals (474)."
+      ]
+    },
+    {
+      "heading": "The International Crown",
+      "paragraphs": [
+        "While club glory piled up, Messi’s national team journey was a rollercoaster. He became Argentina’s all‑time leading scorer (126) and most‑capped player (208). After near‑misses in the 2014 World Cup and two Copa América finals, he finally lifted the continental trophy in 2021 and then the World Cup in Qatar 2022, where his performances earned him the Golden Ball.",
+        "He added another Copa América in 2024 and a second World Cup final in 2026, winning the Silver Ball and Silver Boot before retiring from international duty in October 2026. Those victories cemented his status as the greatest Argentine footballer of all time."
+      ]
+    },
+    {
+      "heading": "A New Chapter in America",
+      "paragraphs": [
+        "Financial turmoil forced Messi to leave Barcelona in 2021, leading to a stint at Paris Saint‑Germain where he won two Ligue 1 titles. In 2023 he crossed the Atlantic to join MLS side Inter Miami. Within two seasons he guided the club to its first MLS Cup in 2025 and collected three consecutive league MVP awards (2024‑2026).",
+        "His arrival sparked a surge in U.S. soccer interest, earning him Time’s Athlete of the Year in 2023 and the U.S. Presidential Medal of Freedom in 2025 – a testament to his influence beyond the pitch."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which humble item sealed Messi’s first professional contract with Barcelona?",
+    "options": [
+      "A handwritten note",
+      "A napkin",
+      "A coffee receipt"
+    ],
+    "answer": 1,
+    "explain": "Carles Rexach wrote the agreement on a napkin after seeing Messi’s talent at a trial."
+  },
+  "bigNumber": {
+    "value": "672",
+    "label": "Messi’s record for most goals scored for a single club (Barcelona)."
+  },
+  "mythFact": {
+    "myth": "Messi never faced serious health challenges.",
+    "fact": "He was diagnosed with a growth‑hormone deficiency at age 10, requiring costly treatment."
+  },
+  "didYouKnow": "Messi became the second footballer ever to surpass $1 billion in career earnings, achieving this milestone in 2020.",
+  "rememberIt": "A napkin contract launched a career that rewrote football history.",
+  "recall": [
+    {
+      "q": "What record does Messi hold for the Argentina national team?",
+      "a": "He is both the all‑time leading scorer and the most‑capped player."
+    },
+    {
+      "q": "How many Ballons d’Or has Messi won?",
+      "a": "Eight."
+    },
+    {
+      "q": "Which MLS club did Messi lead to its first championship?",
+      "a": "Inter Miami, winning the MLS Cup in 2025."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cristiano_Ronaldo_and_Lionel_Messi_-_Portugal_vs_Argentina%2C_9th_February_2011.jpg/1920px-Cristiano_Ronaldo_and_Lionel_Messi_-_Portugal_vs_Argentina%2C_9th_February_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Cristiano Ronaldo and Lionel Messi - Portugal vs Argentina, 9th February 2011",
+    "credit": "Fanny Schertzer",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_and_Lionel_Messi_-_Portugal_vs_Argentina,_9th_February_2011.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/CINvMIA_2023-08-23_-_Lionel_Messi%2C_Tata_Martino_%28PXL_20230824_010525464%29_%28Messi_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "CINvMIA 2023-08-23 - Lionel Messi, Tata Martino (PXL 20230824 010525464) (Messi crop)",
+      "credit": "Hayden Schiff",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CINvMIA_2023-08-23_-_Lionel_Messi,_Tata_Martino_(PXL_20230824_010525464)_(Messi_crop).jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/ARG-BRA_2008_Olympic_semi-final.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "ARG-BRA 2008 Olympic semi-final",
+      "credit": "Andre Kiwitz",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARG-BRA_2008_Olympic_semi-final.jpg"
+    }
+  ],
+  "source": {
+    "title": "Lionel Messi",
+    "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
+  }
+}

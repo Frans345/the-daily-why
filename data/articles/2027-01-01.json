@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-01",
+  "section": "general",
+  "slug": "how-the-olympics-went-from-olive-groves-to-global-spectacle",
+  "category": "History behind everyday things",
+  "title": "How the Olympics Went From Olive Groves to Global Spectacle",
+  "hook": "When you hear the roar of a stadium, you’re hearing a story that began over two thousand years ago in a tiny Greek sanctuary.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "From Sacred Festival to Modern Games",
+      "paragraphs": [
+        "The ancient Olympic festival was a religious celebration at the temple of Zeus in Olympia. Every four years, after the summer harvest and before the olives were picked, Greeks gathered for a competition that lasted a few days. Only free‑born Greek men could compete, but as Macedonia and later Rome took over, the rules loosened and anyone who spoke Greek could join. Tens of thousands of spectators made the trek – some ancient accounts even speak of 40,000 people crowding the grounds.",
+        "Fast forward to 1894, when French baron Pierre de Coubertin founded the International Olympic Committee (IOC). His vision revived the ancient idea, but with a modern twist: athletes from every sovereign state could compete, whether they were amateurs or professionals. The first modern Games opened in Athens in 1896, echoing the ancient site while launching a new global tradition."
+      ]
+    },
+    {
+      "heading": "Why the Summer and Winter Games Are Two Years Apart",
+      "paragraphs": [
+        "Originally, the Summer and Winter Olympics shared the same year. That meant a city would host both a sun‑lit track meet and a snow‑covered ski race in the same calendar. In 1994 the IOC split the schedule, staggering the events so that every two years one of the Games takes place. This change gave each edition more media attention and helped sponsors plan campaigns without competing against themselves.",
+        "Think of it like a braai that’s split into two evenings – one for meat, one for veg – so you can focus on each without rushing. The new rhythm also lets athletes train for a clearer four‑year cycle, and fans get a steady stream of Olympic excitement instead of a once‑in‑four‑years binge."
+      ]
+    },
+    {
+      "heading": "The Growing Parade of Sports and Events",
+      "paragraphs": [
+        "What began with a single footrace – the stadion – has exploded into a massive programme. Today the Summer and Winter Games together feature 40 sports, 448 events, and over 14,000 athletes. New additions keep coming: the Youth Olympic Games for teens, the Paralympics for athletes with disabilities, and even the Deaflympics and Special Olympics under the IOC’s umbrella.",
+        "The expansion mirrors how a small town market can become a bustling city bazaar. Each new sport brings its own fans, equipment, and stories, turning the Olympics into a showcase of human variety. Yet the core ritual stays the same: the torch is lit, the flag waves, and medals are awarded – gold, silver, bronze – to the top three finishers in every event."
+      ]
+    },
+    {
+      "heading": "Politics, Money, and the Modern Myth",
+      "paragraphs": [
+        "The Olympics have never been just about sport. World Wars cancelled the 1916, 1940 and 1944 Games, while Cold‑War boycotts thinned the fields in 1980 and 1984. More recently, the 2020 Tokyo Games were postponed to 2021 because of COVID‑19. Each crisis forced the IOC to adapt, balancing tradition with the realities of a changing world.",
+        "A popular story says that during the ancient Games all wars stopped – the so‑called Olympic truce. In truth, the Greeks never halted their conflicts; the truce merely guaranteed safe passage for pilgrims traveling to Olympia. This myth persists because it fits the modern ideal of sport as a peace‑building force."
+      ]
+    },
+    {
+      "heading": "Hosting: A Blessing and a Burden",
+      "paragraphs": [
+        "Winning the bid to host the Olympics can feel like scoring a golden ticket. Cities showcase new stadiums, transport upgrades, and a chance to shine on the world stage. Tourism spikes, and local businesses often enjoy a surge in visitors.",
+        "But the flip side can be costly. Building venues, securing security, and meeting the IOC’s standards can strain municipal budgets. Some host cities end up with ‘white elephant’ facilities that sit idle after the fireworks fade. The legacy debate is now a regular part of the Olympic conversation."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which ancient Greek hero is credited with inventing the distance unit called a \"stadion\"?",
+    "options": [
+      "Heracles",
+      "Theseus",
+      "Pericles"
+    ],
+    "answer": 0,
+    "explain": "Legend says Heracles walked 200 steps after building the Olympic stadium, naming that length a stadion."
+  },
+  "bigNumber": {
+    "value": "14,000",
+    "label": "Over 14,000 athletes competed in the combined 2020 Summer and 2022 Winter Games."
+  },
+  "mythFact": {
+    "myth": "All Greek wars stopped during the ancient Olympic Games.",
+    "fact": "The truce only protected pilgrims traveling to Olympia; wars continued elsewhere."
+  },
+  "didYouKnow": "The ancient Olympic footrace was so important that each Olympiad was named after the winner of that single event.",
+  "rememberIt": "The Olympics turned a sacred Greek festival into a worldwide stage for sport and culture.",
+  "recall": [
+    {
+      "q": "When were the Summer and Winter Games first separated by two years?",
+      "a": "The separation began with the 1994 Winter Olympics."
+    },
+    {
+      "q": "Who founded the International Olympic Committee?",
+      "a": "Baron Pierre de Coubertin founded the IOC in 1894."
+    },
+    {
+      "q": "What is the modern myth about the ancient Olympic truce?",
+      "a": "The myth claims all wars stopped, but actually only pilgrims were protected."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg/1920px-Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Drones durante a abertura das Olimpíadas de Tóquio",
+    "credit": "Breno Barros",
+    "license": "CC BY 3.0 br",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drones_durante_a_abertura_das_Olimp%C3%ADadas_de_T%C3%B3quio.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/CyclingTeamPursuitBeijing2008.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "CyclingTeamPursuitBeijing2008",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CyclingTeamPursuitBeijing2008.jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Charlotte_Cooper.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Charlotte Cooper",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charlotte_Cooper.jpg"
+    }
+  ],
+  "source": {
+    "title": "Olympic Games",
+    "url": "https://en.wikipedia.org/wiki/Olympic_Games"
+  }
+}
