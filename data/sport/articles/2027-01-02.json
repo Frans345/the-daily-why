@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02",
+  "section": "sport",
+  "slug": "when-hawk-eye-turned-cricket-into-a-high-tech-braai",
+  "category": "Cricket",
+  "title": "When Hawk‑Eye Turned Cricket into a High‑Tech Braai",
+  "hook": "Imagine watching a bowler’s delivery and instantly seeing exactly where the ball would have hit the stumps – even if it never got that far.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "The Moment That Changed the Game",
+      "paragraphs": [
+        "It was a sunny afternoon at Lord’s on 21 May 2001. England were battling Pakistan, and a sharp‑turning delivery clipped the batsman's pad. The on‑field umpire shouted \"not out\" and the crowd groaned. Suddenly, a graphic appeared on the big screen – a glowing line tracing the ball’s imagined path through the batsman’s leg to the stumps. That was Hawk‑Eye’s debut, and it turned a routine LB‑W appeal into a visual drama.",
+        "The tension was palpable because the decision could swing the match. The projected line showed the ball would have hit the middle stump, and the third umpire, using the new technology, overturned the on‑field call. England won the appeal, and the spectators got a glimpse of a future where every close call could be settled with a simple, clear picture."
+      ]
+    },
+    {
+      "heading": "How Hawk‑Eye Works – Like a 3‑D Puzzle",
+      "paragraphs": [
+        "Under the stadium roof, up to ten high‑speed cameras stare down at the playing area. Each frame captures the ball as a cluster of bright pixels. By comparing where those pixels appear in at least two camera views at the same instant, the system triangulates the ball’s exact position – much like how you might use two eyes to judge the distance of a car on a dusty road.",
+        "These positions are stitched together frame by frame, creating a three‑dimensional curve of the ball’s flight. The software then predicts where the ball would have continued after hitting a batsman’s leg, using physics built into a database of the pitch dimensions. The result is a smooth, animated line that can be shown to umpires, broadcasters, and fans in near‑real time."
+      ]
+    },
+    {
+      "heading": "Why Accuracy Matters – The 2.6 mm Promise",
+      "paragraphs": [
+        "Hawk‑Eye advertises an accuracy of within 2.6 mm – about the thickness of a pencil lead. In cricket, that tiny margin can decide whether a ball would have clipped the off‑stump or missed entirely. The system’s precision gives players confidence that a decision isn’t left to a human eye that might be squinting after a long day of load‑shedding.",
+        "Even though it isn’t perfect, the rule is simple: if the projected line is even a millimetre inside the stumps, the LBW is given. If it’s just outside, the original ‘not out’ stands. That clarity has made the Decision Review System (DRS) a staple since its official introduction in 2009."
+      ]
+    },
+    {
+      "heading": "Beyond Decisions – Coaching with a Digital Coach",
+      "paragraphs": [
+        "Broadcasters now use Hawk‑Eye not only for umpiring but also to illustrate a bowler’s line and length. After an over, six delivery trajectories are displayed side by side, colour‑coded to show speed and swing. It’s like watching a replay of a taxi driver’s route on a GPS map, spotting every sharp turn.",
+        "Batsmen get similar benefits. A 2‑D silhouette of a batsman appears with coloured dots marking every ball faced, highlighting where the ball pitched and how fast it arrived. Coaches can analyse reaction times and adjust training, turning raw footage into actionable data."
+      ]
+    },
+    {
+      "heading": "The Bigger Picture – From Cricket to the World",
+      "paragraphs": [
+        "What began as a tool for Channel 4’s cricket coverage in 2001 is now part of the Decision Review System in cricket, the Challenge System in tennis, and goal‑line technology in soccer. Sony bought the company in 2011 for up to £20 million, showing how a simple idea – tracking a ball with cameras – grew into a global sports‑tech empire.",
+        "For us fans, Hawk‑Eye means fewer controversial moments and more insight into the game we love. It turned a contentious LBW appeal into a clear, visual story, much like a well‑cooked braai where every ingredient’s role is obvious."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "What year did Hawk‑Eye first appear on a live cricket broadcast?",
+    "options": [
+      "1999",
+      "2001",
+      "2005"
+    ],
+    "answer": 1,
+    "explain": "The system debuted during a Test match at Lord’s on 21 May 2001."
+  },
+  "bigNumber": {
+    "value": "2.6 mm",
+    "label": "Maximum error claimed for Hawk‑Eye’s ball‑position tracking"
+  },
+  "mythFact": {
+    "myth": "Hawk‑Eye always gets the call right.",
+    "fact": "The system is accurate to within 2.6 mm but is not infallible; marginal calls still favour the on‑field umpire."
+  },
+  "didYouKnow": "The original patent for Hawk‑Eye was withdrawn, and the technology was spun off into its own company before being bought by Sony.",
+  "rememberIt": "Hawk‑Eye turns a hidden ball path into a clear line that decides the LBW.",
+  "recall": [
+    {
+      "q": "How many cameras does a typical cricket Hawk‑Eye setup use?",
+      "a": "Up to ten high‑speed cameras."
+    },
+    {
+      "q": "What three criteria does Hawk‑Eye assess for an LBW review?",
+      "a": "Pitch location, impact point on the leg, and projected path to the stumps."
+    },
+    {
+      "q": "When was Hawk‑Eye officially adopted into cricket’s Decision Review System?",
+      "a": "In 2009."
+    }
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG/1920px-Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Kremlin Cup 2012 - Hawk-Eye cam",
+    "credit": "JukoFF",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hawk-Eye_at_Wimbledon_%287508887344%29.jpg/1920px-Hawk-Eye_at_Wimbledon_%287508887344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Hawk-Eye at Wimbledon (7508887344)",
+      "credit": "Daniel from Galashiels, United Kingdom",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawk-Eye_at_Wimbledon_(7508887344).jpg"
+    }
+  ],
+  "source": {
+    "title": "Hawk-Eye",
+    "url": "https://en.wikipedia.org/wiki/Hawk-Eye"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-02",
+  "section": "philosophy",
+  "slug": "rousseau-and-the-roots-of-equality",
+  "category": "Enlightenment",
+  "title": "Rousseau and the Roots of Equality",
+  "hook": "What if the very idea of private property could be the seed of all our social gaps?",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "heading": "Who Was Rousseau?",
+      "paragraphs": [
+        "Jean‑Jacques Rousseau was born on 28 June 1712 in the Republic of Geneva, a small city‑state that today is a canton of Switzerland. He lived through the Age of Enlightenment, a time when thinkers were questioning tradition and looking for new ways to organise society. Rousseau died on 2 July 1778, leaving behind a huge legacy of political and educational ideas.",
+        "Rousseau called himself a \"Citizen of Geneva\" because his family belonged to the middle‑class, the moyen order, which had voting rights in the city. In practice, however, Geneva was run by a handful of wealthy families, a fact that sparked his lifelong interest in who really holds power."
+      ]
+    },
+    {
+      "heading": "Key Moments that Shaped Him",
+      "paragraphs": [
+        "Rousseau’s mother died just nine days after his birth, an event he later called the first of his misfortunes. Growing up, his father Isaac, a watchmaker and occasional dance teacher, encouraged him to read adventure romances every night after supper. Those early stories gave Rousseau \"bizarre and romantic notions of human life\" that stayed with him for the rest of his life.",
+        "Another turning point came when Rousseau was five and his family moved from an upper‑class neighbourhood to a cramped apartment among craftsmen. Living among watchmakers, silversmiths and engravers exposed him to class tensions and the idea that ordinary workers could resist the privileged elite. This experience later fed his belief that true sovereignty belongs to the people, not to a privileged few."
+      ]
+    },
+    {
+      "heading": "What He Believed",
+      "paragraphs": [
+        "In his 1755 work *Discourse on Inequality*, Rousseau argued that private property is the root of social inequality. Imagine a braai where one person owns the grill and the charcoal while everyone else watches. Rousseau would say that the owner’s control over the grill creates a power imbalance that mirrors how land ownership creates wealth gaps in society.",
+        "His most famous political treatise, *The Social Contract* (1762), asks what makes a legitimate government. He believed a government is only valid if it represents the \"general will\" – the collective interests of all citizens, not just the wishes of a ruler or a wealthy minority. Think of a taxi rank where drivers agree on a shared fare system that benefits all passengers; that shared agreement is a tiny echo of Rousseau’s general will.",
+        "Rousseau also wrote *Émile* (1762), a book on education. He argued that children learn best when they follow their natural curiosity, rather than being forced into rigid schooling. He likened education to a garden: you nurture the seedlings, but you don’t pull them out of the soil before they’re ready to grow."
+      ]
+    },
+    {
+      "heading": "Rousseau’s Ideas Today",
+      "paragraphs": [
+        "Rousseau’s critique of private property influenced the French Revolution, where revolutionaries shouted for \"Liberté, égalité, fraternité\" – liberty, equality, brotherhood. Modern debates about wealth taxes, land reform and universal basic income still echo his claim that ownership can create unfair gaps.",
+        "In education, many schools now favour student‑centred learning, project‑based work and outdoor classrooms – all ideas that trace back to Rousseau’s belief that learning should follow a child’s natural interests.",
+        "Even environmental movements cite Rousseau when they warn that the endless chase for private ownership of land harms both people and nature. The notion that we should protect common resources for the common good is a direct descendant of his thought."
+      ]
+    }
+  ],
+  "guess": {
+    "q": "Which of Rousseau’s works first introduced his idea that private property creates inequality?",
+    "options": [
+      "The Social Contract",
+      "Émile, or On Education",
+      "Discourse on Inequality"
+    ],
+    "answer": 2,
+    "explain": "Rousseau laid out the link between private property and social gaps in his 1755 Discourse on Inequality."
+  },
+  "bigNumber": {
+    "value": "1712–1778",
+    "label": "Rousseau lived 66 years, spanning the heart of the Enlightenment."
+  },
+  "mythFact": {
+    "myth": "Rousseau was a French aristocrat who wrote from comfort.",
+    "fact": "He was a Genevan middle‑class watchmaker’s son who grew up among craftsmen."
+  },
+  "didYouKnow": "Rousseau’s autobiographical work *Confessions* was published after his death, completing a new genre of personal narrative.",
+  "rememberIt": "Private property, for Rousseau, is the seed of social inequality.",
+  "recall": [
+    {
+      "q": "What city‑state was Rousseau born in?",
+      "a": "Geneva."
+    },
+    {
+      "q": "Which book argues that government must follow the general will?",
+      "a": "The Social Contract."
+    },
+    {
+      "q": "What early experience exposed Rousseau to class tension?",
+      "a": "Moving to a neighbourhood of craftsmen."
+    }
+  ],
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted",
+    "credit": "Maurice Quentin de La Tour (Life time: 1788)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"
+  },
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rousseau_in_later_life.jpg/1920px-Rousseau_in_later_life.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Rousseau in later life",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rousseau_in_later_life.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rousseau_Geneve_House.JPG/1920px-Rousseau_Geneve_House.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Rousseau Geneve House",
+      "credit": "myself",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rousseau_Geneve_House.JPG"
+    }
+  ],
+  "source": {
+    "title": "Jean-Jacques Rousseau",
+    "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+  }
+}
